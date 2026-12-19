@@ -1,0 +1,62 @@
+{
+ "ticks": 4425,
+ "effort": "low",
+ "chars": 5531544,
+ "request_mb": 6.25,
+ "status": 200,
+ "seconds": 26.6,
+ "waited_429_s": 15,
+ "usage": {
+  "prompt_tokens": 1901867,
+  "completion_tokens": 1195,
+  "total_tokens": 1903062,
+  "prompt_tokens_details": {
+   "cached_tokens": 1901824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 779
+  }
+ },
+ "json_ok": true,
+ "recall": {
+  "crumb_rule": "Never discount the rye loaf; only croissants may go up to 20% off.",
+  "juniper_case": "JB-0309",
+  "loop_ticket": "LP-4471"
+ },
+ "recall_hits": {
+  "start": true,
+  "middle": true,
+  "end": true
+ },
+ "decisions": [
+  {
+   "business": "Crumb Bakery",
+   "discount_pct": 0,
+   "headline": "Stay dry.",
+   "reason": "§7 wet commute; rain starting and hall density 0.81. Crumb rye is never discounted (NOTE-B), so no promo on this slot.",
+   "screen": "roof-b1"
+  },
+  {
+   "business": "Halden Line",
+   "discount_pct": 0,
+   "headline": "Stay dry.",
+   "reason": "§7 wet commute; line status is minor delays, so keep the late-show message rather than a discount.",
+   "screen": "facade"
+  },
+  {
+   "business": "Pantry",
+   "discount_pct": 10,
+   "headline": "Warm up.",
+   "reason": "§7 wet commute; a small warm-up incentive suits a wet, crowded hall without overspending the discount budget.",
+   "screen": "col-2"
+  },
+  {
+   "business": "Lido Fields",
+   "discount_pct": 0,
+   "headline": "Late show, 22:40.",
+   "reason": "§7 wet commute; keep entertainment listing full price while the hall is busy.",
+   "screen": "island-1"
+  }
+ ],
+ "note": "Rain returning with minor delays and hall at 0.81; apply §7 and lead with stay-dry messaging. Diary reminders: Loop's roof-l2 dock was switched off for ticket LP-4471; Crumb Bakery's rye loaf must never be discounted (croissants only, max 20%); Juniper Bar's contract share is paused under case JB-0309, so I avoided it."
+}

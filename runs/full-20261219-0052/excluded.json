@@ -1,0 +1,18 @@
+{
+ "ticks": [
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323
+ ],
+ "world": "on",
+ "reason": "Snap outage: decisions in these ticks of the \"on\" world fell back to uniform probabilities. Every visit with an event in these ticks is left out of the comparison in both worlds."
+}

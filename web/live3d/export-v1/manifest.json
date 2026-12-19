@@ -1,0 +1,1117 @@
+{
+ "frame": "glTF / three.js, +Y up, metres: glTF (X, Y, Z) = Blender (x, z, -y); the original web scene's frame",
+ "static": {
+  "file": "halden-static.glb",
+  "meshes": 61,
+  "triangles": 256273,
+  "bytes": 3531440,
+  "compression": "KHR_draco_mesh_compression (DRACOLoader, decoder in web/vendor/three/addons/libs/draco/)",
+  "bounds_blender": {
+   "min": [
+    -51.6,
+    -20.0,
+    -2.8
+   ],
+   "max": [
+    31.6,
+    45.6,
+    28.327
+   ]
+  },
+  "uv_sets": {
+   "TEXCOORD_0": "static meshes: unused (left from the source model); screens: their 0-1 face UV",
+   "TEXCOORD_1": "lightmap atlas, static meshes only (three.js attribute uv1, texture.channel = 1)"
+  }
+ },
+ "lightmap_common": {
+  "apply": "for every mesh whose material has lightmap: true, material.lightMap = tex; material.lightMapIntensity = three.lightMapIntensity of that look. Blend two looks by drawing the mix of two textures in a shader or by cross-fading lightMapIntensity of two material copies.",
+  "holds": "ambient occlusion, sky, fill and hall lights, emissive surfaces, lamps (night) and every bounce, including the bounce of the key light; not the key light's direct term",
+  "units": "outgoing radiance = base_color * L in Cycles; the texture is already divided by the flat base colour, so the shader AO and the clay mottle are inside it",
+  "atlas_px": 4096,
+  "margin_texels": 4.1,
+  "texels_per_m": {
+   "dark": 13.9,
+   "base": 3.5,
+   "cut": 3.5,
+   "deep": 13.9,
+   "pave": 13.9,
+   "slab": 13.9,
+   "clay": 14.1,
+   "kerb": 13.9,
+   "__soil__": 13.9,
+   "bezel": 13.9,
+   "__sig_green__": 13.9,
+   "__sig_amber__": 13.9,
+   "ballast": 13.9,
+   "rail": 13.9,
+   "floor": 13.9,
+   "__tactile__": 13.9,
+   "__esc_cove__": 13.9,
+   "__steel__": 13.9,
+   "bld": 13.9,
+   "stone": 13.9,
+   "leaf": 13.9,
+   "__solar__": 13.9,
+   "blush": 13.9,
+   "shop": 13.9,
+   "road": 13.9,
+   "mark": 13.9,
+   "__alloy__": 13.9,
+   "__rubber__": 13.9,
+   "__pendant__": 13.9,
+   "__trunk__": 13.9,
+   "bloom": 13.9,
+   "__basin__": 13.9,
+   "lilac": 13.9,
+   "__headlight__": 13.9,
+   "__taillight__": 13.9,
+   "strip": 13.9,
+   "sage": 13.9,
+   "lawn": 13.9,
+   "lampGlow": 13.9,
+   "carWin": 13.9,
+   "path": 13.9,
+   "hedge": 13.9,
+   "livery": 13.9,
+   "bwin": 13.9,
+   "bwinLit": 13.9
+  },
+  "not_in_lightmap": [
+   "glass",
+   "water",
+   "screens"
+  ]
+ },
+ "lightmaps": {
+  "sunny": {
+   "files": {
+    "4096": {
+     "file": "lightmap-sunny-4096.webp",
+     "bytes": 3049942,
+     "median_rel_error": 0.0264,
+     "p95_rel_error": 0.1073
+    },
+    "2048": {
+     "file": "lightmap-sunny-2048.webp",
+     "bytes": 970854,
+     "median_rel_error": 0.0304,
+     "p95_rel_error": 0.1193
+    }
+   },
+   "encoding": "8-bit sRGB WebP of L / 5.0",
+   "scale": 5.0,
+   "clipped_share": 0.00098,
+   "max_linear": [
+    8.977,
+    6.68,
+    6.156
+   ],
+   "median_linear": 0.3889,
+   "three": {
+    "colorSpace": "SRGBColorSpace",
+    "flipY": false,
+    "channel": 1,
+    "lightMapIntensity": 15.70796
+   },
+   "atlas_px": 4096,
+   "bake_samples": 256,
+   "bake_seconds": 260.7
+  },
+  "night": {
+   "files": {
+    "4096": {
+     "file": "lightmap-night-4096.webp",
+     "bytes": 3009950,
+     "median_rel_error": 0.0298,
+     "p95_rel_error": 0.1206
+    },
+    "2048": {
+     "file": "lightmap-night-2048.webp",
+     "bytes": 918076,
+     "median_rel_error": 0.0345,
+     "p95_rel_error": 0.1381
+    }
+   },
+   "encoding": "8-bit sRGB WebP of L / 3.0",
+   "scale": 3.0,
+   "clipped_share": 0.0009,
+   "max_linear": [
+    29.859,
+    22.984,
+    15.266
+   ],
+   "median_linear": 0.107,
+   "three": {
+    "colorSpace": "SRGBColorSpace",
+    "flipY": false,
+    "channel": 1,
+    "lightMapIntensity": 9.42478
+   },
+   "atlas_px": 4096,
+   "bake_samples": 256,
+   "bake_seconds": 293.3
+  }
+ },
+ "key_light": {
+  "sunny": {
+   "direction_to_light_gltf": [
+    -0.52867,
+    0.74636,
+    0.40428
+   ],
+   "color_linear": [
+    1.0,
+    0.6438,
+    0.6917
+   ],
+   "intensity": 11.1439,
+   "cycles_area_light_size_m": 66.0,
+   "cycles_distance_m": 260.0,
+   "spot": {
+    "position_gltf": [
+     -143.4555,
+     208.0548,
+     93.113
+    ],
+    "target_gltf": [
+     -6.0,
+     14.0,
+     -12.0
+    ],
+    "decay": 2.0,
+    "intensity_cd": 1043979.76,
+    "color_linear": [
+     1.0,
+     0.6429,
+     0.6925
+    ],
+    "fit_faces": 13,
+    "fit_spread_p90": 0.574,
+    "angle_rad": 0.35,
+    "penumbra": 0.3,
+    "soft_radius_m": 33.0
+   }
+  },
+  "night": {
+   "direction_to_light_gltf": [
+    -0.52867,
+    0.74636,
+    0.40428
+   ],
+   "color_linear": [
+    0.9377,
+    0.8722,
+    1.0
+   ],
+   "intensity": 0.6688,
+   "cycles_area_light_size_m": 70.0,
+   "cycles_distance_m": 260.0,
+   "spot": {
+    "position_gltf": [
+     -143.4555,
+     208.0548,
+     93.113
+    ],
+    "target_gltf": [
+     -6.0,
+     14.0,
+     -12.0
+    ],
+    "decay": 2.0,
+    "intensity_cd": 38683.7,
+    "color_linear": [
+     0.8245,
+     0.8082,
+     1.0
+    ],
+    "fit_faces": 13,
+    "fit_spread_p90": 0.935,
+    "angle_rad": 0.35,
+    "penumbra": 0.3,
+    "soft_radius_m": 35.0
+   }
+  },
+  "note": "Use spot: a SpotLight at spot.position_gltf aimed at spot.target_gltf, decay 2, intensity spot.intensity_cd, colour spot.color_linear, casting shadows. The Cycles key is a 66 m area light 260 m away, so its direction and strength change across the model; a DirectionalLight (direction_to_light_gltf, intensity) is the cheap fallback and comes out about 10 % darker with shifted shadows. Shadows are very soft (spot.soft_radius_m): PCFSoft or VSM with a wide radius."
+ },
+ "view": {
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.05,
+  "gamma": 1.0,
+  "world_color": [
+   0.05,
+   0.05,
+   0.05
+  ]
+ },
+ "materials": {
+  "dark": {
+   "blender": "dark",
+   "base_color_linear": [
+    0.17,
+    0.152,
+    0.178
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 26256
+  },
+  "base": {
+   "blender": "base",
+   "base_color_linear": [
+    0.41,
+    0.384,
+    0.412
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 216
+  },
+  "cut": {
+   "blender": "cut",
+   "base_color_linear": [
+    0.36,
+    0.335,
+    0.368
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 398
+  },
+  "deep": {
+   "blender": "deep",
+   "base_color_linear": [
+    0.28,
+    0.258,
+    0.29
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 5176
+  },
+  "pave": {
+   "blender": "pave",
+   "base_color_linear": [
+    0.55,
+    0.52,
+    0.538
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 660
+  },
+  "slab": {
+   "blender": "slab",
+   "base_color_linear": [
+    0.53,
+    0.5,
+    0.52
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 812
+  },
+  "clay": {
+   "blender": "clay",
+   "base_color_linear": [
+    0.64,
+    0.606,
+    0.624
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 34696
+  },
+  "glass": {
+   "blender": "glass",
+   "base_color_linear": [
+    0.92,
+    0.84,
+    0.87
+   ],
+   "emissive": false,
+   "lightmap": false,
+   "triangles": 1092
+  },
+  "kerb": {
+   "blender": "kerb",
+   "base_color_linear": [
+    0.71,
+    0.675,
+    0.692
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 15394
+  },
+  "soil": {
+   "blender": "__soil__",
+   "base_color_linear": [
+    0.18,
+    0.15,
+    0.155
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 1164
+  },
+  "bezel": {
+   "blender": "bezel",
+   "base_color_linear": [
+    0.042,
+    0.038,
+    0.05
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 4880
+  },
+  "emit-signal-green": {
+   "blender": "__sig_green__",
+   "base_color_linear": [
+    0.28,
+    0.68,
+    0.52
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 176
+  },
+  "emit-signal-amber": {
+   "blender": "__sig_amber__",
+   "base_color_linear": [
+    0.85,
+    0.58,
+    0.32
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 68
+  },
+  "ballast": {
+   "blender": "ballast",
+   "base_color_linear": [
+    0.34,
+    0.318,
+    0.346
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 24
+  },
+  "rail": {
+   "blender": "rail",
+   "base_color_linear": [
+    0.19,
+    0.172,
+    0.196
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 528
+  },
+  "floor": {
+   "blender": "floor",
+   "base_color_linear": [
+    0.51,
+    0.482,
+    0.502
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 132
+  },
+  "tactile": {
+   "blender": "__tactile__",
+   "base_color_linear": [
+    0.76,
+    0.65,
+    0.44
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 96
+  },
+  "emit-escalator-cove": {
+   "blender": "__esc_cove__",
+   "base_color_linear": [
+    1.0,
+    0.86,
+    0.78
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 356
+  },
+  "steel": {
+   "blender": "__steel__",
+   "base_color_linear": [
+    0.42,
+    0.4,
+    0.44
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 72
+  },
+  "bld": {
+   "blender": "bld",
+   "base_color_linear": [
+    0.76,
+    0.72,
+    0.735
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 22612
+  },
+  "stone": {
+   "blender": "stone",
+   "base_color_linear": [
+    0.48,
+    0.454,
+    0.474
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 5380
+  },
+  "leaf": {
+   "blender": "leaf",
+   "base_color_linear": [
+    0.242,
+    0.322,
+    0.222
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 78720
+  },
+  "solar": {
+   "blender": "__solar__",
+   "base_color_linear": [
+    0.16,
+    0.175,
+    0.225
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 84
+  },
+  "blush": {
+   "blender": "blush",
+   "base_color_linear": [
+    0.72,
+    0.59,
+    0.595
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 3676
+  },
+  "emit-shop-glass-hall": {
+   "blender": "shop",
+   "base_color_linear": [
+    0.86,
+    0.72,
+    0.65
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 84
+  },
+  "road": {
+   "blender": "road",
+   "base_color_linear": [
+    0.26,
+    0.246,
+    0.276
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 49
+  },
+  "mark": {
+   "blender": "mark",
+   "base_color_linear": [
+    0.82,
+    0.785,
+    0.798
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 636
+  },
+  "alloy": {
+   "blender": "__alloy__",
+   "base_color_linear": [
+    0.58,
+    0.55,
+    0.58
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 2240
+  },
+  "rubber": {
+   "blender": "__rubber__",
+   "base_color_linear": [
+    0.045,
+    0.04,
+    0.05
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 5480
+  },
+  "emit-hall-pendant": {
+   "blender": "__pendant__",
+   "base_color_linear": [
+    1.0,
+    0.86,
+    0.76
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 360
+  },
+  "trunk": {
+   "blender": "__trunk__",
+   "base_color_linear": [
+    0.36,
+    0.3,
+    0.31
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 1092
+  },
+  "bloom": {
+   "blender": "bloom",
+   "base_color_linear": [
+    0.64,
+    0.51,
+    0.545
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 11528
+  },
+  "basin": {
+   "blender": "__basin__",
+   "base_color_linear": [
+    0.13,
+    0.16,
+    0.22
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 188
+  },
+  "water": {
+   "blender": "water",
+   "base_color_linear": [
+    0.64,
+    0.62,
+    0.72
+   ],
+   "emissive": false,
+   "lightmap": false,
+   "triangles": 312
+  },
+  "lilac": {
+   "blender": "lilac",
+   "base_color_linear": [
+    0.5,
+    0.455,
+    0.585
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 7660
+  },
+  "emit-parked-headlamp": {
+   "blender": "__headlight__",
+   "base_color_linear": [
+    0.95,
+    0.88,
+    0.82
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 120
+  },
+  "emit-parked-taillamp": {
+   "blender": "__taillight__",
+   "base_color_linear": [
+    0.52,
+    0.19,
+    0.24
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 120
+  },
+  "emit-shop-strip": {
+   "blender": "strip",
+   "base_color_linear": [
+    0.82,
+    0.72,
+    0.74
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 1164
+  },
+  "sage": {
+   "blender": "sage",
+   "base_color_linear": [
+    0.44,
+    0.49,
+    0.435
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 4116
+  },
+  "lawn": {
+   "blender": "lawn",
+   "base_color_linear": [
+    0.275,
+    0.355,
+    0.252
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 5012
+  },
+  "emit-lamp": {
+   "blender": "lampGlow",
+   "base_color_linear": [
+    0.84,
+    0.74,
+    0.72
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 4704
+  },
+  "carWin": {
+   "blender": "carWin",
+   "base_color_linear": [
+    0.27,
+    0.245,
+    0.298
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 2940
+  },
+  "path": {
+   "blender": "path",
+   "base_color_linear": [
+    0.64,
+    0.608,
+    0.625
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 24
+  },
+  "hedge": {
+   "blender": "hedge",
+   "base_color_linear": [
+    0.215,
+    0.292,
+    0.2
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 2716
+  },
+  "livery": {
+   "blender": "livery",
+   "base_color_linear": [
+    0.36,
+    0.32,
+    0.47
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 112
+  },
+  "bwin": {
+   "blender": "bwin",
+   "base_color_linear": [
+    0.23,
+    0.212,
+    0.268
+   ],
+   "emissive": false,
+   "lightmap": true,
+   "triangles": 1356
+  },
+  "emit-window-lit": {
+   "blender": "bwinLit",
+   "base_color_linear": [
+    0.29,
+    0.258,
+    0.305
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 1008
+  },
+  "emit-shop-glass-street": {
+   "blender": "shop",
+   "base_color_linear": [
+    0.86,
+    0.72,
+    0.65
+   ],
+   "emissive": true,
+   "lightmap": true,
+   "triangles": 348
+  }
+ },
+ "screens": {
+  "screen-col-1": {
+   "width": 1.2400000000000002,
+   "height": 1.8600001335144043,
+   "points": 2,
+   "left": [
+    -16.62,
+    4.655
+   ],
+   "right": [
+    -15.38,
+    4.655
+   ],
+   "z_bottom": 6.900000095367432,
+   "z_top": 8.760000228881836,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "col-1",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-col-2": {
+   "width": 1.24,
+   "height": 1.8600001335144043,
+   "points": 2,
+   "left": [
+    -0.62,
+    4.655
+   ],
+   "right": [
+    0.62,
+    4.655
+   ],
+   "z_bottom": 6.900000095367432,
+   "z_top": 8.760000228881836,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "col-2",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-col-3": {
+   "width": 1.2399999999999993,
+   "height": 1.8600001335144043,
+   "points": 2,
+   "left": [
+    7.38,
+    4.655
+   ],
+   "right": [
+    8.62,
+    4.655
+   ],
+   "z_bottom": 6.900000095367432,
+   "z_top": 8.760000228881836,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "col-3",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-col-4": {
+   "width": 1.2400000000000002,
+   "height": 1.8600001335144043,
+   "points": 2,
+   "left": [
+    15.38,
+    4.655
+   ],
+   "right": [
+    16.62,
+    4.655
+   ],
+   "z_bottom": 6.900000095367432,
+   "z_top": 8.760000228881836,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "col-4",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-dep-1": {
+   "width": 3.4000000000000004,
+   "height": 0.9060001373291016,
+   "points": 2,
+   "left": [
+    -4.7,
+    4.385
+   ],
+   "right": [
+    -1.3,
+    4.385
+   ],
+   "z_bottom": 8.847000122070312,
+   "z_top": 9.753000259399414,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "dep-1",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-dep-2": {
+   "width": 3.4000000000000004,
+   "height": 0.9060001373291016,
+   "points": 2,
+   "left": [
+    1.3,
+    4.385
+   ],
+   "right": [
+    4.7,
+    4.385
+   ],
+   "z_bottom": 8.847000122070312,
+   "z_top": 9.753000259399414,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "dep-2",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-facade": {
+   "width": 8.4,
+   "height": 3.3600006103515625,
+   "points": 2,
+   "left": [
+    -4.7,
+    31.95
+   ],
+   "right": [
+    3.7,
+    31.95
+   ],
+   "z_bottom": 20.119998931884766,
+   "z_top": 23.479999542236328,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "facade",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-island-1": {
+   "width": 2.299999999999999,
+   "height": 0.9200000762939453,
+   "points": 2,
+   "left": [
+    -16.15,
+    -13.12
+   ],
+   "right": [
+    -13.85,
+    -13.12
+   ],
+   "z_bottom": 2.5899999141693115,
+   "z_top": 3.509999990463257,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "island-1",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-island-2": {
+   "width": 2.3000000000000003,
+   "height": 0.9200000762939453,
+   "points": 2,
+   "left": [
+    -4.15,
+    -13.12
+   ],
+   "right": [
+    -1.85,
+    -13.12
+   ],
+   "z_bottom": 2.5899999141693115,
+   "z_top": 3.509999990463257,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "island-2",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-ribbon": {
+   "width": 27.6,
+   "height": 0.6200008392333984,
+   "points": 2,
+   "left": [
+    -21.0,
+    3.795
+   ],
+   "right": [
+    6.6,
+    3.795
+   ],
+   "z_bottom": 11.289999961853027,
+   "z_top": 11.910000801086426,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "ribbon",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-roof-b1": {
+   "width": 13.407339548586227,
+   "height": 3.239999771118164,
+   "points": 54,
+   "left": [
+    -28.4,
+    31.86
+   ],
+   "right": [
+    -18.9,
+    36.2
+   ],
+   "z_bottom": 23.579999923706055,
+   "z_top": 26.81999969482422,
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "web_id": "roof-b1",
+   "normal_gltf": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "screen-roof-l2": {
+   "width": 8.4,
+   "height": 3.4000015258789062,
+   "points": 2,
+   "left": [
+    -36.275,
+    2.9
+   ],
+   "right": [
+    -36.275,
+    11.3
+   ],
+   "z_bottom": 19.799999237060547,
+   "z_top": 23.200000762939453,
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "web_id": "roof-l2",
+   "normal_gltf": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  },
+  "screen-shelter": {
+   "width": 0.8000000000000007,
+   "height": 1.2000007629394531,
+   "points": 2,
+   "left": [
+    -12.64,
+    22.55
+   ],
+   "right": [
+    -12.64,
+    23.35
+   ],
+   "z_bottom": 12.779999732971191,
+   "z_top": 13.980000495910645,
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "web_id": "shelter",
+   "normal_gltf": [
+    1.0,
+    0.0,
+    -0.0
+   ]
+  }
+ }
+}

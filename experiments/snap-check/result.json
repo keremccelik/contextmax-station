@@ -1,0 +1,70 @@
+{
+ "n": 40,
+ "mean_max_p": 0.651,
+ "mean_norm_entropy": 0.715,
+ "umbrella_flip_mean_shift": 0.021,
+ "ad_effect_on_stop_mean": 0.159,
+ "ad_effect_on_stop_min_max": [
+  0.041,
+  0.268
+ ],
+ "examples": [
+  {
+   "base": {
+    "leave": 0.89,
+    "linger": 0.05,
+    "stop": 0.06
+   },
+   "umbrella": {
+    "leave": 0.9,
+    "linger": 0.04,
+    "stop": 0.06
+   },
+   "ad": {
+    "leave": 0.77,
+    "linger": 0.04,
+    "stop": 0.19
+   }
+  },
+  {
+   "base": {
+    "train": 0.66,
+    "leave": 0.2,
+    "linger": 0.05,
+    "stop": 0.09
+   },
+   "umbrella": {
+    "train": 0.62,
+    "leave": 0.24,
+    "linger": 0.05,
+    "stop": 0.09
+   },
+   "ad": {
+    "train": 0.6,
+    "leave": 0.17,
+    "linger": 0.04,
+    "stop": 0.19
+   }
+  },
+  {
+   "base": {
+    "train": 0.73,
+    "leave": 0.09,
+    "linger": 0.09,
+    "stop": 0.08
+   },
+   "umbrella": {
+    "train": 0.74,
+    "leave": 0.09,
+    "linger": 0.09,
+    "stop": 0.08
+   },
+   "ad": {
+    "train": 0.65,
+    "leave": 0.07,
+    "linger": 0.07,
+    "stop": 0.21
+   }
+  }
+ ]
+}

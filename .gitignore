@@ -1,0 +1,57 @@
+# Whitelist: everything is ignored unless it is listed below. Check the result with `git add -n .`.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/sim/
+!/tools/
+!/world/
+!/docs/
+!/experiments/
+!/web/
+!/runs/
+
+# Never published, wherever they sit
+__pycache__/
+*.pyc
+.DS_Store
+.staging/
+*.log
+*.map
+*.secret
+.env
+node_modules/
+dist/
+
+# world/: the scenario only, not the old variants
+/world/archive/
+
+# web/: the live page, the libraries it loads and the data it fetches
+/web/*
+!/web/live3d/
+!/web/vendor/
+!/web/live/
+/web/live/*
+!/web/live/replay.json
+!/web/live/people.json
+/web/live3d/ads-archive/
+/web/live3d/ads/index.html
+/web/live3d/export-v1/previous/
+/web/live3d/model
+/web/live3d/story/img/PROMPTS.md
+
+# runs/: a curated selection (the other runs and all logs stay local)
+/runs/*
+# (this also excludes every new run folder)
+!/runs/dry-20261219-0052/
+!/runs/full-20261219-0052/
+!/runs/full-20261219-0856/
+/runs/dry-20261219-0052/*
+!/runs/dry-20261219-0052/analysis.json
+!/runs/dry-20261219-0052/summary.json
+/runs/*/events*.jsonl
+/runs/*/*/events*.jsonl
+/runs/*/live/
+/runs/*/world/*.py
+# Once the airtime run has finished, its tick files are complete and the partial copies are redundant:
+# /runs/full-20261219-0856/*/ticks.partial.jsonl

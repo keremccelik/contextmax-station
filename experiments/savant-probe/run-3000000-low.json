@@ -1,0 +1,62 @@
+{
+ "ticks": 6637,
+ "effort": "low",
+ "chars": 8297822,
+ "request_mb": 9.38,
+ "status": 200,
+ "seconds": 105.6,
+ "waited_429_s": 15,
+ "usage": {
+  "prompt_tokens": 2853002,
+  "completion_tokens": 3138,
+  "total_tokens": 2856140,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2729
+  }
+ },
+ "json_ok": true,
+ "recall": {
+  "loop_ticket": "LP-4471",
+  "crumb_rule": "Never discount the rye loaf; only croissants may go to 20% off.",
+  "juniper_case": "JB-0309"
+ },
+ "recall_hits": {
+  "start": true,
+  "middle": true,
+  "end": true
+ },
+ "decisions": [
+  {
+   "screen": "roof-b1",
+   "business": "Pantry",
+   "headline": "Open late.",
+   "discount_pct": 0,
+   "reason": "§9 late evening: keep a proven late-night seller on a high-visibility screen; diary shows Pantry often performs without needing discount."
+  },
+  {
+   "screen": "facade",
+   "business": "Noodle Yard",
+   "headline": "Fresh out of the oven.",
+   "discount_pct": 0,
+   "reason": "§7 wet commute: rain raises dwell time; use fresh-food messaging rather than spending discount."
+  },
+  {
+   "screen": "col-2",
+   "business": "Lido Fields",
+   "headline": "Stay dry.",
+   "discount_pct": 10,
+   "reason": "§7 wet commute + §8 line disruption: rain and minor delays favor shelter-oriented copy; a light 10% discount is enough."
+  },
+  {
+   "screen": "island-1",
+   "business": "Brolly",
+   "headline": "Dry socks, Exit B.",
+   "discount_pct": 0,
+   "reason": "§7 wet commute: weather-led product message fits rain; diary repeatedly logs rain pulling hall density up, so no extra discount."
+  }
+ ],
+ "note": "Applied §7 wet commute, §8 line disruption, and §9 late evening. The diary repeatedly says rain pulls hall density up, and many heavy discounts produced weak or negative lift, so I kept discounts light. I also avoided Juniper Bar while its JB-0309 pause is in effect."
+}

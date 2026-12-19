@@ -1,0 +1,16 @@
+{
+  "about": "The ad screens of Halden Cross, as in the Blender scene. dep-1 and dep-2 are departure boards and never carry ads. Formats: L landscape, P portrait, R ribbon (one short line).",
+  "screens": [
+    { "id": "roof-b1", "fmt": "L", "zone": "square", "seen_by": "the square and the north road" },
+    { "id": "roof-l2", "fmt": "L", "zone": "square", "seen_by": "the west side of the square" },
+    { "id": "facade", "fmt": "L", "zone": "square", "seen_by": "people leaving the station onto the square" },
+    { "id": "shelter", "fmt": "P", "zone": "exit-a", "seen_by": "people waiting at the bus stop" },
+    { "id": "ribbon", "fmt": "R", "zone": "hall", "seen_by": "everyone crossing the hall" },
+    { "id": "col-1", "fmt": "P", "zone": "hall", "seen_by": "the hall, west end" },
+    { "id": "col-2", "fmt": "P", "zone": "hall", "seen_by": "the hall, by the gates" },
+    { "id": "col-3", "fmt": "P", "zone": "hall", "seen_by": "the hall, by the escalators" },
+    { "id": "col-4", "fmt": "P", "zone": "hall", "seen_by": "the hall, east end" },
+    { "id": "island-1", "fmt": "L", "zone": "platforms", "seen_by": "people waiting for a train, west end" },
+    { "id": "island-2", "fmt": "L", "zone": "platforms", "seen_by": "people waiting for a train, east end" }
+  ]
+}

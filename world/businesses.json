@@ -1,0 +1,501 @@
+{
+  "about": "The eleven fictional businesses of Halden Cross. Both worlds (with and without Savant) share this file unchanged. Prices in GBP. Discount quota: what the business funds per day, and the deepest single discount it allows. Standing offers are till policies: they apply in both worlds, whatever the screens show, and spend the same daily budget.",
+  "currency": "GBP",
+  "zones": {
+    "hall": "Ticket hall under the square, between the gates and the escalators",
+    "gate-b": "Hall side of Gate B, the busier of the two gate lines",
+    "exit-a": "Street exit to the north road and the bus bay",
+    "exit-b": "Street exit to the east road",
+    "square": "Garden square above the station",
+    "platforms": "Island platform, trains both ways",
+    "nearby": "Off site, a short walk from an exit",
+    "digital": "No shop; bought on the phone"
+  },
+  "businesses": [
+    {
+      "id": "halden-roast",
+      "name": "Halden Roast",
+      "category": "coffee",
+      "location": {
+        "zone": "gate-b",
+        "walk_min": 0
+      },
+      "hours": {
+        "weekday": "06:00-23:00",
+        "saturday": "07:00-23:00",
+        "sunday": "08:00-21:00"
+      },
+      "products": [
+        {
+          "name": "Flat white",
+          "price": 3.4
+        },
+        {
+          "name": "Oat latte",
+          "price": 3.8
+        },
+        {
+          "name": "Filter coffee",
+          "price": 2.6
+        },
+        {
+          "name": "Hot chocolate",
+          "price": 3.5
+        },
+        {
+          "name": "Cardamom bun",
+          "price": 3.2
+        }
+      ],
+      "discount": {
+        "daily_budget": 40,
+        "max_pct": 20
+      },
+      "standing_offers": [
+        {
+          "name": "Morning pair",
+          "products": [
+            "Cardamom bun"
+          ],
+          "pct": 15,
+          "from": "06:00",
+          "to": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "crumb",
+      "name": "Crumb Bakery",
+      "category": "bakery",
+      "location": {
+        "zone": "hall",
+        "walk_min": 0
+      },
+      "hours": {
+        "weekday": "06:30-19:30",
+        "saturday": "07:30-18:00",
+        "sunday": "08:00-16:00"
+      },
+      "products": [
+        {
+          "name": "Butter croissant",
+          "price": 2.6
+        },
+        {
+          "name": "Sausage roll",
+          "price": 3.6
+        },
+        {
+          "name": "Cheese toastie",
+          "price": 5.8
+        },
+        {
+          "name": "Sourdough loaf",
+          "price": 4.9
+        },
+        {
+          "name": "Cinnamon knot",
+          "price": 3.1
+        }
+      ],
+      "discount": {
+        "daily_budget": 35,
+        "max_pct": 40
+      },
+      "standing_offers": [
+        {
+          "name": "Before we close",
+          "products": [
+            "Butter croissant",
+            "Sausage roll",
+            "Cinnamon knot"
+          ],
+          "pct": 40,
+          "from": "18:30",
+          "to": "19:30"
+        }
+      ]
+    },
+    {
+      "id": "noodle-yard",
+      "name": "Noodle Yard",
+      "category": "food",
+      "location": {
+        "zone": "square",
+        "walk_min": 1
+      },
+      "hours": {
+        "weekday": "11:30-22:30",
+        "saturday": "12:00-23:00",
+        "sunday": "12:00-21:30"
+      },
+      "products": [
+        {
+          "name": "Chicken ramen",
+          "price": 12.5
+        },
+        {
+          "name": "Tofu udon",
+          "price": 11.5
+        },
+        {
+          "name": "Gyoza, six",
+          "price": 6.5
+        },
+        {
+          "name": "Lunch box",
+          "price": 9.0
+        },
+        {
+          "name": "Miso soup",
+          "price": 3.5
+        }
+      ],
+      "discount": {
+        "daily_budget": 60,
+        "max_pct": 25
+      },
+      "standing_offers": [
+        {
+          "name": "Lunch deal",
+          "products": [
+            "Lunch box"
+          ],
+          "pct": 15,
+          "from": "12:00",
+          "to": "14:00"
+        }
+      ]
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "category": "soft drinks",
+      "location": {
+        "zone": "square",
+        "walk_min": 1
+      },
+      "hours": {
+        "weekday": "16:00-00:00",
+        "saturday": "13:00-01:00",
+        "sunday": "13:00-22:30"
+      },
+      "products": [
+        {
+          "name": "Elderflower lemonade",
+          "price": 4.2
+        },
+        {
+          "name": "Sparkling blood orange",
+          "price": 4.5
+        },
+        {
+          "name": "Ginger and lime soda",
+          "price": 3.9
+        },
+        {
+          "name": "Iced hibiscus tea",
+          "price": 4.2
+        },
+        {
+          "name": "Snack plate",
+          "price": 4.5
+        }
+      ],
+      "discount": {
+        "daily_budget": 50,
+        "max_pct": 20
+      },
+      "standing_offers": [
+        {
+          "name": "Golden hour",
+          "products": [
+            "Elderflower lemonade",
+            "Sparkling blood orange",
+            "Ginger and lime soda",
+            "Iced hibiscus tea"
+          ],
+          "pct": 20,
+          "from": "17:00",
+          "to": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "stride",
+      "name": "Stride",
+      "category": "sneakers",
+      "location": {
+        "zone": "exit-a",
+        "walk_min": 1
+      },
+      "hours": {
+        "weekday": "10:00-20:00",
+        "saturday": "10:00-19:00",
+        "sunday": "11:00-17:00"
+      },
+      "products": [
+        {
+          "name": "Everyday runner",
+          "price": 95
+        },
+        {
+          "name": "Court classic",
+          "price": 85
+        },
+        {
+          "name": "Trail runner",
+          "price": 120
+        },
+        {
+          "name": "Waterproof trainer",
+          "price": 110
+        },
+        {
+          "name": "Running socks, three pairs",
+          "price": 15
+        }
+      ],
+      "discount": {
+        "daily_budget": 150,
+        "max_pct": 15
+      }
+    },
+    {
+      "id": "cobble-last",
+      "name": "Cobble & Last",
+      "category": "shoes",
+      "location": {
+        "zone": "exit-b",
+        "walk_min": 2
+      },
+      "hours": {
+        "weekday": "09:00-19:00",
+        "saturday": "10:00-18:00",
+        "sunday": "closed"
+      },
+      "products": [
+        {
+          "name": "Leather loafer",
+          "price": 140
+        },
+        {
+          "name": "Chelsea boot",
+          "price": 165
+        },
+        {
+          "name": "Rain boot",
+          "price": 70
+        },
+        {
+          "name": "Heel repair while you wait",
+          "price": 18
+        },
+        {
+          "name": "Shoe shine",
+          "price": 8
+        }
+      ],
+      "discount": {
+        "daily_budget": 80,
+        "max_pct": 15
+      }
+    },
+    {
+      "id": "kiln-thread",
+      "name": "Kiln & Thread",
+      "category": "craft shop",
+      "location": {
+        "zone": "exit-b",
+        "walk_min": 0
+      },
+      "hours": {
+        "weekday": "09:00-20:00",
+        "saturday": "10:00-19:00",
+        "sunday": "11:00-17:00"
+      },
+      "products": [
+        {
+          "name": "Waxed-canvas umbrella",
+          "price": 28
+        },
+        {
+          "name": "Hand-knit wool scarf",
+          "price": 32
+        },
+        {
+          "name": "Stoneware mug",
+          "price": 18
+        },
+        {
+          "name": "Linen tote bag",
+          "price": 16
+        },
+        {
+          "name": "Beeswax candle",
+          "price": 14
+        }
+      ],
+      "discount": {
+        "daily_budget": 40,
+        "max_pct": 20
+      }
+    },
+    {
+      "id": "loop",
+      "name": "Loop",
+      "category": "bike share",
+      "location": {
+        "zone": "square",
+        "walk_min": 1
+      },
+      "hours": {
+        "weekday": "00:00-24:00",
+        "saturday": "00:00-24:00",
+        "sunday": "00:00-24:00"
+      },
+      "products": [
+        {
+          "name": "Single ride, 30 min",
+          "price": 1.65
+        },
+        {
+          "name": "E-bike ride, 30 min",
+          "price": 3.3
+        },
+        {
+          "name": "Day pass",
+          "price": 5.0
+        },
+        {
+          "name": "Monthly pass",
+          "price": 20
+        }
+      ],
+      "discount": {
+        "daily_budget": 30,
+        "max_pct": 50
+      }
+    },
+    {
+      "id": "pantry",
+      "name": "Pantry",
+      "category": "grocery delivery",
+      "location": {
+        "zone": "digital",
+        "walk_min": 0
+      },
+      "hours": {
+        "weekday": "07:00-02:00",
+        "saturday": "07:00-02:00",
+        "sunday": "08:00-00:00"
+      },
+      "products": [
+        {
+          "name": "Delivery fee",
+          "price": 2.99
+        },
+        {
+          "name": "Pantry Plus, monthly",
+          "price": 7.99,
+          "detail": "free delivery on every order"
+        },
+        {
+          "name": "Dinner kit for two",
+          "price": 16
+        },
+        {
+          "name": "Breakfast basket",
+          "price": 12
+        }
+      ],
+      "discount": {
+        "daily_budget": 60,
+        "max_pct": 50
+      }
+    },
+    {
+      "id": "halden-kino",
+      "name": "Halden Kino",
+      "category": "cinema",
+      "location": {
+        "zone": "nearby",
+        "walk_min": 6
+      },
+      "hours": {
+        "weekday": "12:00-23:30",
+        "saturday": "10:00-00:30",
+        "sunday": "10:00-23:00"
+      },
+      "products": [
+        {
+          "name": "Standard ticket",
+          "price": 13.5
+        },
+        {
+          "name": "Late show ticket",
+          "price": 9.5
+        },
+        {
+          "name": "Popcorn and drink",
+          "price": 8.0
+        }
+      ],
+      "discount": {
+        "daily_budget": 60,
+        "max_pct": 30
+      },
+      "standing_offers": [
+        {
+          "name": "Matinee",
+          "products": [
+            "Standard ticket"
+          ],
+          "pct": 30,
+          "from": "12:00",
+          "to": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "fieldhouse",
+      "name": "Fieldhouse",
+      "category": "gym",
+      "location": {
+        "zone": "nearby",
+        "walk_min": 3
+      },
+      "hours": {
+        "weekday": "06:00-22:00",
+        "saturday": "08:00-20:00",
+        "sunday": "08:00-20:00"
+      },
+      "products": [
+        {
+          "name": "Day pass",
+          "price": 12
+        },
+        {
+          "name": "Monthly membership",
+          "price": 45
+        },
+        {
+          "name": "Class drop-in",
+          "price": 15
+        },
+        {
+          "name": "Sauna session",
+          "price": 10
+        },
+        {
+          "name": "Protein shake",
+          "price": 4.5
+        }
+      ],
+      "discount": {
+        "daily_budget": 60,
+        "max_pct": 50
+      }
+    }
+  ]
+}

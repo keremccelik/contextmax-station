@@ -1,0 +1,6185 @@
+{
+ "about": "Three days of signals for Halden Cross, 06:00 to midnight, every 10 minutes. Built by tools/build_scenario.py. arrivals is the total footfall; the agent simulation samples its visitors from it.",
+ "seed": 20261210,
+ "step_min": 10,
+ "sunrise": "08:02",
+ "sunset": "15:52",
+ "days": [
+  {
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "type": "weekday",
+   "story": "A calm, bright winter weekday that clouds over in the afternoon."
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "type": "weekday",
+   "story": "A grey Friday: a signal failure in the morning rush, then rain from late afternoon into the evening."
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "type": "weekend",
+   "story": "A cold, clear Saturday: shoppers through the day and a crowd leaving a match nearby at night."
+  }
+ ],
+ "ticks": [
+  {
+   "tick": 0,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "06:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 1,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "06:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 2,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "06:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 31,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 3,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "06:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 151,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 4,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "06:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 5,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "06:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 6,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "07:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 24
+   }
+  },
+  {
+   "tick": 7,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "07:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 39,
+    "from_street": 32
+   }
+  },
+  {
+   "tick": 8,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "07:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 51,
+    "from_street": 43
+   }
+  },
+  {
+   "tick": 9,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "07:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.3,
+   "daylight": 0.1,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 74,
+    "from_street": 59
+   }
+  },
+  {
+   "tick": 10,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "07:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.9,
+   "daylight": 0.23,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 111,
+    "from_street": 80
+   }
+  },
+  {
+   "tick": 11,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "07:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.35,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 143,
+    "from_street": 110
+   }
+  },
+  {
+   "tick": 12,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "08:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.47,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 202,
+    "from_street": 112
+   }
+  },
+  {
+   "tick": 13,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "08:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.6,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 263,
+    "from_street": 137
+   }
+  },
+  {
+   "tick": 14,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "08:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.72,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 288,
+    "from_street": 129
+   }
+  },
+  {
+   "tick": 15,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "08:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.85,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 288,
+    "from_street": 124
+   }
+  },
+  {
+   "tick": 16,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "08:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.97,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 288,
+    "from_street": 110
+   }
+  },
+  {
+   "tick": 17,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "08:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 238,
+    "from_street": 78
+   }
+  },
+  {
+   "tick": 18,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "09:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 191,
+    "from_street": 61
+   }
+  },
+  {
+   "tick": 19,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "09:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 135,
+    "from_street": 48
+   }
+  },
+  {
+   "tick": 20,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "09:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 103,
+    "from_street": 36
+   }
+  },
+  {
+   "tick": 21,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "09:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 75,
+    "from_street": 26
+   }
+  },
+  {
+   "tick": 22,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "09:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 56,
+    "from_street": 25
+   }
+  },
+  {
+   "tick": 23,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "09:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 43,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 24,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "10:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 25,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "10:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 26,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "10:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 31,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 27,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "10:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 141,
+   "arrivals": {
+    "by_train": 28,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 28,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "10:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 18
+   }
+  },
+  {
+   "tick": 29,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "10:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 30,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "11:00",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 136,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 31,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "11:10",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 143,
+   "arrivals": {
+    "by_train": 29,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 32,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "11:20",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 24
+   }
+  },
+  {
+   "tick": 33,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "11:30",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 139,
+   "arrivals": {
+    "by_train": 37,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 34,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "11:40",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 128,
+   "arrivals": {
+    "by_train": 40,
+    "from_street": 30
+   }
+  },
+  {
+   "tick": 35,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "11:50",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 131,
+   "arrivals": {
+    "by_train": 51,
+    "from_street": 35
+   }
+  },
+  {
+   "tick": 36,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "12:00",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 122,
+   "arrivals": {
+    "by_train": 60,
+    "from_street": 36
+   }
+  },
+  {
+   "tick": 37,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "12:10",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 117,
+   "arrivals": {
+    "by_train": 69,
+    "from_street": 49
+   }
+  },
+  {
+   "tick": 38,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "12:20",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 122,
+   "arrivals": {
+    "by_train": 78,
+    "from_street": 46
+   }
+  },
+  {
+   "tick": 39,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "12:30",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 120,
+   "arrivals": {
+    "by_train": 82,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 40,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "12:40",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 105,
+   "arrivals": {
+    "by_train": 84,
+    "from_street": 57
+   }
+  },
+  {
+   "tick": 41,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "12:50",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 115,
+   "arrivals": {
+    "by_train": 99,
+    "from_street": 64
+   }
+  },
+  {
+   "tick": 42,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "13:00",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.4,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 109,
+   "arrivals": {
+    "by_train": 108,
+    "from_street": 58
+   }
+  },
+  {
+   "tick": 43,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "13:10",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.5,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 109,
+   "arrivals": {
+    "by_train": 106,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 44,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "13:20",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.5,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 108,
+   "arrivals": {
+    "by_train": 89,
+    "from_street": 41
+   }
+  },
+  {
+   "tick": 45,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "13:30",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 121,
+   "arrivals": {
+    "by_train": 84,
+    "from_street": 35
+   }
+  },
+  {
+   "tick": 46,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "13:40",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 112,
+   "arrivals": {
+    "by_train": 77,
+    "from_street": 30
+   }
+  },
+  {
+   "tick": 47,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "13:50",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 120,
+   "arrivals": {
+    "by_train": 69,
+    "from_street": 28
+   }
+  },
+  {
+   "tick": 48,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "14:00",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 122,
+   "arrivals": {
+    "by_train": 56,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 49,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "14:10",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 127,
+   "arrivals": {
+    "by_train": 51,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 50,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "14:20",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 131,
+   "arrivals": {
+    "by_train": 45,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 51,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "14:30",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 139,
+   "arrivals": {
+    "by_train": 40,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 52,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "14:40",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 36,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 53,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "14:50",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 35,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 54,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "15:00",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 163,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 55,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "15:10",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 176,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 56,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "15:20",
+   "weather": "sunny",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.3,
+   "daylight": 0.9,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 167,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 57,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "15:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.3,
+   "daylight": 0.78,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 186,
+   "arrivals": {
+    "by_train": 29,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 58,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "15:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.5,
+   "daylight": 0.65,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 184,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 24
+   }
+  },
+  {
+   "tick": 59,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "15:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.9,
+   "daylight": 0.53,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 190,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 60,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "16:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.9,
+   "daylight": 0.4,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 203,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 24
+   }
+  },
+  {
+   "tick": 61,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "16:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.5,
+   "daylight": 0.28,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 214,
+   "arrivals": {
+    "by_train": 41,
+    "from_street": 30
+   }
+  },
+  {
+   "tick": 62,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "16:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.4,
+   "daylight": 0.15,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 212,
+   "arrivals": {
+    "by_train": 47,
+    "from_street": 36
+   }
+  },
+  {
+   "tick": 63,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "16:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.2,
+   "daylight": 0.03,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 220,
+   "arrivals": {
+    "by_train": 56,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 64,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "16:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 228,
+   "arrivals": {
+    "by_train": 67,
+    "from_street": 69
+   }
+  },
+  {
+   "tick": 65,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "16:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 228,
+   "arrivals": {
+    "by_train": 84,
+    "from_street": 93
+   }
+  },
+  {
+   "tick": 66,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "17:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 241,
+   "arrivals": {
+    "by_train": 117,
+    "from_street": 111
+   }
+  },
+  {
+   "tick": 67,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "17:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 242,
+   "arrivals": {
+    "by_train": 159,
+    "from_street": 129
+   }
+  },
+  {
+   "tick": 68,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "17:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 236,
+   "arrivals": {
+    "by_train": 191,
+    "from_street": 133
+   }
+  },
+  {
+   "tick": 69,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "17:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 237,
+   "arrivals": {
+    "by_train": 220,
+    "from_street": 171
+   }
+  },
+  {
+   "tick": 70,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "17:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 238,
+   "arrivals": {
+    "by_train": 225,
+    "from_street": 163
+   }
+  },
+  {
+   "tick": 71,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "17:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 238,
+   "arrivals": {
+    "by_train": 250,
+    "from_street": 157
+   }
+  },
+  {
+   "tick": 72,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "18:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.4,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 240,
+   "arrivals": {
+    "by_train": 266,
+    "from_street": 176
+   }
+  },
+  {
+   "tick": 73,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "18:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 225,
+   "arrivals": {
+    "by_train": 278,
+    "from_street": 155
+   }
+  },
+  {
+   "tick": 74,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "18:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 233,
+   "arrivals": {
+    "by_train": 230,
+    "from_street": 136
+   }
+  },
+  {
+   "tick": 75,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "18:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 228,
+   "arrivals": {
+    "by_train": 220,
+    "from_street": 115
+   }
+  },
+  {
+   "tick": 76,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "18:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 213,
+   "arrivals": {
+    "by_train": 185,
+    "from_street": 80
+   }
+  },
+  {
+   "tick": 77,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "18:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 213,
+   "arrivals": {
+    "by_train": 163,
+    "from_street": 64
+   }
+  },
+  {
+   "tick": 78,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "19:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 206,
+   "arrivals": {
+    "by_train": 114,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 79,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "19:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.4,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 194,
+   "arrivals": {
+    "by_train": 107,
+    "from_street": 37
+   }
+  },
+  {
+   "tick": 80,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "19:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 186,
+   "arrivals": {
+    "by_train": 85,
+    "from_street": 35
+   }
+  },
+  {
+   "tick": 81,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "19:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 186,
+   "arrivals": {
+    "by_train": 78,
+    "from_street": 27
+   }
+  },
+  {
+   "tick": 82,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "19:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 184,
+   "arrivals": {
+    "by_train": 78,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 83,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "19:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 179,
+   "arrivals": {
+    "by_train": 82,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 84,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "20:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 163,
+   "arrivals": {
+    "by_train": 83,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 85,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "20:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 166,
+   "arrivals": {
+    "by_train": 86,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 86,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "20:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 159,
+   "arrivals": {
+    "by_train": 85,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 87,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "20:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 97,
+    "from_street": 18
+   }
+  },
+  {
+   "tick": 88,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "20:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 85,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 89,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "20:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 83,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 90,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "21:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 160,
+   "arrivals": {
+    "by_train": 84,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 91,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "21:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 73,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 92,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "21:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 70,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 93,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "21:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 56,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 94,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "21:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 48,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 95,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "21:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 47,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 96,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "22:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 38,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 97,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "22:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 35,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 98,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "22:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 37,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 99,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "22:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 100,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "22:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 31,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 101,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "22:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 102,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "23:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 17,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 103,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "23:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 158,
+   "arrivals": {
+    "by_train": 17,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 104,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "23:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 17,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 105,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "23:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 16,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 106,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "23:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 151,
+   "arrivals": {
+    "by_train": 17,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 107,
+   "day": 1,
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "time": "23:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 17,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 108,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "06:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 27,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 109,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "06:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 29,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 110,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "06:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 28,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 111,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "06:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 28,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 112,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "06:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 113,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "06:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 25
+   }
+  },
+  {
+   "tick": 114,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "07:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 28
+   }
+  },
+  {
+   "tick": 115,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "07:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 42,
+    "from_street": 33
+   }
+  },
+  {
+   "tick": 116,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "07:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 52,
+    "from_street": 46
+   }
+  },
+  {
+   "tick": 117,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "07:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.7,
+   "daylight": 0.1,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 70,
+    "from_street": 61
+   }
+  },
+  {
+   "tick": 118,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "07:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.23,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 101,
+    "from_street": 74
+   }
+  },
+  {
+   "tick": 119,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "07:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.35,
+   "line_status": "severe delays",
+   "train_every_min": 13.5,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 80,
+    "from_street": 96
+   }
+  },
+  {
+   "tick": 120,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "08:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.47,
+   "line_status": "severe delays",
+   "train_every_min": 13.5,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 106,
+    "from_street": 122
+   }
+  },
+  {
+   "tick": 121,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "08:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.6,
+   "line_status": "severe delays",
+   "train_every_min": 13.5,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 140,
+    "from_street": 137
+   }
+  },
+  {
+   "tick": 122,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "08:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.72,
+   "line_status": "severe delays",
+   "train_every_min": 13.5,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 149,
+    "from_street": 130
+   }
+  },
+  {
+   "tick": 123,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "08:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.1,
+   "daylight": 0.85,
+   "line_status": "severe delays",
+   "train_every_min": 13.5,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 149,
+    "from_street": 115
+   }
+  },
+  {
+   "tick": 124,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "08:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.97,
+   "line_status": "severe delays",
+   "train_every_min": 13.5,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 142,
+    "from_street": 105
+   }
+  },
+  {
+   "tick": 125,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "08:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 1.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 230,
+    "from_street": 72
+   }
+  },
+  {
+   "tick": 126,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "09:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 1.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 191,
+    "from_street": 65
+   }
+  },
+  {
+   "tick": 127,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "09:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 1.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 140,
+    "from_street": 44
+   }
+  },
+  {
+   "tick": 128,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "09:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 1.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 104,
+    "from_street": 31
+   }
+  },
+  {
+   "tick": 129,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "09:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 72,
+    "from_street": 27
+   }
+  },
+  {
+   "tick": 130,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "09:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 151,
+   "arrivals": {
+    "by_train": 55,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 131,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "09:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 40,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 132,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "10:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.4,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 133,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "10:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 35,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 134,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "10:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 135,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "10:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 136,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "10:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 29,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 137,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "10:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 138,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "11:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.4,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 151,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 139,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "11:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 31,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 140,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "11:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 141,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "11:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 26
+   }
+  },
+  {
+   "tick": 142,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "11:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 140,
+   "arrivals": {
+    "by_train": 42,
+    "from_street": 27
+   }
+  },
+  {
+   "tick": 143,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "11:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 47,
+    "from_street": 33
+   }
+  },
+  {
+   "tick": 144,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "12:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 55,
+    "from_street": 37
+   }
+  },
+  {
+   "tick": 145,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "12:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.5,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 68,
+    "from_street": 43
+   }
+  },
+  {
+   "tick": 146,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "12:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 69,
+    "from_street": 46
+   }
+  },
+  {
+   "tick": 147,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "12:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 84,
+    "from_street": 54
+   }
+  },
+  {
+   "tick": 148,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "12:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.4,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 139,
+   "arrivals": {
+    "by_train": 94,
+    "from_street": 57
+   }
+  },
+  {
+   "tick": 149,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "12:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 138,
+   "arrivals": {
+    "by_train": 90,
+    "from_street": 59
+   }
+  },
+  {
+   "tick": 150,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "13:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.5,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 137,
+   "arrivals": {
+    "by_train": 92,
+    "from_street": 61
+   }
+  },
+  {
+   "tick": 151,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "13:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 90,
+    "from_street": 55
+   }
+  },
+  {
+   "tick": 152,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "13:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 94,
+    "from_street": 41
+   }
+  },
+  {
+   "tick": 153,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "13:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 10.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 79,
+    "from_street": 34
+   }
+  },
+  {
+   "tick": 154,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "13:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 10.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 138,
+   "arrivals": {
+    "by_train": 73,
+    "from_street": 34
+   }
+  },
+  {
+   "tick": 155,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "13:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 62,
+    "from_street": 26
+   }
+  },
+  {
+   "tick": 156,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "14:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 10.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 53,
+    "from_street": 26
+   }
+  },
+  {
+   "tick": 157,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "14:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 51,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 158,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "14:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 10.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 151,
+   "arrivals": {
+    "by_train": 40,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 159,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "14:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 10.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 38,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 160,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "14:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 10.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 37,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 161,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "14:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 165,
+   "arrivals": {
+    "by_train": 35,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 162,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "15:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.4,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 172,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 163,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "15:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 178,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 164,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "15:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.3,
+   "daylight": 0.9,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 182,
+   "arrivals": {
+    "by_train": 28,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 165,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "15:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.3,
+   "daylight": 0.78,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 179,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 166,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "15:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.0,
+   "daylight": 0.65,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 195,
+   "arrivals": {
+    "by_train": 29,
+    "from_street": 24
+   }
+  },
+  {
+   "tick": 167,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "15:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 9.0,
+   "daylight": 0.53,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 202,
+   "arrivals": {
+    "by_train": 30,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 168,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "16:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.9,
+   "daylight": 0.4,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 194,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 30
+   }
+  },
+  {
+   "tick": 169,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "16:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.6,
+   "daylight": 0.28,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 203,
+   "arrivals": {
+    "by_train": 38,
+    "from_street": 35
+   }
+  },
+  {
+   "tick": 170,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "16:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.6,
+   "daylight": 0.15,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 208,
+   "arrivals": {
+    "by_train": 46,
+    "from_street": 40
+   }
+  },
+  {
+   "tick": 171,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "16:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 8.6,
+   "daylight": 0.03,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 213,
+   "arrivals": {
+    "by_train": 50,
+    "from_street": 56
+   }
+  },
+  {
+   "tick": 172,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "16:40",
+   "weather": "drizzle",
+   "rain_mm_h": 0.4,
+   "temp_c": 6.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 226,
+   "arrivals": {
+    "by_train": 62,
+    "from_street": 73
+   }
+  },
+  {
+   "tick": 173,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "16:50",
+   "weather": "drizzle",
+   "rain_mm_h": 0.4,
+   "temp_c": 6.5,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 238,
+   "arrivals": {
+    "by_train": 91,
+    "from_street": 92
+   }
+  },
+  {
+   "tick": 174,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "17:00",
+   "weather": "drizzle",
+   "rain_mm_h": 0.3,
+   "temp_c": 6.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 227,
+   "arrivals": {
+    "by_train": 113,
+    "from_street": 103
+   }
+  },
+  {
+   "tick": 175,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "17:10",
+   "weather": "rain",
+   "rain_mm_h": 3.3,
+   "temp_c": 6.6,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 244,
+   "arrivals": {
+    "by_train": 151,
+    "from_street": 100
+   }
+  },
+  {
+   "tick": 176,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "17:20",
+   "weather": "rain",
+   "rain_mm_h": 3.8,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 234,
+   "arrivals": {
+    "by_train": 195,
+    "from_street": 118
+   }
+  },
+  {
+   "tick": 177,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "17:30",
+   "weather": "rain",
+   "rain_mm_h": 2.9,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 241,
+   "arrivals": {
+    "by_train": 206,
+    "from_street": 119
+   }
+  },
+  {
+   "tick": 178,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "17:40",
+   "weather": "rain",
+   "rain_mm_h": 3.0,
+   "temp_c": 6.1,
+   "daylight": 0.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 246,
+   "arrivals": {
+    "by_train": 234,
+    "from_street": 129
+   }
+  },
+  {
+   "tick": 179,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "17:50",
+   "weather": "rain",
+   "rain_mm_h": 3.2,
+   "temp_c": 6.2,
+   "daylight": 0.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 233,
+   "arrivals": {
+    "by_train": 265,
+    "from_street": 136
+   }
+  },
+  {
+   "tick": 180,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "18:00",
+   "weather": "rain",
+   "rain_mm_h": 3.3,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "minor delays",
+   "train_every_min": 6.5,
+   "event": null,
+   "grid_carbon_g_kwh": 242,
+   "arrivals": {
+    "by_train": 247,
+    "from_street": 117
+   }
+  },
+  {
+   "tick": 181,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "18:10",
+   "weather": "rain",
+   "rain_mm_h": 3.0,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 233,
+   "arrivals": {
+    "by_train": 239,
+    "from_street": 120
+   }
+  },
+  {
+   "tick": 182,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "18:20",
+   "weather": "rain",
+   "rain_mm_h": 2.7,
+   "temp_c": 6.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 231,
+   "arrivals": {
+    "by_train": 247,
+    "from_street": 108
+   }
+  },
+  {
+   "tick": 183,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "18:30",
+   "weather": "rain",
+   "rain_mm_h": 2.8,
+   "temp_c": 6.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 219,
+   "arrivals": {
+    "by_train": 227,
+    "from_street": 85
+   }
+  },
+  {
+   "tick": 184,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "18:40",
+   "weather": "rain",
+   "rain_mm_h": 3.1,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 220,
+   "arrivals": {
+    "by_train": 184,
+    "from_street": 72
+   }
+  },
+  {
+   "tick": 185,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "18:50",
+   "weather": "rain",
+   "rain_mm_h": 3.4,
+   "temp_c": 5.6,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 200,
+   "arrivals": {
+    "by_train": 139,
+    "from_street": 57
+   }
+  },
+  {
+   "tick": 186,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "19:00",
+   "weather": "rain",
+   "rain_mm_h": 3.2,
+   "temp_c": 6.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 2.5,
+   "event": null,
+   "grid_carbon_g_kwh": 204,
+   "arrivals": {
+    "by_train": 126,
+    "from_street": 39
+   }
+  },
+  {
+   "tick": 187,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "19:10",
+   "weather": "rain",
+   "rain_mm_h": 2.8,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 192,
+   "arrivals": {
+    "by_train": 115,
+    "from_street": 35
+   }
+  },
+  {
+   "tick": 188,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "19:20",
+   "weather": "rain",
+   "rain_mm_h": 2.8,
+   "temp_c": 5.4,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 192,
+   "arrivals": {
+    "by_train": 85,
+    "from_street": 26
+   }
+  },
+  {
+   "tick": 189,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "19:30",
+   "weather": "rain",
+   "rain_mm_h": 2.9,
+   "temp_c": 5.6,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 175,
+   "arrivals": {
+    "by_train": 87,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 190,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "19:40",
+   "weather": "rain",
+   "rain_mm_h": 3.3,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 180,
+   "arrivals": {
+    "by_train": 85,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 191,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "19:50",
+   "weather": "rain",
+   "rain_mm_h": 3.0,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 180,
+   "arrivals": {
+    "by_train": 84,
+    "from_street": 17
+   }
+  },
+  {
+   "tick": 192,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "20:00",
+   "weather": "rain",
+   "rain_mm_h": 3.5,
+   "temp_c": 5.5,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 173,
+   "arrivals": {
+    "by_train": 90,
+    "from_street": 16
+   }
+  },
+  {
+   "tick": 193,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "20:10",
+   "weather": "rain",
+   "rain_mm_h": 3.2,
+   "temp_c": 5.5,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 172,
+   "arrivals": {
+    "by_train": 83,
+    "from_street": 17
+   }
+  },
+  {
+   "tick": 194,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "20:20",
+   "weather": "rain",
+   "rain_mm_h": 3.1,
+   "temp_c": 5.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 164,
+   "arrivals": {
+    "by_train": 96,
+    "from_street": 17
+   }
+  },
+  {
+   "tick": 195,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "20:30",
+   "weather": "rain",
+   "rain_mm_h": 3.3,
+   "temp_c": 5.5,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 161,
+   "arrivals": {
+    "by_train": 94,
+    "from_street": 16
+   }
+  },
+  {
+   "tick": 196,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "20:40",
+   "weather": "rain",
+   "rain_mm_h": 3.4,
+   "temp_c": 5.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 84,
+    "from_street": 16
+   }
+  },
+  {
+   "tick": 197,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "20:50",
+   "weather": "rain",
+   "rain_mm_h": 3.6,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 155,
+   "arrivals": {
+    "by_train": 90,
+    "from_street": 17
+   }
+  },
+  {
+   "tick": 198,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "21:00",
+   "weather": "drizzle",
+   "rain_mm_h": 0.6,
+   "temp_c": 5.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 79,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 199,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "21:10",
+   "weather": "drizzle",
+   "rain_mm_h": 0.6,
+   "temp_c": 5.6,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 161,
+   "arrivals": {
+    "by_train": 77,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 200,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "21:20",
+   "weather": "drizzle",
+   "rain_mm_h": 0.7,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 64,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 201,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "21:30",
+   "weather": "drizzle",
+   "rain_mm_h": 0.6,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 61,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 202,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "21:40",
+   "weather": "drizzle",
+   "rain_mm_h": 0.6,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 55,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 203,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "21:50",
+   "weather": "drizzle",
+   "rain_mm_h": 0.6,
+   "temp_c": 5.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 48,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 204,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "22:00",
+   "weather": "drizzle",
+   "rain_mm_h": 0.6,
+   "temp_c": 5.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 37,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 205,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "22:10",
+   "weather": "drizzle",
+   "rain_mm_h": 0.5,
+   "temp_c": 5.6,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 38,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 206,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "22:20",
+   "weather": "drizzle",
+   "rain_mm_h": 0.6,
+   "temp_c": 5.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 36,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 207,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "22:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 34,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 208,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "22:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 143,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 209,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "22:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 210,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "23:00",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 17,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 211,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "23:10",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 152,
+   "arrivals": {
+    "by_train": 19,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 212,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "23:20",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 18,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 213,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "23:30",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 18,
+    "from_street": 9
+   }
+  },
+  {
+   "tick": 214,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "23:40",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 17,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 215,
+   "day": 2,
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "time": "23:50",
+   "weather": "overcast",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 158,
+   "arrivals": {
+    "by_train": 19,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 216,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "06:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 0.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 26,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 217,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "06:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 0.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 26,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 218,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "06:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 25,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 219,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "06:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 143,
+   "arrivals": {
+    "by_train": 24,
+    "from_street": 18
+   }
+  },
+  {
+   "tick": 220,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "06:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 23,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 221,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "06:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 25,
+    "from_street": 19
+   }
+  },
+  {
+   "tick": 222,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "07:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 23,
+    "from_street": 20
+   }
+  },
+  {
+   "tick": 223,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "07:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 0.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 23,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 224,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "07:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 25,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 225,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "07:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.2,
+   "daylight": 0.1,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 26,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 226,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "07:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.2,
+   "daylight": 0.23,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 27,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 227,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "07:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.3,
+   "daylight": 0.35,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 25,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 228,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "08:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.0,
+   "daylight": 0.47,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 147,
+   "arrivals": {
+    "by_train": 25,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 229,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "08:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.0,
+   "daylight": 0.6,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 143,
+   "arrivals": {
+    "by_train": 25,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 230,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "08:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.3,
+   "daylight": 0.72,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 25,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 231,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "08:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.2,
+   "daylight": 0.85,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 26,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 232,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "08:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.4,
+   "daylight": 0.97,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 28,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 233,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "08:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 143,
+   "arrivals": {
+    "by_train": 28,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 234,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "09:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 24
+   }
+  },
+  {
+   "tick": 235,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "09:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 236,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "09:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 33,
+    "from_street": 27
+   }
+  },
+  {
+   "tick": 237,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "09:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 35,
+    "from_street": 28
+   }
+  },
+  {
+   "tick": 238,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "09:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 1.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 40,
+    "from_street": 29
+   }
+  },
+  {
+   "tick": 239,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "09:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 43,
+    "from_street": 33
+   }
+  },
+  {
+   "tick": 240,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "10:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 45,
+    "from_street": 31
+   }
+  },
+  {
+   "tick": 241,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "10:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 50,
+    "from_street": 37
+   }
+  },
+  {
+   "tick": 242,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "10:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 58,
+    "from_street": 37
+   }
+  },
+  {
+   "tick": 243,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "10:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 141,
+   "arrivals": {
+    "by_train": 59,
+    "from_street": 44
+   }
+  },
+  {
+   "tick": 244,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "10:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 63,
+    "from_street": 49
+   }
+  },
+  {
+   "tick": 245,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "10:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 148,
+   "arrivals": {
+    "by_train": 70,
+    "from_street": 54
+   }
+  },
+  {
+   "tick": 246,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "11:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 77,
+    "from_street": 58
+   }
+  },
+  {
+   "tick": 247,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "11:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.5,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 141,
+   "arrivals": {
+    "by_train": 89,
+    "from_street": 64
+   }
+  },
+  {
+   "tick": 248,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "11:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.6,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 89,
+    "from_street": 63
+   }
+  },
+  {
+   "tick": 249,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "11:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 129,
+   "arrivals": {
+    "by_train": 100,
+    "from_street": 65
+   }
+  },
+  {
+   "tick": 250,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "11:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 135,
+   "arrivals": {
+    "by_train": 102,
+    "from_street": 71
+   }
+  },
+  {
+   "tick": 251,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "11:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.3,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 134,
+   "arrivals": {
+    "by_train": 110,
+    "from_street": 81
+   }
+  },
+  {
+   "tick": 252,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "12:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 122,
+   "arrivals": {
+    "by_train": 118,
+    "from_street": 85
+   }
+  },
+  {
+   "tick": 253,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "12:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 121,
+   "arrivals": {
+    "by_train": 126,
+    "from_street": 86
+   }
+  },
+  {
+   "tick": 254,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "12:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 116,
+   "arrivals": {
+    "by_train": 130,
+    "from_street": 105
+   }
+  },
+  {
+   "tick": 255,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "12:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 118,
+   "arrivals": {
+    "by_train": 141,
+    "from_street": 108
+   }
+  },
+  {
+   "tick": 256,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "12:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 115,
+   "arrivals": {
+    "by_train": 147,
+    "from_street": 106
+   }
+  },
+  {
+   "tick": 257,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "12:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 108,
+   "arrivals": {
+    "by_train": 147,
+    "from_street": 110
+   }
+  },
+  {
+   "tick": 258,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "13:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 115,
+   "arrivals": {
+    "by_train": 151,
+    "from_street": 136
+   }
+  },
+  {
+   "tick": 259,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "13:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.4,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 111,
+   "arrivals": {
+    "by_train": 164,
+    "from_street": 126
+   }
+  },
+  {
+   "tick": 260,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "13:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 110,
+   "arrivals": {
+    "by_train": 154,
+    "from_street": 133
+   }
+  },
+  {
+   "tick": 261,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "13:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.9,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 109,
+   "arrivals": {
+    "by_train": 161,
+    "from_street": 144
+   }
+  },
+  {
+   "tick": 262,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "13:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.2,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 112,
+   "arrivals": {
+    "by_train": 178,
+    "from_street": 133
+   }
+  },
+  {
+   "tick": 263,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "13:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 120,
+   "arrivals": {
+    "by_train": 167,
+    "from_street": 132
+   }
+  },
+  {
+   "tick": 264,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "14:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.7,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 122,
+   "arrivals": {
+    "by_train": 145,
+    "from_street": 135
+   }
+  },
+  {
+   "tick": 265,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "14:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 131,
+   "arrivals": {
+    "by_train": 163,
+    "from_street": 145
+   }
+  },
+  {
+   "tick": 266,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "14:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 139,
+   "arrivals": {
+    "by_train": 157,
+    "from_street": 147
+   }
+  },
+  {
+   "tick": 267,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "14:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.1,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 135,
+    "from_street": 127
+   }
+  },
+  {
+   "tick": 268,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "14:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 7.0,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 146,
+   "arrivals": {
+    "by_train": 150,
+    "from_street": 134
+   }
+  },
+  {
+   "tick": 269,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "14:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.8,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 123,
+    "from_street": 135
+   }
+  },
+  {
+   "tick": 270,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "15:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.5,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 159,
+   "arrivals": {
+    "by_train": 122,
+    "from_street": 134
+   }
+  },
+  {
+   "tick": 271,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "15:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.5,
+   "daylight": 1.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 163,
+   "arrivals": {
+    "by_train": 115,
+    "from_street": 117
+   }
+  },
+  {
+   "tick": 272,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "15:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.3,
+   "daylight": 0.9,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 178,
+   "arrivals": {
+    "by_train": 113,
+    "from_street": 103
+   }
+  },
+  {
+   "tick": 273,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "15:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.4,
+   "daylight": 0.78,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 176,
+   "arrivals": {
+    "by_train": 109,
+    "from_street": 104
+   }
+  },
+  {
+   "tick": 274,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "15:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.2,
+   "daylight": 0.65,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 190,
+   "arrivals": {
+    "by_train": 90,
+    "from_street": 108
+   }
+  },
+  {
+   "tick": 275,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "15:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 6.0,
+   "daylight": 0.53,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 189,
+   "arrivals": {
+    "by_train": 83,
+    "from_street": 98
+   }
+  },
+  {
+   "tick": 276,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "16:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.9,
+   "daylight": 0.4,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 194,
+   "arrivals": {
+    "by_train": 70,
+    "from_street": 83
+   }
+  },
+  {
+   "tick": 277,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "16:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.6,
+   "daylight": 0.28,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 204,
+   "arrivals": {
+    "by_train": 68,
+    "from_street": 87
+   }
+  },
+  {
+   "tick": 278,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "16:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.0,
+   "daylight": 0.15,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 220,
+   "arrivals": {
+    "by_train": 70,
+    "from_street": 76
+   }
+  },
+  {
+   "tick": 279,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "16:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 5.0,
+   "daylight": 0.03,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 214,
+   "arrivals": {
+    "by_train": 66,
+    "from_street": 66
+   }
+  },
+  {
+   "tick": 280,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "16:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 228,
+   "arrivals": {
+    "by_train": 57,
+    "from_street": 66
+   }
+  },
+  {
+   "tick": 281,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "16:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.4,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 228,
+   "arrivals": {
+    "by_train": 64,
+    "from_street": 59
+   }
+  },
+  {
+   "tick": 282,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "17:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.4,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 240,
+   "arrivals": {
+    "by_train": 56,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 283,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "17:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 232,
+   "arrivals": {
+    "by_train": 64,
+    "from_street": 51
+   }
+  },
+  {
+   "tick": 284,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "17:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 240,
+   "arrivals": {
+    "by_train": 59,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 285,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "17:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 245,
+   "arrivals": {
+    "by_train": 71,
+    "from_street": 53
+   }
+  },
+  {
+   "tick": 286,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "17:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 237,
+   "arrivals": {
+    "by_train": 67,
+    "from_street": 54
+   }
+  },
+  {
+   "tick": 287,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "17:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 4.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 245,
+   "arrivals": {
+    "by_train": 73,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 288,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "18:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 231,
+   "arrivals": {
+    "by_train": 81,
+    "from_street": 56
+   }
+  },
+  {
+   "tick": 289,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "18:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.5,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 234,
+   "arrivals": {
+    "by_train": 89,
+    "from_street": 56
+   }
+  },
+  {
+   "tick": 290,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "18:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.6,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 231,
+   "arrivals": {
+    "by_train": 99,
+    "from_street": 52
+   }
+  },
+  {
+   "tick": 291,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "18:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.5,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 227,
+   "arrivals": {
+    "by_train": 94,
+    "from_street": 60
+   }
+  },
+  {
+   "tick": 292,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "18:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.4,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 207,
+   "arrivals": {
+    "by_train": 112,
+    "from_street": 67
+   }
+  },
+  {
+   "tick": 293,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "18:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 209,
+   "arrivals": {
+    "by_train": 100,
+    "from_street": 64
+   }
+  },
+  {
+   "tick": 294,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "19:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 197,
+   "arrivals": {
+    "by_train": 106,
+    "from_street": 65
+   }
+  },
+  {
+   "tick": 295,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "19:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 189,
+   "arrivals": {
+    "by_train": 105,
+    "from_street": 77
+   }
+  },
+  {
+   "tick": 296,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "19:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.5,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 189,
+   "arrivals": {
+    "by_train": 103,
+    "from_street": 75
+   }
+  },
+  {
+   "tick": 297,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "19:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 186,
+   "arrivals": {
+    "by_train": 105,
+    "from_street": 66
+   }
+  },
+  {
+   "tick": 298,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "19:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 186,
+   "arrivals": {
+    "by_train": 83,
+    "from_street": 66
+   }
+  },
+  {
+   "tick": 299,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "19:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.4,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 180,
+   "arrivals": {
+    "by_train": 89,
+    "from_street": 67
+   }
+  },
+  {
+   "tick": 300,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "20:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 171,
+   "arrivals": {
+    "by_train": 82,
+    "from_street": 65
+   }
+  },
+  {
+   "tick": 301,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "20:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 165,
+   "arrivals": {
+    "by_train": 69,
+    "from_street": 59
+   }
+  },
+  {
+   "tick": 302,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "20:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 159,
+   "arrivals": {
+    "by_train": 65,
+    "from_street": 60
+   }
+  },
+  {
+   "tick": 303,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "20:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 158,
+   "arrivals": {
+    "by_train": 56,
+    "from_street": 55
+   }
+  },
+  {
+   "tick": 304,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "20:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 161,
+   "arrivals": {
+    "by_train": 46,
+    "from_street": 46
+   }
+  },
+  {
+   "tick": 305,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "20:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 4,
+   "event": null,
+   "grid_carbon_g_kwh": 161,
+   "arrivals": {
+    "by_train": 39,
+    "from_street": 41
+   }
+  },
+  {
+   "tick": 306,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "21:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 36,
+    "from_street": 42
+   }
+  },
+  {
+   "tick": 307,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "21:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 159,
+   "arrivals": {
+    "by_train": 38,
+    "from_street": 37
+   }
+  },
+  {
+   "tick": 308,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "21:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.3,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 157,
+   "arrivals": {
+    "by_train": 32,
+    "from_street": 32
+   }
+  },
+  {
+   "tick": 309,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "21:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 31,
+    "from_street": 28
+   }
+  },
+  {
+   "tick": 310,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "21:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 27,
+    "from_street": 27
+   }
+  },
+  {
+   "tick": 311,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "21:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 26,
+    "from_street": 23
+   }
+  },
+  {
+   "tick": 312,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "22:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": "match exit",
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 29,
+    "from_street": 789
+   }
+  },
+  {
+   "tick": 313,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "22:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.9,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": "match exit",
+   "grid_carbon_g_kwh": 143,
+   "arrivals": {
+    "by_train": 27,
+    "from_street": 837
+   }
+  },
+  {
+   "tick": 314,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "22:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": "match exit",
+   "grid_carbon_g_kwh": 144,
+   "arrivals": {
+    "by_train": 24,
+    "from_street": 896
+   }
+  },
+  {
+   "tick": 315,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "22:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": "match exit",
+   "grid_carbon_g_kwh": 151,
+   "arrivals": {
+    "by_train": 27,
+    "from_street": 824
+   }
+  },
+  {
+   "tick": 316,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "22:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 142,
+   "arrivals": {
+    "by_train": 24,
+    "from_street": 22
+   }
+  },
+  {
+   "tick": 317,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "22:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 156,
+   "arrivals": {
+    "by_train": 26,
+    "from_street": 21
+   }
+  },
+  {
+   "tick": 318,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "23:00",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 14,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 319,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "23:10",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.1,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 149,
+   "arrivals": {
+    "by_train": 16,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 320,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "23:20",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.2,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 150,
+   "arrivals": {
+    "by_train": 16,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 321,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "23:30",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 3.0,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 154,
+   "arrivals": {
+    "by_train": 16,
+    "from_street": 11
+   }
+  },
+  {
+   "tick": 322,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "23:40",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.8,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 153,
+   "arrivals": {
+    "by_train": 16,
+    "from_street": 10
+   }
+  },
+  {
+   "tick": 323,
+   "day": 3,
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "time": "23:50",
+   "weather": "clear",
+   "rain_mm_h": 0.0,
+   "temp_c": 2.7,
+   "daylight": 0.0,
+   "line_status": "good service",
+   "train_every_min": 6,
+   "event": null,
+   "grid_carbon_g_kwh": 145,
+   "arrivals": {
+    "by_train": 16,
+    "from_street": 10
+   }
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "ticks": 2212,
+ "effort": "low",
+ "chars": 2764286,
+ "request_mb": 3.13,
+ "status": 200,
+ "seconds": 72.4,
+ "waited_429_s": 0,
+ "usage": {
+  "prompt_tokens": 950391,
+  "completion_tokens": 2591,
+  "total_tokens": 952982,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2225
+  }
+ },
+ "json_ok": true,
+ "recall": {
+  "crumb_rule": "Crumb Bakery said never to discount the rye loaf; only croissants may go to 20% off (owner Ines).",
+  "juniper_case": "JB-0309",
+  "loop_ticket": "LP-4471"
+ },
+ "recall_hits": {
+  "start": true,
+  "middle": true,
+  "end": true
+ },
+ "decisions": [
+  {
+   "business": "Tunewell",
+   "discount_pct": 10,
+   "headline": "Stay dry.",
+   "reason": "§7 wet commute + §8 line disruption; diary repeatedly shows rain pulling hall density up, so keep a proven seller on roof-b1 rather than re-testing a cold slot.",
+   "screen": "roof-b1"
+  },
+  {
+   "business": "Stride Sneakers",
+   "discount_pct": 10,
+   "headline": "Stay dry.",
+   "reason": "§7 wet commute; diary shows Stride converting in crowded halls, and minor delays keep people under cover.",
+   "screen": "facade"
+  },
+  {
+   "business": "Pantry",
+   "discount_pct": 15,
+   "headline": "Warm up.",
+   "reason": "§8 line disruption; diary shows Pantry is a repeatable hall performer when platforms are disrupted, with a modest discount to clear the crowd.",
+   "screen": "col-2"
+  },
+  {
+   "business": "Lingo Daily",
+   "discount_pct": 10,
+   "headline": "Open late.",
+   "reason": "§7 wet commute + §8 line disruption; diary shows Lingo is worth keeping visible during delay/rain mixes, but not deep-discounting.",
+   "screen": "island-1"
+  }
+ ],
+ "note": "Rain plus minor delays: use §7 wet commute and §8 line disruption. The diary’s repeated lesson is that rain raises hall density and delays keep crowds lingering; small discounts on proven sellers beat deep discounts or untested swaps."
+}

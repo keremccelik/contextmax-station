@@ -1,0 +1,139 @@
+{
+ "off": {
+  "visits": 7288,
+  "visits_with_purchase": 670,
+  "purchases": 719,
+  "revenue": 3353.33,
+  "discount_spent": 56.82,
+  "by_business": {
+   "cobble-last": {
+    "sales": 11,
+    "revenue": 98.0,
+    "discount": 0.0
+   },
+   "crumb": {
+    "sales": 146,
+    "revenue": 512.48,
+    "discount": 9.52
+   },
+   "fieldhouse": {
+    "sales": 10,
+    "revenue": 67.5,
+    "discount": 0.0
+   },
+   "halden-kino": {
+    "sales": 5,
+    "revenue": 51.45,
+    "discount": 4.05
+   },
+   "halden-roast": {
+    "sales": 329,
+    "revenue": 1077.24,
+    "discount": 8.16
+   },
+   "juniper": {
+    "sales": 73,
+    "revenue": 461.56,
+    "discount": 31.04
+   },
+   "kiln-thread": {
+    "sales": 19,
+    "revenue": 330.0,
+    "discount": 0.0
+   },
+   "loop": {
+    "sales": 43,
+    "revenue": 97.65,
+    "discount": 0.0
+   },
+   "noodle-yard": {
+    "sales": 78,
+    "revenue": 582.45,
+    "discount": 4.05
+   },
+   "stride": {
+    "sales": 5,
+    "revenue": 75.0,
+    "discount": 0.0
+   }
+  },
+  "next_choices": {
+   "leave": 4474,
+   "train": 2580,
+   "linger": 2079,
+   "stop": 1398
+  },
+  "decisions": 13296
+ },
+ "on": {
+  "visits": 7288,
+  "visits_with_purchase": 926,
+  "purchases": 1005,
+  "revenue": 4285.65,
+  "discount_spent": 73.79,
+  "by_business": {
+   "cobble-last": {
+    "sales": 17,
+    "revenue": 156.0,
+    "discount": 0.0
+   },
+   "crumb": {
+    "sales": 128,
+    "revenue": 428.52,
+    "discount": 8.68
+   },
+   "fieldhouse": {
+    "sales": 9,
+    "revenue": 66.0,
+    "discount": 0.0
+   },
+   "halden-kino": {
+    "sales": 6,
+    "revenue": 65.0,
+    "discount": 0.0
+   },
+   "halden-roast": {
+    "sales": 609,
+    "revenue": 1865.86,
+    "discount": 11.64
+   },
+   "juniper": {
+    "sales": 83,
+    "revenue": 523.88,
+    "discount": 44.02
+   },
+   "kiln-thread": {
+    "sales": 15,
+    "revenue": 286.0,
+    "discount": 0.0
+   },
+   "loop": {
+    "sales": 52,
+    "revenue": 170.85,
+    "discount": 0.0
+   },
+   "noodle-yard": {
+    "sales": 76,
+    "revenue": 585.55,
+    "discount": 9.45
+   },
+   "pantry": {
+    "sales": 1,
+    "revenue": 2.99,
+    "discount": 0.0
+   },
+   "stride": {
+    "sales": 9,
+    "revenue": 135.0,
+    "discount": 0.0
+   }
+  },
+  "next_choices": {
+   "leave": 4477,
+   "train": 2539,
+   "linger": 2301,
+   "stop": 1769
+  },
+  "decisions": 14574
+ }
+}

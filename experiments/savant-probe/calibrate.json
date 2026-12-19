@@ -1,0 +1,62 @@
+{
+ "ticks": 12,
+ "effort": "low",
+ "chars": 15264,
+ "request_mb": 0.02,
+ "status": 200,
+ "seconds": 56.8,
+ "usage": {
+  "prompt_tokens": 5419,
+  "completion_tokens": 4273,
+  "total_tokens": 9692,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3846
+  }
+ },
+ "json_ok": true,
+ "recall": {
+  "loop_ticket": "LP-4471",
+  "crumb_rule": "Never discount the rye loaf; only croissants may go to 20% off.",
+  "juniper_case": "JB-0309"
+ },
+ "recall_hits": {
+  "start": true,
+  "middle": true,
+  "end": true
+ },
+ "decisions": [
+  {
+   "screen": "roof-b1",
+   "business": "Halden Line",
+   "headline": "Delays? We've got you.",
+   "discount_pct": 10,
+   "reason": "§8 line disruption: minor delays. Diary shows platform crowding after delays and Halden Line as a strong roof/platform performer (e.g. 29 and 21 sales after 20 min)."
+  },
+  {
+   "screen": "facade",
+   "business": "Pantry",
+   "headline": "Warm up.",
+   "discount_pct": 10,
+   "reason": "§7 wet commute: rain starting and hall density 0.81. Diary: rain pulls hall density up; facade Pantry at 10% converted 6 redemptions and 10 sales."
+  },
+  {
+   "screen": "col-2",
+   "business": "Lido Fields",
+   "headline": "Stay dry.",
+   "discount_pct": 10,
+   "reason": "§7 wet commute. Diary shows Lido Fields repeatedly strong (18, 25, 12 sales) and it was already tested on col-2; keep a modest discount."
+  },
+  {
+   "screen": "island-1",
+   "business": "Cobble & Last",
+   "headline": "Open late.",
+   "discount_pct": 10,
+   "reason": "§9 late evening plus §7 wet commute. Diary: island-1 Cobble & Last at 20% produced 6 redemptions; step down to 10% while keeping the late-evening message."
+  }
+ ],
+ "note": "Avoid Juniper Bar while JB-0309 pause is active; do not put Crumb Bakery on a generic discount because of NOTE-B.",
+ "tokens_per_tick": 452
+}

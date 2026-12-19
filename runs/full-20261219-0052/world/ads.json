@@ -1,0 +1,469 @@
+{
+ "about": "Ready-made ads, written the way an ordinary agency would. The world without Savant rotates them evenly among businesses that are open. Savant may reuse them or write its own.",
+ "limits": {
+  "headline": 20,
+  "line": 44,
+  "chip": 12
+ },
+ "ads": [
+  {
+   "id": "halden-roast-01",
+   "business": "halden-roast",
+   "product": "Flat white",
+   "price": 3.4,
+   "headline": "Flat white.",
+   "line": "Two minutes away, by Gate B",
+   "chip": "£3.40"
+  },
+  {
+   "id": "halden-roast-02",
+   "business": "halden-roast",
+   "product": "Hot chocolate",
+   "price": 3.5,
+   "headline": "Warm up.",
+   "line": "Hot drinks under the square, Gate B",
+   "chip": "£3.50"
+  },
+  {
+   "id": "halden-roast-03",
+   "business": "halden-roast",
+   "product": "Filter coffee",
+   "price": 2.6,
+   "headline": "Filter first.",
+   "line": "Batch brew, ready before your train",
+   "chip": "£2.60"
+  },
+  {
+   "id": "halden-roast-04",
+   "business": "halden-roast",
+   "product": "Oat latte",
+   "price": 3.8,
+   "headline": "Oat, always.",
+   "line": "Oat latte by Gate B",
+   "chip": "£3.80"
+  },
+  {
+   "id": "halden-roast-05",
+   "business": "halden-roast",
+   "product": "Cardamom bun",
+   "price": 3.2,
+   "headline": "Bun o'clock.",
+   "line": "Cardamom buns, baked this morning",
+   "chip": "£3.20"
+  },
+  {
+   "id": "crumb-01",
+   "business": "crumb",
+   "product": "Butter croissant",
+   "price": 2.6,
+   "headline": "Still warm.",
+   "line": "Butter croissants from the hall oven",
+   "chip": "£2.60"
+  },
+  {
+   "id": "crumb-02",
+   "business": "crumb",
+   "product": "Sausage roll",
+   "price": 3.6,
+   "headline": "Roll on.",
+   "line": "Sausage rolls, all day in the hall",
+   "chip": "£3.60"
+  },
+  {
+   "id": "crumb-03",
+   "business": "crumb",
+   "product": "Cheese toastie",
+   "price": 5.8,
+   "headline": "Melt.",
+   "line": "Cheese toastie, pressed to order",
+   "chip": "£5.80"
+  },
+  {
+   "id": "crumb-04",
+   "business": "crumb",
+   "product": "Sourdough loaf",
+   "price": 4.9,
+   "headline": "Take a loaf.",
+   "line": "Sourdough for the way home",
+   "chip": "£4.90"
+  },
+  {
+   "id": "crumb-05",
+   "business": "crumb",
+   "product": "Cinnamon knot",
+   "price": 3.1,
+   "headline": "Knot bad.",
+   "line": "Cinnamon knots by the escalators",
+   "chip": "£3.10"
+  },
+  {
+   "id": "noodle-yard-01",
+   "business": "noodle-yard",
+   "product": "Chicken ramen",
+   "price": 12.5,
+   "headline": "Slurp.",
+   "line": "Chicken ramen, a minute up on the square",
+   "chip": "£12.5"
+  },
+  {
+   "id": "noodle-yard-02",
+   "business": "noodle-yard",
+   "product": "Lunch box",
+   "price": 9.0,
+   "headline": "Lunch box.",
+   "line": "Rice, greens and gyoza to go",
+   "chip": "£9"
+  },
+  {
+   "id": "noodle-yard-03",
+   "business": "noodle-yard",
+   "product": "Tofu udon",
+   "price": 11.5,
+   "headline": "Udon night.",
+   "line": "Thick noodles, tofu, hot broth",
+   "chip": "£11.5"
+  },
+  {
+   "id": "noodle-yard-04",
+   "business": "noodle-yard",
+   "product": "Gyoza, six",
+   "price": 6.5,
+   "headline": "Six gyoza.",
+   "line": "Crisp, quick, to go",
+   "chip": "£6.50"
+  },
+  {
+   "id": "noodle-yard-05",
+   "business": "noodle-yard",
+   "product": "Miso soup",
+   "price": 3.5,
+   "headline": "Soup's on.",
+   "line": "Miso soup to warm your hands",
+   "chip": "£3.50"
+  },
+  {
+   "id": "juniper-01",
+   "business": "juniper",
+   "product": "Pint of pale ale",
+   "price": 6.8,
+   "headline": "After work.",
+   "line": "A pint on the square, a minute up",
+   "chip": "£6.80"
+  },
+  {
+   "id": "juniper-02",
+   "business": "juniper",
+   "product": "Alcohol-free spritz",
+   "price": 6.0,
+   "headline": "Zero proof.",
+   "line": "Alcohol-free spritz on the square",
+   "chip": "£6"
+  },
+  {
+   "id": "juniper-03",
+   "business": "juniper",
+   "product": "Gin and tonic",
+   "price": 9.5,
+   "headline": "G and T.",
+   "line": "By the garden, a minute up",
+   "chip": "£9.50"
+  },
+  {
+   "id": "juniper-04",
+   "business": "juniper",
+   "product": "Glass of house wine",
+   "price": 7.5,
+   "headline": "Red or white.",
+   "line": "House wine by the glass",
+   "chip": "£7.50"
+  },
+  {
+   "id": "juniper-05",
+   "business": "juniper",
+   "product": "Bar snacks",
+   "price": 4.5,
+   "headline": "Something small.",
+   "line": "Bar snacks till midnight",
+   "chip": "£4.50"
+  },
+  {
+   "id": "stride-01",
+   "business": "stride",
+   "product": "Everyday runner",
+   "price": 95,
+   "headline": "New run.",
+   "line": "Everyday runners at Exit A",
+   "chip": "£95"
+  },
+  {
+   "id": "stride-02",
+   "business": "stride",
+   "product": "Waterproof trainer",
+   "price": 110,
+   "headline": "Dry feet.",
+   "line": "Waterproof trainers at Exit A",
+   "chip": "£110"
+  },
+  {
+   "id": "stride-03",
+   "business": "stride",
+   "product": "Court classic",
+   "price": 85,
+   "headline": "Court classic.",
+   "line": "White leather, goes with anything",
+   "chip": "£85"
+  },
+  {
+   "id": "stride-04",
+   "business": "stride",
+   "product": "Trail runner",
+   "price": 120,
+   "headline": "Go off road.",
+   "line": "Trail runners with real grip",
+   "chip": "£120"
+  },
+  {
+   "id": "stride-05",
+   "business": "stride",
+   "product": "Running socks, three pairs",
+   "price": 15,
+   "headline": "Fresh socks.",
+   "line": "Three pairs of running socks",
+   "chip": "£15"
+  },
+  {
+   "id": "cobble-last-01",
+   "business": "cobble-last",
+   "product": "Chelsea boot",
+   "price": 165,
+   "headline": "Built to last.",
+   "line": "Chelsea boots, made to be resoled",
+   "chip": "£165"
+  },
+  {
+   "id": "cobble-last-02",
+   "business": "cobble-last",
+   "product": "Heel repair while you wait",
+   "price": 18,
+   "headline": "Heel fixed.",
+   "line": "Heel repair while you wait, Exit B",
+   "chip": "£18"
+  },
+  {
+   "id": "cobble-last-03",
+   "business": "cobble-last",
+   "product": "Shoe shine",
+   "price": 8,
+   "headline": "Shine on.",
+   "line": "A proper shoe shine at Exit B",
+   "chip": "£8"
+  },
+  {
+   "id": "cobble-last-04",
+   "business": "cobble-last",
+   "product": "Rain boot",
+   "price": 70,
+   "headline": "Puddle ready.",
+   "line": "Rain boots by Exit B",
+   "chip": "£70"
+  },
+  {
+   "id": "cobble-last-05",
+   "business": "cobble-last",
+   "product": "Leather loafer",
+   "price": 140,
+   "headline": "Loafer season.",
+   "line": "Leather loafers for the office",
+   "chip": "£140"
+  },
+  {
+   "id": "kiln-thread-01",
+   "business": "kiln-thread",
+   "product": "Waxed-canvas umbrella",
+   "price": 28,
+   "headline": "Caught out?",
+   "line": "Waxed-canvas umbrellas at Exit B",
+   "chip": "£28"
+  },
+  {
+   "id": "kiln-thread-02",
+   "business": "kiln-thread",
+   "product": "Hand-knit wool scarf",
+   "price": 32,
+   "headline": "Wrap up.",
+   "line": "Hand-knit wool scarves",
+   "chip": "£32"
+  },
+  {
+   "id": "kiln-thread-03",
+   "business": "kiln-thread",
+   "product": "Stoneware mug",
+   "price": 18,
+   "headline": "Mug life.",
+   "line": "Stoneware mugs at Exit B",
+   "chip": "£18"
+  },
+  {
+   "id": "kiln-thread-04",
+   "business": "kiln-thread",
+   "product": "Linen tote bag",
+   "price": 16,
+   "headline": "Carry on.",
+   "line": "Linen tote bags",
+   "chip": "£16"
+  },
+  {
+   "id": "kiln-thread-05",
+   "business": "kiln-thread",
+   "product": "Beeswax candle",
+   "price": 14,
+   "headline": "Light up.",
+   "line": "Beeswax candles for long evenings",
+   "chip": "£14"
+  },
+  {
+   "id": "loop-01",
+   "business": "loop",
+   "product": "Single ride, 30 min",
+   "price": 1.65,
+   "headline": "Ride home.",
+   "line": "Bikes docked on the square",
+   "chip": "£1.65"
+  },
+  {
+   "id": "loop-02",
+   "business": "loop",
+   "product": "E-bike ride, 30 min",
+   "price": 3.3,
+   "headline": "E-bike it.",
+   "line": "Hills feel flat on an e-bike",
+   "chip": "£3.30"
+  },
+  {
+   "id": "loop-03",
+   "business": "loop",
+   "product": "Day pass",
+   "price": 5.0,
+   "headline": "Day pass.",
+   "line": "Unlimited 30-minute rides all day",
+   "chip": "£5"
+  },
+  {
+   "id": "loop-04",
+   "business": "loop",
+   "product": "Monthly pass",
+   "price": 20,
+   "headline": "Ride monthly.",
+   "line": "A monthly pass for daily riders",
+   "chip": "£20"
+  },
+  {
+   "id": "pantry-01",
+   "business": "pantry",
+   "product": "Dinner kit for two",
+   "price": 16,
+   "headline": "Stay in.",
+   "line": "Dinner kit for two, delivered tonight",
+   "chip": "£16"
+  },
+  {
+   "id": "pantry-02",
+   "business": "pantry",
+   "product": "Delivery fee",
+   "price": 2.99,
+   "headline": "Open late.",
+   "line": "Groceries to your door till 2am",
+   "chip": "Till 02:00"
+  },
+  {
+   "id": "pantry-03",
+   "business": "pantry",
+   "product": "Breakfast basket",
+   "price": 12,
+   "headline": "Breakfast, done.",
+   "line": "A breakfast basket at your door",
+   "chip": "£12"
+  },
+  {
+   "id": "pantry-04",
+   "business": "pantry",
+   "product": "Pantry Plus, monthly",
+   "price": 7.99,
+   "headline": "Pantry Plus.",
+   "line": "Free delivery on every order",
+   "chip": "£7.99"
+  },
+  {
+   "id": "halden-kino-01",
+   "business": "halden-kino",
+   "product": "Late show ticket",
+   "price": 9.5,
+   "headline": "Late show.",
+   "line": "Six minutes from here, tonight",
+   "chip": "£9.50"
+  },
+  {
+   "id": "halden-kino-02",
+   "business": "halden-kino",
+   "product": "Standard ticket",
+   "price": 13.5,
+   "headline": "Big screen.",
+   "line": "Films all day, six minutes away",
+   "chip": "£13.5"
+  },
+  {
+   "id": "halden-kino-03",
+   "business": "halden-kino",
+   "product": "Popcorn and drink",
+   "price": 8.0,
+   "headline": "Popcorn's on.",
+   "line": "Popcorn and a drink with your film",
+   "chip": "£8"
+  },
+  {
+   "id": "fieldhouse-01",
+   "business": "fieldhouse",
+   "product": "Day pass",
+   "price": 12,
+   "headline": "Move first.",
+   "line": "Day pass, three minutes from the station",
+   "chip": "£12"
+  },
+  {
+   "id": "fieldhouse-02",
+   "business": "fieldhouse",
+   "product": "Monthly membership",
+   "price": 45,
+   "headline": "Join today.",
+   "line": "Monthly membership at Fieldhouse",
+   "chip": "£45/mo"
+  },
+  {
+   "id": "fieldhouse-03",
+   "business": "fieldhouse",
+   "product": "Class drop-in",
+   "price": 15,
+   "headline": "Drop in.",
+   "line": "A class, no membership needed",
+   "chip": "£15"
+  },
+  {
+   "id": "fieldhouse-04",
+   "business": "fieldhouse",
+   "product": "Sauna session",
+   "price": 10,
+   "headline": "Heat up.",
+   "line": "Sauna session after work",
+   "chip": "£10"
+  },
+  {
+   "id": "fieldhouse-05",
+   "business": "fieldhouse",
+   "product": "Protein shake",
+   "price": 4.5,
+   "headline": "Refuel.",
+   "line": "Protein shake at the front desk",
+   "chip": "£4.50"
+  }
+ ]
+}

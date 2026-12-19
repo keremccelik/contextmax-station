@@ -1,0 +1,193 @@
+{
+ "run": "full-20261219-0052",
+ "visits_run": 7288,
+ "excluded": {
+  "ticks": [
+   312,
+   323
+  ],
+  "visits": 413,
+  "reason": "Snap outage: decisions in these ticks of the \"on\" world fell back to uniform probabilities. Every visit with an event in these ticks is left out of the comparison in both worlds."
+ },
+ "visits": 6875,
+ "all": {
+  "visits": 6875,
+  "buyers_off": 634,
+  "buyers_on": 835,
+  "only_on": 273,
+  "only_off": 72,
+  "mcnemar_p": 0.0,
+  "revenue_off": 3119.73,
+  "revenue_on": 3659.96,
+  "revenue_lift_pct": 17.3,
+  "revenue_diff_per_visit": 0.079,
+  "ci95_per_visit": [
+   0.042,
+   0.114
+  ]
+ },
+ "day 1": {
+  "visits": 2736,
+  "buyers_off": 215,
+  "buyers_on": 281,
+  "only_on": 91,
+  "only_off": 25,
+  "mcnemar_p": 0.0,
+  "revenue_off": 1068.58,
+  "revenue_on": 1214.45,
+  "revenue_lift_pct": 13.7,
+  "revenue_diff_per_visit": 0.053,
+  "ci95_per_visit": [
+   0.006,
+   0.102
+  ]
+ },
+ "day 2": {
+  "visits": 2631,
+  "buyers_off": 272,
+  "buyers_on": 350,
+  "only_on": 109,
+  "only_off": 31,
+  "mcnemar_p": 0.0,
+  "revenue_off": 1264.05,
+  "revenue_on": 1474.86,
+  "revenue_lift_pct": 16.7,
+  "revenue_diff_per_visit": 0.08,
+  "ci95_per_visit": [
+   0.015,
+   0.146
+  ]
+ },
+ "day 3": {
+  "visits": 1508,
+  "buyers_off": 147,
+  "buyers_on": 204,
+  "only_on": 73,
+  "only_off": 16,
+  "mcnemar_p": 0.0,
+  "revenue_off": 787.1,
+  "revenue_on": 970.65,
+  "revenue_lift_pct": 23.3,
+  "revenue_diff_per_visit": 0.122,
+  "ci95_per_visit": [
+   0.044,
+   0.205
+  ]
+ },
+ "by_business": {
+  "cobble-last": {
+   "off": {
+    "sales": 11,
+    "revenue": 98.0
+   },
+   "on": {
+    "sales": 17,
+    "revenue": 156.0
+   }
+  },
+  "crumb": {
+   "off": {
+    "sales": 146,
+    "revenue": 512.48
+   },
+   "on": {
+    "sales": 128,
+    "revenue": 428.52
+   }
+  },
+  "fieldhouse": {
+   "off": {
+    "sales": 10,
+    "revenue": 67.5
+   },
+   "on": {
+    "sales": 9,
+    "revenue": 66.0
+   }
+  },
+  "halden-kino": {
+   "off": {
+    "sales": 5,
+    "revenue": 51.45
+   },
+   "on": {
+    "sales": 1,
+    "revenue": 9.5
+   }
+  },
+  "halden-roast": {
+   "off": {
+    "sales": 323,
+    "revenue": 1056.94
+   },
+   "on": {
+    "sales": 577,
+    "revenue": 1758.16
+   }
+  },
+  "juniper": {
+   "off": {
+    "sales": 54,
+    "revenue": 324.56
+   },
+   "on": {
+    "sales": 57,
+    "revenue": 337.68
+   }
+  },
+  "kiln-thread": {
+   "off": {
+    "sales": 19,
+    "revenue": 330.0
+   },
+   "on": {
+    "sales": 15,
+    "revenue": 286.0
+   }
+  },
+  "loop": {
+   "off": {
+    "sales": 41,
+    "revenue": 94.35
+   },
+   "on": {
+    "sales": 39,
+    "revenue": 96.05
+   }
+  },
+  "noodle-yard": {
+   "off": {
+    "sales": 67,
+    "revenue": 509.45
+   },
+   "on": {
+    "sales": 53,
+    "revenue": 387.05
+   }
+  },
+  "stride": {
+   "off": {
+    "sales": 5,
+    "revenue": 75.0
+   },
+   "on": {
+    "sales": 9,
+    "revenue": 135.0
+   }
+  }
+ },
+ "discount_spent": {
+  "off": 56.82,
+  "on": 73.79
+ },
+ "savant": {
+  "calls": 324,
+  "errors": 0,
+  "seconds_p50": 8.0,
+  "seconds_p90": 18.4,
+  "last_prompt_tokens": 287405,
+  "cached_share": 0.52,
+  "rejected": 1,
+  "new_copy": 1
+ }
+}

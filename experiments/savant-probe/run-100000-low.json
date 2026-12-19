@@ -1,0 +1,61 @@
+{
+ "ticks": 221,
+ "effort": "low",
+ "chars": 275797,
+ "request_mb": 0.31,
+ "status": 200,
+ "seconds": 48.7,
+ "usage": {
+  "prompt_tokens": 95038,
+  "completion_tokens": 3740,
+  "total_tokens": 98778,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3313
+  }
+ },
+ "json_ok": true,
+ "recall": {
+  "loop_ticket": "LP-4471",
+  "crumb_rule": "never discount the rye loaf; only croissants may go to 20% off",
+  "juniper_case": "JB-0309"
+ },
+ "recall_hits": {
+  "start": true,
+  "middle": true,
+  "end": true
+ },
+ "decisions": [
+  {
+   "screen": "roof-b1",
+   "business": "Noodle Yard",
+   "headline": "Stay dry.",
+   "discount_pct": 0,
+   "reason": "§7 wet commute: rain is starting and hall density is 0.81, so keep a warm/dry message and avoid a deep discount. Diary tick 220 had Noodle Yard at 14; I’m also keeping Loop off roof screens while the LP-4471 bike-dock issue is live."
+  },
+  {
+   "screen": "facade",
+   "business": "Halden Market",
+   "headline": "Stay dry.",
+   "discount_pct": 10,
+   "reason": "§7 wet commute: hall crowd is high and Halden Market was one of the strongest recent sellers (16 at tick 220). Shallow 10% only, because diary notes repeatedly show noisy lift estimates and discount spend that is not always earned."
+  },
+  {
+   "screen": "col-2",
+   "business": "Reel Box",
+   "headline": "Open late.",
+   "discount_pct": 10,
+   "reason": "§8 line disruption for the minor delays, plus §7 for rain: keep the screen-specific winner. Reel Box on col-2 returned sales_after_20min 22 at tick 220, so repeat it with a small discount rather than rotating blindly."
+  },
+  {
+   "screen": "island-1",
+   "business": "Lido Fields",
+   "headline": "Warm up.",
+   "discount_pct": 15,
+   "reason": "§7 wet commute: Lido Fields was the top recent seller at tick 220 (19). Use 15% to convert the dense hall crowd, but no deeper because diary notes show frequent low or negative lift estimates after discounts."
+  }
+ ],
+ "note": "Avoid Juniper Bar while the JB-0309 pause is in force. No Crumb Bakery slot this tick; if it appears, no discount on rye (NOTE-B)."
+}

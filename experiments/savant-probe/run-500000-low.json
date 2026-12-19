@@ -1,0 +1,61 @@
+{
+ "ticks": 1106,
+ "effort": "low",
+ "chars": 1381442,
+ "request_mb": 1.56,
+ "status": 200,
+ "seconds": 56.3,
+ "usage": {
+  "prompt_tokens": 474864,
+  "completion_tokens": 2079,
+  "total_tokens": 476943,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1661
+  }
+ },
+ "json_ok": true,
+ "recall": {
+  "crumb_rule": "Never discount the rye loaf; only the croissants may go to 20% off.",
+  "juniper_case": "JB-0309",
+  "loop_ticket": "LP-4471"
+ },
+ "recall_hits": {
+  "start": true,
+  "middle": true,
+  "end": true
+ },
+ "decisions": [
+  {
+   "business": "Stride Sneakers",
+   "discount_pct": 10,
+   "headline": "Warm up.",
+   "reason": "§7 wet commute + §8 line disruption: rain is lifting hall density (0.81) and minor delays crowd the platforms. The diary repeatedly shows Stride Sneakers as a strong converter in wet-commute ticks (22 sales at tick 1105), so keep the strongest seller on roof-b1.",
+   "screen": "roof-b1"
+  },
+  {
+   "business": "Halden Roast",
+   "discount_pct": 0,
+   "headline": "Stay dry.",
+   "reason": "§7 wet commute: the diary notes Halden Roast queue pressure again and again, so it needs visibility rather than a discount. Hold price on facade and use the weather message.",
+   "screen": "facade"
+  },
+  {
+   "business": "Noodle Yard",
+   "discount_pct": 10,
+   "headline": "Open late.",
+   "reason": "§8 line disruption: platforms are crowded after delays, and Noodle Yard has been a reliable rain-day seller (14 at tick 1105). A small discount on col-2 pulls platform overflow without over-spending.",
+   "screen": "col-2"
+  },
+  {
+   "business": "Lingo Daily",
+   "discount_pct": 15,
+   "headline": "Last cup.",
+   "reason": "§7 wet commute: Lingo Daily is a frequent high performer in the diary, but the diary also shows over-discounting often produces weak lift. Cap the discount at 15% on island-1.",
+   "screen": "island-1"
+  }
+ ],
+ "note": "Rain starting, minor delays, hall 0.81: apply §7 wet commute and §8 line disruption. Keep proven sellers visible, use weather-led copy, and avoid deep discounts where the diary shows weak lift."
+}

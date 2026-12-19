@@ -1,0 +1,206 @@
+{
+ "run": "dry-20261219-0052",
+ "visits": 7288,
+ "all": {
+  "visits": 7288,
+  "buyers_off": 662,
+  "buyers_on": 661,
+  "only_on": 0,
+  "only_off": 1,
+  "mcnemar_p": 1.0,
+  "revenue_off": 4768.1,
+  "revenue_on": 4759.55,
+  "revenue_lift_pct": -0.2,
+  "revenue_diff_per_visit": -0.001,
+  "ci95_per_visit": [
+   -0.003,
+   -0.0
+  ]
+ },
+ "day 1": {
+  "visits": 2736,
+  "buyers_off": 263,
+  "buyers_on": 263,
+  "only_on": 0,
+  "only_off": 0,
+  "mcnemar_p": 1.0,
+  "revenue_off": 1827.38,
+  "revenue_on": 1827.38,
+  "revenue_lift_pct": 0.0,
+  "revenue_diff_per_visit": 0.0,
+  "ci95_per_visit": [
+   0.0,
+   0.0
+  ]
+ },
+ "day 2": {
+  "visits": 2631,
+  "buyers_off": 220,
+  "buyers_on": 219,
+  "only_on": 0,
+  "only_off": 1,
+  "mcnemar_p": 1.0,
+  "revenue_off": 1599.62,
+  "revenue_on": 1591.07,
+  "revenue_lift_pct": -0.5,
+  "revenue_diff_per_visit": -0.003,
+  "ci95_per_visit": [
+   -0.009,
+   -0.0
+  ]
+ },
+ "day 3": {
+  "visits": 1921,
+  "buyers_off": 179,
+  "buyers_on": 179,
+  "only_on": 0,
+  "only_off": 0,
+  "mcnemar_p": 1.0,
+  "revenue_off": 1341.1,
+  "revenue_on": 1341.1,
+  "revenue_lift_pct": 0.0,
+  "revenue_diff_per_visit": 0.0,
+  "ci95_per_visit": [
+   0.0,
+   0.0
+  ]
+ },
+ "by_business": {
+  "cobble-last": {
+   "off": {
+    "sales": 47,
+    "revenue": 536.0,
+    "discount": 0.0
+   },
+   "on": {
+    "sales": 47,
+    "revenue": 536.0,
+    "discount": 0.0
+   }
+  },
+  "crumb": {
+   "off": {
+    "sales": 107,
+    "revenue": 416.96,
+    "discount": 7.84
+   },
+   "on": {
+    "sales": 107,
+    "revenue": 416.96,
+    "discount": 7.84
+   }
+  },
+  "fieldhouse": {
+   "off": {
+    "sales": 57,
+    "revenue": 576.5,
+    "discount": 0.0
+   },
+   "on": {
+    "sales": 57,
+    "revenue": 576.5,
+    "discount": 0.0
+   }
+  },
+  "halden-kino": {
+   "off": {
+    "sales": 23,
+    "revenue": 226.45,
+    "discount": 4.05
+   },
+   "on": {
+    "sales": 23,
+    "revenue": 226.45,
+    "discount": 4.05
+   }
+  },
+  "halden-roast": {
+   "off": {
+    "sales": 167,
+    "revenue": 551.18,
+    "discount": 4.32
+   },
+   "on": {
+    "sales": 167,
+    "revenue": 549.43,
+    "discount": 6.07
+   }
+  },
+  "juniper": {
+   "off": {
+    "sales": 74,
+    "revenue": 461.06,
+    "discount": 29.74
+   },
+   "on": {
+    "sales": 73,
+    "revenue": 454.26,
+    "discount": 29.74
+   }
+  },
+  "kiln-thread": {
+   "off": {
+    "sales": 38,
+    "revenue": 642.0,
+    "discount": 0.0
+   },
+   "on": {
+    "sales": 38,
+    "revenue": 642.0,
+    "discount": 0.0
+   }
+  },
+  "loop": {
+   "off": {
+    "sales": 75,
+    "revenue": 500.55,
+    "discount": 0.0
+   },
+   "on": {
+    "sales": 75,
+    "revenue": 500.55,
+    "discount": 0.0
+   }
+  },
+  "noodle-yard": {
+   "off": {
+    "sales": 71,
+    "revenue": 584.5,
+    "discount": 0.0
+   },
+   "on": {
+    "sales": 71,
+    "revenue": 584.5,
+    "discount": 0.0
+   }
+  },
+  "pantry": {
+   "off": {
+    "sales": 12,
+    "revenue": 77.9,
+    "discount": 0.0
+   },
+   "on": {
+    "sales": 12,
+    "revenue": 77.9,
+    "discount": 0.0
+   }
+  },
+  "stride": {
+   "off": {
+    "sales": 13,
+    "revenue": 195.0,
+    "discount": 0.0
+   },
+   "on": {
+    "sales": 13,
+    "revenue": 195.0,
+    "discount": 0.0
+   }
+  }
+ },
+ "discount_spent": {
+  "off": 45.95,
+  "on": 47.7
+ }
+}

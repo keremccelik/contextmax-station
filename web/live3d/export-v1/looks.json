@@ -1,0 +1,2726 @@
+{
+ "note": "Blender values with each look applied, positions in glTF coordinates. Emissive strengths are Principled emission strengths (radiance = colour * strength, the same scale as the lightmap's L). Lights: the browser needs only the key (manifest key_light) and, at dusk and night, the night lightmap; lamp and hall lights are listed for reference and are already inside the lightmaps.",
+ "looks": {
+  "sunny": {
+   "view": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.05
+   },
+   "world": {
+    "strength": 0.44,
+    "world_zenith": [
+     0.55,
+     0.57,
+     0.74
+    ],
+    "world_horizon": [
+     0.45,
+     0.46,
+     0.63
+    ],
+    "world_ground": [
+     0.35,
+     0.35,
+     0.5
+    ],
+    "world_strength": 0.44
+   },
+   "lights": [
+    {
+     "name": "ElevCabLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 420.0,
+     "position": [
+      11.5,
+      13.6756,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "ElevCabLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 420.0,
+     "position": [
+      14.1,
+      9.9256,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "FillArea",
+     "type": "AREA",
+     "color_linear": [
+      0.68,
+      0.71,
+      0.92
+     ],
+     "watts": 52000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 120.0
+    },
+    {
+     "name": "HallFill_0",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.71
+     ],
+     "watts": 1150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_1",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.71
+     ],
+     "watts": 1150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_2",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.71
+     ],
+     "watts": 1150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_3",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.71
+     ],
+     "watts": 1150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "KeyArea",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.645,
+      0.695
+     ],
+     "watts": 2440000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 66.0
+    },
+    {
+     "name": "PavilionGlow",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "watts": 190.0,
+     "position": [
+      17.5,
+      14.35,
+      -21.1
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 1.2
+    }
+   ],
+   "emissive": {
+    "emit-window-lit": {
+     "color_linear": [
+      1.0,
+      0.74,
+      0.54
+     ],
+     "strength": 0.42
+    },
+    "emit-shop-glass-hall": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.739
+    },
+    "emit-shop-strip": {
+     "color_linear": [
+      1.0,
+      0.86,
+      0.78
+     ],
+     "strength": 1.0
+    },
+    "emit-lamp": {
+     "color_linear": [
+      1.0,
+      0.78,
+      0.58
+     ],
+     "strength": 0.75
+    },
+    "emit-hall-pendant": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 2.6
+    },
+    "emit-escalator-cove": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.74
+     ],
+     "strength": 0.85
+    },
+    "emit-signal-green": {
+     "color_linear": [
+      0.35,
+      0.88,
+      0.65
+     ],
+     "strength": 1.2
+    },
+    "emit-signal-amber": {
+     "color_linear": [
+      1.0,
+      0.68,
+      0.35
+     ],
+     "strength": 0.9
+    },
+    "emit-parked-headlamp": {
+     "color_linear": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "strength": 0.35
+    },
+    "emit-parked-taillamp": {
+     "color_linear": [
+      0.95,
+      0.26,
+      0.32
+     ],
+     "strength": 0.18
+    },
+    "emit-vehicle-glass": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.042
+    },
+    "emit-vehicle-glass@train": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.0875
+    },
+    "emit-train-window": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.66
+     ],
+     "strength": 0.35
+    },
+    "emit-interior-warm": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.64
+     ],
+     "strength": 0.95
+    },
+    "emit-headlamp": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 0.0
+    },
+    "emit-headlamp@train": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 0.0
+    },
+    "emit-taillamp": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 0.0
+    },
+    "emit-taillamp@train": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 0.0
+    },
+    "emit-taxi-sign": {
+     "color_linear": [
+      1.0,
+      0.62,
+      0.2
+     ],
+     "strength": 0.4
+    },
+    "emit-lift-cab-light": {
+     "color_linear": [
+      1.0,
+      0.83,
+      0.7
+     ],
+     "strength": 4.2
+    },
+    "emit-shop-glass-street": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 0.517
+    }
+   },
+   "post": {
+    "glow": 0.0,
+    "rain": 0.0,
+    "wet": 0.0
+   },
+   "lightmap": "sunny"
+  },
+  "overcast": {
+   "view": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.1
+   },
+   "world": {
+    "strength": 1.12,
+    "world_zenith": [
+     0.7,
+     0.665,
+     0.76
+    ],
+    "world_horizon": [
+     0.6,
+     0.56,
+     0.66
+    ],
+    "world_ground": [
+     0.44,
+     0.4,
+     0.48
+    ],
+    "world_strength": 1.12
+   },
+   "lights": [
+    {
+     "name": "ElevCabLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 420.0,
+     "position": [
+      11.5,
+      13.6756,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "ElevCabLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 420.0,
+     "position": [
+      14.1,
+      9.9256,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "FillArea",
+     "type": "AREA",
+     "color_linear": [
+      0.76,
+      0.75,
+      0.92
+     ],
+     "watts": 90000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 150.0
+    },
+    {
+     "name": "HallFill_0",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.72
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_1",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.72
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_2",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.72
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_3",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.72
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "KeyArea",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.84
+     ],
+     "watts": 640000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 150.0
+    },
+    {
+     "name": "PavilionGlow",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "watts": 190.0,
+     "position": [
+      17.5,
+      14.35,
+      -21.1
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 1.2
+    }
+   ],
+   "emissive": {
+    "emit-window-lit": {
+     "color_linear": [
+      1.0,
+      0.74,
+      0.54
+     ],
+     "strength": 0.7
+    },
+    "emit-shop-glass-hall": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.692
+    },
+    "emit-shop-strip": {
+     "color_linear": [
+      1.0,
+      0.86,
+      0.78
+     ],
+     "strength": 1.0
+    },
+    "emit-lamp": {
+     "color_linear": [
+      1.0,
+      0.78,
+      0.58
+     ],
+     "strength": 0.9
+    },
+    "emit-hall-pendant": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 2.6
+    },
+    "emit-escalator-cove": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.74
+     ],
+     "strength": 0.85
+    },
+    "emit-signal-green": {
+     "color_linear": [
+      0.35,
+      0.88,
+      0.65
+     ],
+     "strength": 1.2
+    },
+    "emit-signal-amber": {
+     "color_linear": [
+      1.0,
+      0.68,
+      0.35
+     ],
+     "strength": 0.9
+    },
+    "emit-parked-headlamp": {
+     "color_linear": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "strength": 0.35
+    },
+    "emit-parked-taillamp": {
+     "color_linear": [
+      0.95,
+      0.26,
+      0.32
+     ],
+     "strength": 0.18
+    },
+    "emit-vehicle-glass": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.072
+    },
+    "emit-vehicle-glass@train": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.15
+    },
+    "emit-train-window": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.66
+     ],
+     "strength": 0.6
+    },
+    "emit-interior-warm": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.64
+     ],
+     "strength": 1.2
+    },
+    "emit-headlamp": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 0.6
+    },
+    "emit-headlamp@train": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 0.6
+    },
+    "emit-taillamp": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 0.5
+    },
+    "emit-taillamp@train": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 0.5
+    },
+    "emit-taxi-sign": {
+     "color_linear": [
+      1.0,
+      0.62,
+      0.2
+     ],
+     "strength": 0.76
+    },
+    "emit-lift-cab-light": {
+     "color_linear": [
+      1.0,
+      0.83,
+      0.7
+     ],
+     "strength": 4.2
+    },
+    "emit-shop-glass-street": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 0.846
+    }
+   },
+   "post": {
+    "glow": 0.0,
+    "rain": 0.0,
+    "wet": 0.0
+   },
+   "lightmap": "sunny"
+  },
+  "rain": {
+   "view": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.16
+   },
+   "world": {
+    "strength": 0.92,
+    "world_zenith": [
+     0.63,
+     0.575,
+     0.68
+    ],
+    "world_horizon": [
+     0.54,
+     0.475,
+     0.57
+    ],
+    "world_ground": [
+     0.4,
+     0.335,
+     0.41
+    ],
+    "world_strength": 0.92
+   },
+   "lights": [
+    {
+     "name": "ElevCabLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 420.0,
+     "position": [
+      11.5,
+      13.6756,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "ElevCabLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 420.0,
+     "position": [
+      14.1,
+      9.9256,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "FillArea",
+     "type": "AREA",
+     "color_linear": [
+      0.8,
+      0.74,
+      0.9
+     ],
+     "watts": 70000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 150.0
+    },
+    {
+     "name": "HallFill_0",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.7
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_1",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.7
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_2",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.7
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_3",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.7
+     ],
+     "watts": 1100.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "KeyArea",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.86
+     ],
+     "watts": 380000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 170.0
+    },
+    {
+     "name": "LampLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_10",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_11",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_2",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_3",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_4",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_5",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_6",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_7",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_8",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_9",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 150.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "PavilionGlow",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "watts": 190.0,
+     "position": [
+      17.5,
+      14.35,
+      -21.1
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 1.2
+    }
+   ],
+   "emissive": {
+    "emit-window-lit": {
+     "color_linear": [
+      1.0,
+      0.74,
+      0.54
+     ],
+     "strength": 1.2
+    },
+    "emit-shop-glass-hall": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.692
+    },
+    "emit-shop-strip": {
+     "color_linear": [
+      1.0,
+      0.86,
+      0.78
+     ],
+     "strength": 1.1
+    },
+    "emit-lamp": {
+     "color_linear": [
+      1.0,
+      0.78,
+      0.58
+     ],
+     "strength": 2.4
+    },
+    "emit-hall-pendant": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 2.6
+    },
+    "emit-escalator-cove": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.74
+     ],
+     "strength": 0.85
+    },
+    "emit-signal-green": {
+     "color_linear": [
+      0.35,
+      0.88,
+      0.65
+     ],
+     "strength": 1.2
+    },
+    "emit-signal-amber": {
+     "color_linear": [
+      1.0,
+      0.68,
+      0.35
+     ],
+     "strength": 0.9
+    },
+    "emit-parked-headlamp": {
+     "color_linear": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "strength": 0.35
+    },
+    "emit-parked-taillamp": {
+     "color_linear": [
+      0.95,
+      0.26,
+      0.32
+     ],
+     "strength": 0.18
+    },
+    "emit-vehicle-glass": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.144
+    },
+    "emit-vehicle-glass@train": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.3
+    },
+    "emit-train-window": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.66
+     ],
+     "strength": 1.2
+    },
+    "emit-interior-warm": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.64
+     ],
+     "strength": 1.8
+    },
+    "emit-headlamp": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 3.0
+    },
+    "emit-headlamp@train": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 3.0
+    },
+    "emit-taillamp": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 2.0
+    },
+    "emit-taillamp@train": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 2.0
+    },
+    "emit-taxi-sign": {
+     "color_linear": [
+      1.0,
+      0.62,
+      0.2
+     ],
+     "strength": 2.2
+    },
+    "emit-lift-cab-light": {
+     "color_linear": [
+      1.0,
+      0.83,
+      0.7
+     ],
+     "strength": 4.2
+    },
+    "emit-shop-glass-street": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.41
+    }
+   },
+   "post": {
+    "glow": 0.25,
+    "rain": 1.0,
+    "wet": 1.0
+   },
+   "lightmap": "sunny+night"
+  },
+  "dusk": {
+   "view": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.5
+   },
+   "world": {
+    "strength": 0.42,
+    "world_zenith": [
+     0.3,
+     0.32,
+     0.58
+    ],
+    "world_horizon": [
+     0.52,
+     0.36,
+     0.5
+    ],
+    "world_ground": [
+     0.24,
+     0.2,
+     0.34
+    ],
+    "world_strength": 0.42
+   },
+   "lights": [
+    {
+     "name": "ElevCabLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 336.0,
+     "position": [
+      11.5,
+      13.6756,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "ElevCabLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 336.0,
+     "position": [
+      14.1,
+      9.9256,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "FillArea",
+     "type": "AREA",
+     "color_linear": [
+      0.52,
+      0.54,
+      0.96
+     ],
+     "watts": 60000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 130.0
+    },
+    {
+     "name": "HallFill_0",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.62
+     ],
+     "watts": 820.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_1",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.62
+     ],
+     "watts": 820.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_2",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.62
+     ],
+     "watts": 820.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_3",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.62
+     ],
+     "watts": 820.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "KeyArea",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.5,
+      0.42
+     ],
+     "watts": 900000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 60.0
+    },
+    {
+     "name": "LampLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_10",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_11",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_2",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_3",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_4",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_5",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_6",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_7",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_8",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_9",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 260.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "PavilionGlow",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "watts": 152.0,
+     "position": [
+      17.5,
+      14.35,
+      -21.1
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 1.2
+    }
+   ],
+   "emissive": {
+    "emit-window-lit": {
+     "color_linear": [
+      1.0,
+      0.74,
+      0.54
+     ],
+     "strength": 1.5
+    },
+    "emit-shop-glass-hall": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.41
+    },
+    "emit-shop-strip": {
+     "color_linear": [
+      1.0,
+      0.86,
+      0.78
+     ],
+     "strength": 0.9
+    },
+    "emit-lamp": {
+     "color_linear": [
+      1.0,
+      0.78,
+      0.58
+     ],
+     "strength": 3.0
+    },
+    "emit-hall-pendant": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 2.08
+    },
+    "emit-escalator-cove": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.74
+     ],
+     "strength": 0.68
+    },
+    "emit-signal-green": {
+     "color_linear": [
+      0.35,
+      0.88,
+      0.65
+     ],
+     "strength": 1.2
+    },
+    "emit-signal-amber": {
+     "color_linear": [
+      1.0,
+      0.68,
+      0.35
+     ],
+     "strength": 0.9
+    },
+    "emit-parked-headlamp": {
+     "color_linear": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "strength": 0.35
+    },
+    "emit-parked-taillamp": {
+     "color_linear": [
+      0.95,
+      0.26,
+      0.32
+     ],
+     "strength": 0.18
+    },
+    "emit-vehicle-glass": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.156
+    },
+    "emit-vehicle-glass@train": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.325
+    },
+    "emit-train-window": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.66
+     ],
+     "strength": 1.3
+    },
+    "emit-interior-warm": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.64
+     ],
+     "strength": 1.9
+    },
+    "emit-headlamp": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 3.0
+    },
+    "emit-headlamp@train": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 3.0
+    },
+    "emit-taillamp": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 2.0
+    },
+    "emit-taillamp@train": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 2.0
+    },
+    "emit-taxi-sign": {
+     "color_linear": [
+      1.0,
+      0.62,
+      0.2
+     ],
+     "strength": 2.2
+    },
+    "emit-lift-cab-light": {
+     "color_linear": [
+      1.0,
+      0.83,
+      0.7
+     ],
+     "strength": 3.36
+    },
+    "emit-shop-glass-street": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.41
+    }
+   },
+   "post": {
+    "glow": 0.4,
+    "rain": 0.0,
+    "wet": 0.0
+   },
+   "lightmap": "sunny+night"
+  },
+  "night": {
+   "view": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.6
+   },
+   "world": {
+    "strength": 0.42,
+    "world_zenith": [
+     0.085,
+     0.105,
+     0.26
+    ],
+    "world_horizon": [
+     0.075,
+     0.08,
+     0.21
+    ],
+    "world_ground": [
+     0.05,
+     0.045,
+     0.11
+    ],
+    "world_strength": 0.42
+   },
+   "lights": [
+    {
+     "name": "ElevCabLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 294.0,
+     "position": [
+      11.5,
+      13.6756,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "ElevCabLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.8,
+      0.64
+     ],
+     "watts": 294.0,
+     "position": [
+      14.1,
+      9.9256,
+      -1.92
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.65
+    },
+    {
+     "name": "FillArea",
+     "type": "AREA",
+     "color_linear": [
+      0.46,
+      0.42,
+      0.84
+     ],
+     "watts": 9000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 130.0
+    },
+    {
+     "name": "HallFill_0",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.6
+     ],
+     "watts": 620.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_1",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.6
+     ],
+     "watts": 620.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_2",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.6
+     ],
+     "watts": 620.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "HallFill_3",
+     "type": "AREA",
+     "color_linear": [
+      1.0,
+      0.78,
+      0.6
+     ],
+     "watts": 620.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 7.5
+    },
+    {
+     "name": "KeyArea",
+     "type": "AREA",
+     "color_linear": [
+      0.58,
+      0.66,
+      1.0
+     ],
+     "watts": 100000.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 70.0
+    },
+    {
+     "name": "LampLight_0",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_1",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_10",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_11",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_2",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_3",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_4",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_5",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_6",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_7",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_8",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "LampLight_9",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "watts": 330.0,
+     "position": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 0.35
+    },
+    {
+     "name": "PavilionGlow",
+     "type": "POINT",
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "watts": 133.0,
+     "position": [
+      17.5,
+      14.35,
+      -21.1
+     ],
+     "aims_along": [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     "size_m": 1.2
+    }
+   ],
+   "emissive": {
+    "emit-window-lit": {
+     "color_linear": [
+      1.0,
+      0.74,
+      0.54
+     ],
+     "strength": 1.4
+    },
+    "emit-shop-glass-hall": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.316
+    },
+    "emit-shop-strip": {
+     "color_linear": [
+      1.0,
+      0.86,
+      0.78
+     ],
+     "strength": 0.8
+    },
+    "emit-lamp": {
+     "color_linear": [
+      1.0,
+      0.78,
+      0.58
+     ],
+     "strength": 4.0
+    },
+    "emit-hall-pendant": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.82
+    },
+    "emit-escalator-cove": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.74
+     ],
+     "strength": 0.595
+    },
+    "emit-signal-green": {
+     "color_linear": [
+      0.35,
+      0.88,
+      0.65
+     ],
+     "strength": 1.2
+    },
+    "emit-signal-amber": {
+     "color_linear": [
+      1.0,
+      0.68,
+      0.35
+     ],
+     "strength": 0.9
+    },
+    "emit-parked-headlamp": {
+     "color_linear": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "strength": 0.35
+    },
+    "emit-parked-taillamp": {
+     "color_linear": [
+      0.95,
+      0.26,
+      0.32
+     ],
+     "strength": 0.18
+    },
+    "emit-vehicle-glass": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.156
+    },
+    "emit-vehicle-glass@train": {
+     "color_linear": [
+      1.0,
+      0.8,
+      0.6
+     ],
+     "strength": 0.325
+    },
+    "emit-train-window": {
+     "color_linear": [
+      1.0,
+      0.84,
+      0.66
+     ],
+     "strength": 1.3
+    },
+    "emit-interior-warm": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.64
+     ],
+     "strength": 1.9
+    },
+    "emit-headlamp": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 3.0
+    },
+    "emit-headlamp@train": {
+     "color_linear": [
+      1.0,
+      0.92,
+      0.8
+     ],
+     "strength": 3.0
+    },
+    "emit-taillamp": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 2.0
+    },
+    "emit-taillamp@train": {
+     "color_linear": [
+      1.0,
+      0.16,
+      0.2
+     ],
+     "strength": 2.0
+    },
+    "emit-taxi-sign": {
+     "color_linear": [
+      1.0,
+      0.62,
+      0.2
+     ],
+     "strength": 2.2
+    },
+    "emit-lift-cab-light": {
+     "color_linear": [
+      1.0,
+      0.83,
+      0.7
+     ],
+     "strength": 2.94
+    },
+    "emit-shop-glass-street": {
+     "color_linear": [
+      1.0,
+      0.82,
+      0.68
+     ],
+     "strength": 1.41
+    }
+   },
+   "post": {
+    "glow": 0.55,
+    "rain": 0.0,
+    "wet": 0.0
+   },
+   "lightmap": "night"
+  }
+ }
+}
