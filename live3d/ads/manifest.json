@@ -1,0 +1,4100 @@
+{
+ "about": "Ad imagery for the Halden Cross screens. ads: one cut-out hero per pool ad id (WebP with alpha, straight not premultiplied, colour bled under the transparent pixels so linear filtering leaves no fringe). size is [width, height] in pixels; bbox is [x0, y0, x1, y1] of the subject (alpha > 0.5) in pixels; anchor is the subject's centre of mass and ground the middle of its base, both as [x, y] fractions of the image (use ground to seat the subject or draw a contact shadow); colors are the subject's dominant colours, most common first. businesses: one wide backdrop each, graded so its mean is the brand background, low contrast, no focal point; safe to cover-crop to any screen shape. palette is [background, text, accent] as in screens.js. No image contains text or logos; copy is drawn by code. SCENES: where an ad has wide and tall, they are full-bleed photographs with the product already in them (opaque WebP, no text): wide is 2.5:1 with the product in the right third and inside about the middle 55% of the height, so a 4.1:1 centre crop with a gentle zoom keeps it, and the left 45% calm for copy; tall is 2:3 with the product in the upper half and the bottom 40% calm for copy. product is null for those ads (do not float the cut-out over a scene); file stays as the cut-out for the backdrop fallback. tone names the copy area of the wide scene: light (a light area, set dark copy) or dark (a dark area, set light copy). scenes.wide / scenes.tall carry size, bytes, tone (that format's copy area), copy_box [x0, y0, x1, y1] as fractions, area_color (the mean colour of the copy area), copy_color (the colour to set copy in: the brand text colour when it reaches 4.5:1 on area_color, or 3:1 when no fallback beats it by a full point, else whichever of brand text, #1a1414 and #fffaf2 contrasts most; copy_is_brand says which), copy_contrast (WCAG ratio of copy_color on area_color) and copy_contrast_min (the same against the area's least favourable 5%).",
+ "version": 2,
+ "ads": {
+  "halden-roast-01": {
+   "business": "halden-roast",
+   "file": "halden-roast-01.webp",
+   "size": [
+    1024,
+    839
+   ],
+   "bbox": [
+    21,
+    29,
+    1007,
+    809
+   ],
+   "anchor": [
+    0.5023,
+    0.5096
+   ],
+   "ground": [
+    0.4943,
+    0.9642
+   ],
+   "colors": [
+    "#a64514",
+    "#8a2e05",
+    "#c6722e"
+   ],
+   "bytes": 129570,
+   "scenes": {
+    "wide": {
+     "file": "halden-roast-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 138814,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#d4bba1",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 8.86,
+     "copy_contrast_min": 6.09,
+     "copy_std": 16.3
+    },
+    "tall": {
+     "file": "halden-roast-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 136320,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#d4c2ae",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 9.41,
+     "copy_contrast_min": 8.28,
+     "copy_std": 7.6
+    }
+   },
+   "wide": "halden-roast-01-wide.webp",
+   "tall": "halden-roast-01-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "halden-roast-02": {
+   "business": "halden-roast",
+   "file": "halden-roast-02.webp",
+   "size": [
+    921,
+    1018
+   ],
+   "bbox": [
+    28,
+    25,
+    892,
+    990
+   ],
+   "anchor": [
+    0.4228,
+    0.4906
+   ],
+   "ground": [
+    0.3792,
+    0.9725
+   ],
+   "colors": [
+    "#7b2507",
+    "#ab4517",
+    "#c7734c"
+   ],
+   "bytes": 131168,
+   "scenes": {
+    "wide": {
+     "file": "halden-roast-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 99296,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#dbc8af",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 9.99,
+     "copy_contrast_min": 6.34,
+     "copy_std": 21.9
+    },
+    "tall": {
+     "file": "halden-roast-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 129568,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#d3bda7",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 9.02,
+     "copy_contrast_min": 7.72,
+     "copy_std": 9.1
+    }
+   },
+   "wide": "halden-roast-02-wide.webp",
+   "tall": "halden-roast-02-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "halden-roast-03": {
+   "business": "halden-roast",
+   "file": "halden-roast-03.webp",
+   "size": [
+    678,
+    1024
+   ],
+   "bbox": [
+    29,
+    29,
+    649,
+    995
+   ],
+   "anchor": [
+    0.4987,
+    0.4664
+   ],
+   "ground": [
+    0.4964,
+    0.9717
+   ],
+   "colors": [
+    "#442f27",
+    "#ce5a1d",
+    "#9c3203"
+   ],
+   "bytes": 112074,
+   "scenes": {
+    "wide": {
+     "file": "halden-roast-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 84530,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#dfc9ad",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 10.17,
+     "copy_contrast_min": 6.91,
+     "copy_std": 15.5
+    },
+    "tall": {
+     "file": "halden-roast-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 124154,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#d0baa1",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 8.67,
+     "copy_contrast_min": 7.46,
+     "copy_std": 8.3
+    }
+   },
+   "wide": "halden-roast-03-wide.webp",
+   "tall": "halden-roast-03-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "halden-roast-04": {
+   "business": "halden-roast",
+   "file": "halden-roast-04.webp",
+   "size": [
+    819,
+    1024
+   ],
+   "bbox": [
+    25,
+    30,
+    794,
+    994
+   ],
+   "anchor": [
+    0.4998,
+    0.5031
+   ],
+   "ground": [
+    0.501,
+    0.9707
+   ],
+   "colors": [
+    "#dbb789",
+    "#6a2d0f",
+    "#f4e8d9"
+   ],
+   "bytes": 128980,
+   "scenes": {
+    "wide": {
+     "file": "halden-roast-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 91380,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#d8c4ab",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 9.63,
+     "copy_contrast_min": 6.9,
+     "copy_std": 15.0
+    },
+    "tall": {
+     "file": "halden-roast-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135732,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#dcc1a4",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 9.48,
+     "copy_contrast_min": 8.57,
+     "copy_std": 6.5
+    }
+   },
+   "wide": "halden-roast-04-wide.webp",
+   "tall": "halden-roast-04-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "halden-roast-05": {
+   "business": "halden-roast",
+   "file": "halden-roast-05.webp",
+   "size": [
+    960,
+    723
+   ],
+   "bbox": [
+    24,
+    28,
+    936,
+    696
+   ],
+   "anchor": [
+    0.4991,
+    0.5132
+   ],
+   "ground": [
+    0.4994,
+    0.9627
+   ],
+   "colors": [
+    "#822c0a",
+    "#b4470d",
+    "#d58f53"
+   ],
+   "bytes": 137086,
+   "scenes": {
+    "wide": {
+     "file": "halden-roast-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 105968,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#d7bfa3",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 9.21,
+     "copy_contrast_min": 5.92,
+     "copy_std": 20.2
+    },
+    "tall": {
+     "file": "halden-roast-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 131820,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#cebba7",
+     "copy_color": "#2b1d17",
+     "copy_is_brand": true,
+     "copy_contrast": 8.73,
+     "copy_contrast_min": 7.85,
+     "copy_std": 7.1
+    }
+   },
+   "wide": "halden-roast-05-wide.webp",
+   "tall": "halden-roast-05-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "crumb-01": {
+   "business": "crumb",
+   "file": "crumb-01.webp",
+   "size": [
+    1024,
+    750
+   ],
+   "bbox": [
+    29,
+    29,
+    994,
+    721
+   ],
+   "anchor": [
+    0.4994,
+    0.5183
+   ],
+   "ground": [
+    0.4957,
+    0.9613
+   ],
+   "colors": [
+    "#a33913",
+    "#7c1b06",
+    "#ca7839"
+   ],
+   "bytes": 136148,
+   "scenes": {
+    "wide": {
+     "file": "crumb-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 137902,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#ebd4a6",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 8.93,
+     "copy_contrast_min": 8.08,
+     "copy_std": 5.9
+    },
+    "tall": {
+     "file": "crumb-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 139578,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#e7d3a7",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 8.74,
+     "copy_contrast_min": 7.78,
+     "copy_std": 7.9
+    }
+   },
+   "wide": "crumb-01-wide.webp",
+   "tall": "crumb-01-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "crumb-02": {
+   "business": "crumb",
+   "file": "crumb-02.webp",
+   "size": [
+    1024,
+    652
+   ],
+   "bbox": [
+    26,
+    29,
+    998,
+    623
+   ],
+   "anchor": [
+    0.4997,
+    0.4959
+   ],
+   "ground": [
+    0.5109,
+    0.9555
+   ],
+   "colors": [
+    "#781105",
+    "#b62014",
+    "#954a20"
+   ],
+   "bytes": 138458,
+   "scenes": {
+    "wide": {
+     "file": "crumb-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 108466,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#f1dba8",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 9.48,
+     "copy_contrast_min": 8.53,
+     "copy_std": 6.0
+    },
+    "tall": {
+     "file": "crumb-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 133386,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#e4cea0",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 8.38,
+     "copy_contrast_min": 7.09,
+     "copy_std": 9.4
+    }
+   },
+   "wide": "crumb-02-wide.webp",
+   "tall": "crumb-02-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "crumb-03": {
+   "business": "crumb",
+   "file": "crumb-03.webp",
+   "size": [
+    960,
+    753
+   ],
+   "bbox": [
+    9,
+    29,
+    951,
+    724
+   ],
+   "anchor": [
+    0.5006,
+    0.5088
+   ],
+   "ground": [
+    0.4997,
+    0.9615
+   ],
+   "colors": [
+    "#9b2e13",
+    "#eb9c26",
+    "#bb672a"
+   ],
+   "bytes": 134814,
+   "scenes": {
+    "wide": {
+     "file": "crumb-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 128510,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#efd7a0",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 9.12,
+     "copy_contrast_min": 7.62,
+     "copy_std": 10.6
+    },
+    "tall": {
+     "file": "crumb-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 143550,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#e8d09b",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 8.56,
+     "copy_contrast_min": 7.64,
+     "copy_std": 6.3
+    }
+   },
+   "wide": "crumb-03-wide.webp",
+   "tall": "crumb-03-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "crumb-04": {
+   "business": "crumb",
+   "file": "crumb-04.webp",
+   "size": [
+    960,
+    640
+   ],
+   "bbox": [
+    18,
+    12,
+    942,
+    628
+   ],
+   "anchor": [
+    0.4967,
+    0.5104
+   ],
+   "ground": [
+    0.3883,
+    0.9812
+   ],
+   "colors": [
+    "#93432c",
+    "#712a15",
+    "#b16246"
+   ],
+   "bytes": 136964,
+   "scenes": {
+    "wide": {
+     "file": "crumb-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 120406,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#f0d897",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 9.19,
+     "copy_contrast_min": 8.3,
+     "copy_std": 7.0
+    },
+    "tall": {
+     "file": "crumb-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 137760,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#ead6b1",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 9.07,
+     "copy_contrast_min": 8.29,
+     "copy_std": 5.9
+    }
+   },
+   "wide": "crumb-04-wide.webp",
+   "tall": "crumb-04-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "crumb-05": {
+   "business": "crumb",
+   "file": "crumb-05.webp",
+   "size": [
+    896,
+    761
+   ],
+   "bbox": [
+    13,
+    27,
+    886,
+    734
+   ],
+   "anchor": [
+    0.5021,
+    0.5312
+   ],
+   "ground": [
+    0.5,
+    0.9645
+   ],
+   "colors": [
+    "#942a0f",
+    "#611b0d",
+    "#ae592a"
+   ],
+   "bytes": 142188,
+   "scenes": {
+    "wide": {
+     "file": "crumb-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 119342,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#eed69f",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 9.07,
+     "copy_contrast_min": 7.59,
+     "copy_std": 10.7
+    },
+    "tall": {
+     "file": "crumb-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 131632,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#e9d3ac",
+     "copy_color": "#4a2a12",
+     "copy_is_brand": true,
+     "copy_contrast": 8.83,
+     "copy_contrast_min": 8.16,
+     "copy_std": 5.5
+    }
+   },
+   "wide": "crumb-05-wide.webp",
+   "tall": "crumb-05-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "noodle-yard-01": {
+   "business": "noodle-yard",
+   "file": "noodle-yard-01.webp",
+   "size": [
+    960,
+    833
+   ],
+   "bbox": [
+    22,
+    28,
+    958,
+    805
+   ],
+   "anchor": [
+    0.505,
+    0.4808
+   ],
+   "ground": [
+    0.4965,
+    0.9664
+   ],
+   "colors": [
+    "#bda483",
+    "#b88133",
+    "#edd2a6"
+   ],
+   "bytes": 136606,
+   "scenes": {
+    "wide": {
+     "file": "noodle-yard-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 84184,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#ab2d26",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 6.15,
+     "copy_contrast_min": 4.24,
+     "copy_std": 15.4
+    },
+    "tall": {
+     "file": "noodle-yard-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 129120,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#921c15",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 8.03,
+     "copy_contrast_min": 5.54,
+     "copy_std": 15.1
+    }
+   },
+   "wide": "noodle-yard-01-wide.webp",
+   "tall": "noodle-yard-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "noodle-yard-02": {
+   "business": "noodle-yard",
+   "file": "noodle-yard-02.webp",
+   "size": [
+    1024,
+    703
+   ],
+   "bbox": [
+    29,
+    15,
+    994,
+    688
+   ],
+   "anchor": [
+    0.5208,
+    0.4851
+   ],
+   "ground": [
+    0.7297,
+    0.9787
+   ],
+   "colors": [
+    "#c2a675",
+    "#a77f25",
+    "#dac5a2"
+   ],
+   "bytes": 140346,
+   "scenes": {
+    "wide": {
+     "file": "noodle-yard-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 113374,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#99221c",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 7.44,
+     "copy_contrast_min": 5.24,
+     "copy_std": 16.3
+    },
+    "tall": {
+     "file": "noodle-yard-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 136910,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#a93026",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 6.18,
+     "copy_contrast_min": 4.35,
+     "copy_std": 15.3
+    }
+   },
+   "wide": "noodle-yard-02-wide.webp",
+   "tall": "noodle-yard-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "noodle-yard-03": {
+   "business": "noodle-yard",
+   "file": "noodle-yard-03.webp",
+   "size": [
+    1024,
+    925
+   ],
+   "bbox": [
+    26,
+    30,
+    1014,
+    895
+   ],
+   "anchor": [
+    0.4915,
+    0.5001
+   ],
+   "ground": [
+    0.4943,
+    0.9676
+   ],
+   "colors": [
+    "#deaa44",
+    "#ebd9ab",
+    "#997e11"
+   ],
+   "bytes": 132676,
+   "scenes": {
+    "wide": {
+     "file": "noodle-yard-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 93574,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#8c1611",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 8.62,
+     "copy_contrast_min": 7.24,
+     "copy_std": 7.2
+    },
+    "tall": {
+     "file": "noodle-yard-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 125164,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#aa1c1a",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 6.67,
+     "copy_contrast_min": 5.44,
+     "copy_std": 11.2
+    }
+   },
+   "wide": "noodle-yard-03-wide.webp",
+   "tall": "noodle-yard-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "noodle-yard-04": {
+   "business": "noodle-yard",
+   "file": "noodle-yard-04.webp",
+   "size": [
+    1024,
+    634
+   ],
+   "bbox": [
+    29,
+    30,
+    1001,
+    605
+   ],
+   "anchor": [
+    0.5062,
+    0.4989
+   ],
+   "ground": [
+    0.3399,
+    0.9543
+   ],
+   "colors": [
+    "#ddc497",
+    "#d1a762",
+    "#aa6219"
+   ],
+   "bytes": 140398,
+   "scenes": {
+    "wide": {
+     "file": "noodle-yard-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 76428,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#9e1e17",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 7.3,
+     "copy_contrast_min": 6.04,
+     "copy_std": 8.4
+    },
+    "tall": {
+     "file": "noodle-yard-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 129634,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#a82b1e",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 6.39,
+     "copy_contrast_min": 3.96,
+     "copy_std": 21.8
+    }
+   },
+   "wide": "noodle-yard-04-wide.webp",
+   "tall": "noodle-yard-04-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "noodle-yard-05": {
+   "business": "noodle-yard",
+   "file": "noodle-yard-05.webp",
+   "size": [
+    979,
+    969
+   ],
+   "bbox": [
+    28,
+    28,
+    951,
+    941
+   ],
+   "anchor": [
+    0.505,
+    0.4361
+   ],
+   "ground": [
+    0.5115,
+    0.9711
+   ],
+   "colors": [
+    "#b29a69",
+    "#807128",
+    "#e2d5c2"
+   ],
+   "bytes": 128372,
+   "scenes": {
+    "wide": {
+     "file": "noodle-yard-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 71726,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#ab3732",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 5.8,
+     "copy_contrast_min": 3.05,
+     "copy_std": 27.4
+    },
+    "tall": {
+     "file": "noodle-yard-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 94800,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#952519",
+     "copy_color": "#fff4e6",
+     "copy_is_brand": true,
+     "copy_contrast": 7.58,
+     "copy_contrast_min": 6.49,
+     "copy_std": 6.9
+    }
+   },
+   "wide": "noodle-yard-05-wide.webp",
+   "tall": "noodle-yard-05-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "juniper-01": {
+   "business": "juniper",
+   "file": "juniper-01.webp",
+   "size": [
+    463,
+    1024
+   ],
+   "bbox": [
+    30,
+    13,
+    433,
+    1007
+   ],
+   "anchor": [
+    0.5077,
+    0.5187
+   ],
+   "ground": [
+    0.5137,
+    0.9834
+   ],
+   "colors": [
+    "#ebe1b5",
+    "#f5efda",
+    "#bcb287"
+   ],
+   "bytes": 135026,
+   "scenes": {
+    "tall": {
+     "file": "juniper-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135034,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#3b493b",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 8.49,
+     "copy_contrast_min": 5.4,
+     "copy_std": 17.8
+    },
+    "wide": {
+     "file": "juniper-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 84274,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#23372b",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 11.39,
+     "copy_contrast_min": 7.51,
+     "copy_std": 17.4
+    }
+   },
+   "wide": "juniper-01-wide.webp",
+   "tall": "juniper-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "juniper-02": {
+   "business": "juniper",
+   "file": "juniper-02.webp",
+   "size": [
+    577,
+    1024
+   ],
+   "bbox": [
+    29,
+    24,
+    548,
+    995
+   ],
+   "anchor": [
+    0.4558,
+    0.4517
+   ],
+   "ground": [
+    0.4237,
+    0.9717
+   ],
+   "colors": [
+    "#970c06",
+    "#d9350f",
+    "#f1763c"
+   ],
+   "bytes": 140450,
+   "scenes": {
+    "tall": {
+     "file": "juniper-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 139760,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#344034",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 9.67,
+     "copy_contrast_min": 6.66,
+     "copy_std": 13.4
+    },
+    "wide": {
+     "file": "juniper-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 107162,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2f3f36",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 9.91,
+     "copy_contrast_min": 5.51,
+     "copy_std": 21.0
+    }
+   },
+   "wide": "juniper-02-wide.webp",
+   "tall": "juniper-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "juniper-03": {
+   "business": "juniper",
+   "file": "juniper-03.webp",
+   "size": [
+    594,
+    896
+   ],
+   "bbox": [
+    25,
+    26,
+    568,
+    870
+   ],
+   "anchor": [
+    0.4991,
+    0.5175
+   ],
+   "ground": [
+    0.4923,
+    0.971
+   ],
+   "colors": [
+    "#e5c86b",
+    "#e8d5a1",
+    "#c5a33d"
+   ],
+   "bytes": 138152,
+   "scenes": {
+    "tall": {
+     "file": "juniper-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 141384,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#354335",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 9.3,
+     "copy_contrast_min": 6.24,
+     "copy_std": 14.3
+    },
+    "wide": {
+     "file": "juniper-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 105402,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2c3b32",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 10.6,
+     "copy_contrast_min": 6.27,
+     "copy_std": 21.9
+    }
+   },
+   "wide": "juniper-03-wide.webp",
+   "tall": "juniper-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "juniper-04": {
+   "business": "juniper",
+   "file": "juniper-04.webp",
+   "size": [
+    634,
+    1024
+   ],
+   "bbox": [
+    30,
+    16,
+    614,
+    995
+   ],
+   "anchor": [
+    0.4378,
+    0.4816
+   ],
+   "ground": [
+    0.4076,
+    0.9717
+   ],
+   "colors": [
+    "#6f080c",
+    "#a50f1c",
+    "#ae6f6d"
+   ],
+   "bytes": 133786,
+   "scenes": {
+    "tall": {
+     "file": "juniper-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135690,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#37453e",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 9.03,
+     "copy_contrast_min": 5.54,
+     "copy_std": 16.8
+    },
+    "wide": {
+     "file": "juniper-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 97710,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2b3c31",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 10.42,
+     "copy_contrast_min": 6.26,
+     "copy_std": 17.9
+    }
+   },
+   "wide": "juniper-04-wide.webp",
+   "tall": "juniper-04-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "juniper-05": {
+   "business": "juniper",
+   "file": "juniper-05.webp",
+   "size": [
+    1024,
+    748
+   ],
+   "bbox": [
+    29,
+    20,
+    995,
+    728
+   ],
+   "anchor": [
+    0.4804,
+    0.5283
+   ],
+   "ground": [
+    0.5609,
+    0.9733
+   ],
+   "colors": [
+    "#8b5e20",
+    "#b88348",
+    "#dab186"
+   ],
+   "bytes": 136424,
+   "scenes": {
+    "tall": {
+     "file": "juniper-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 131154,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#36423a",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 9.32,
+     "copy_contrast_min": 6.14,
+     "copy_std": 15.0
+    },
+    "wide": {
+     "file": "juniper-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 142024,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2f3e32",
+     "copy_color": "#e9f5ec",
+     "copy_is_brand": true,
+     "copy_contrast": 10.06,
+     "copy_contrast_min": 7.35,
+     "copy_std": 12.2
+    }
+   },
+   "wide": "juniper-05-wide.webp",
+   "tall": "juniper-05-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "stride-01": {
+   "business": "stride",
+   "file": "stride-01.webp",
+   "size": [
+    1024,
+    665
+   ],
+   "bbox": [
+    10,
+    30,
+    1014,
+    635
+   ],
+   "anchor": [
+    0.5569,
+    0.5683
+   ],
+   "ground": [
+    0.3935,
+    0.9549
+   ],
+   "colors": [
+    "#dadadd",
+    "#abacac",
+    "#aac212"
+   ],
+   "bytes": 134118,
+   "scenes": {
+    "wide": {
+     "file": "stride-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 142932,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2e2d2f",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 13.68,
+     "copy_contrast_min": 7.6,
+     "copy_std": 22.8
+    },
+    "tall": {
+     "file": "stride-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 138788,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#191919",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 17.6,
+     "copy_contrast_min": 13.77,
+     "copy_std": 10.6
+    }
+   },
+   "wide": "stride-01-wide.webp",
+   "tall": "stride-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "stride-02": {
+   "business": "stride",
+   "file": "stride-02.webp",
+   "size": [
+    1024,
+    683
+   ],
+   "bbox": [
+    12,
+    11,
+    1013,
+    672
+   ],
+   "anchor": [
+    0.5495,
+    0.5671
+   ],
+   "ground": [
+    0.3882,
+    0.9839
+   ],
+   "colors": [
+    "#bfbfc1",
+    "#8c8d8d",
+    "#778822"
+   ],
+   "bytes": 137206,
+   "scenes": {
+    "wide": {
+     "file": "stride-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 139990,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#292c30",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 14.11,
+     "copy_contrast_min": 7.59,
+     "copy_std": 24.9
+    },
+    "tall": {
+     "file": "stride-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 140388,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#191b1d",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 17.28,
+     "copy_contrast_min": 12.62,
+     "copy_std": 12.8
+    }
+   },
+   "wide": "stride-02-wide.webp",
+   "tall": "stride-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "stride-03": {
+   "business": "stride",
+   "file": "stride-03.webp",
+   "size": [
+    1024,
+    609
+   ],
+   "bbox": [
+    25,
+    30,
+    1009,
+    579
+   ],
+   "anchor": [
+    0.5578,
+    0.5552
+   ],
+   "ground": [
+    0.3404,
+    0.9507
+   ],
+   "colors": [
+    "#d8dadb",
+    "#aece26",
+    "#cbe854"
+   ],
+   "bytes": 77580,
+   "scenes": {
+    "wide": {
+     "file": "stride-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 139972,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#1f2124",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 16.18,
+     "copy_contrast_min": 10.55,
+     "copy_std": 18.8
+    },
+    "tall": {
+     "file": "stride-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 138636,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#202020",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 16.23,
+     "copy_contrast_min": 13.29,
+     "copy_std": 8.2
+    }
+   },
+   "wide": "stride-03-wide.webp",
+   "tall": "stride-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "stride-04": {
+   "business": "stride",
+   "file": "stride-04.webp",
+   "size": [
+    1024,
+    680
+   ],
+   "bbox": [
+    21,
+    30,
+    1011,
+    651
+   ],
+   "anchor": [
+    0.5495,
+    0.5519
+   ],
+   "ground": [
+    0.4143,
+    0.9574
+   ],
+   "colors": [
+    "#dddddc",
+    "#c3c3c2",
+    "#c2e152"
+   ],
+   "bytes": 138294,
+   "scenes": {
+    "wide": {
+     "file": "stride-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 136202,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#242628",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 15.19,
+     "copy_contrast_min": 8.62,
+     "copy_std": 21.7
+    },
+    "tall": {
+     "file": "stride-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 133568,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#191919",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 17.61,
+     "copy_contrast_min": 14.21,
+     "copy_std": 9.5
+    }
+   },
+   "wide": "stride-04-wide.webp",
+   "tall": "stride-04-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "stride-05": {
+   "business": "stride",
+   "file": "stride-05.webp",
+   "size": [
+    1024,
+    777
+   ],
+   "bbox": [
+    29,
+    29,
+    995,
+    748
+   ],
+   "anchor": [
+    0.5213,
+    0.5124
+   ],
+   "ground": [
+    0.5458,
+    0.9627
+   ],
+   "colors": [
+    "#d2d3dc",
+    "#babac1",
+    "#b3de3c"
+   ],
+   "bytes": 139398,
+   "scenes": {
+    "wide": {
+     "file": "stride-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 100290,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#333335",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 12.59,
+     "copy_contrast_min": 6.37,
+     "copy_std": 21.3
+    },
+    "tall": {
+     "file": "stride-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 138390,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#282726",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 14.86,
+     "copy_contrast_min": 10.42,
+     "copy_std": 13.7
+    }
+   },
+   "wide": "stride-05-wide.webp",
+   "tall": "stride-05-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "cobble-last-01": {
+   "business": "cobble-last",
+   "file": "cobble-last-01.webp",
+   "size": [
+    1024,
+    978
+   ],
+   "bbox": [
+    8,
+    31,
+    1018,
+    947
+   ],
+   "anchor": [
+    0.6033,
+    0.611
+   ],
+   "ground": [
+    0.3197,
+    0.9683
+   ],
+   "colors": [
+    "#b8682d",
+    "#a75512",
+    "#d1a689"
+   ],
+   "bytes": 138056,
+   "scenes": {
+    "wide": {
+     "file": "cobble-last-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 131164,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#6a4831",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 6.86,
+     "copy_contrast_min": 2.73,
+     "copy_std": 35.6
+    },
+    "tall": {
+     "file": "cobble-last-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 141276,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#85573b",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 5.16,
+     "copy_contrast_min": 3.05,
+     "copy_std": 21.0
+    }
+   },
+   "wide": "cobble-last-01-wide.webp",
+   "tall": "cobble-last-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "cobble-last-02": {
+   "business": "cobble-last",
+   "file": "cobble-last-02.webp",
+   "size": [
+    1024,
+    1023
+   ],
+   "bbox": [
+    21,
+    28,
+    1002,
+    994
+   ],
+   "anchor": [
+    0.5565,
+    0.4326
+   ],
+   "ground": [
+    0.7677,
+    0.9717
+   ],
+   "colors": [
+    "#b07230",
+    "#dbb28e",
+    "#c48751"
+   ],
+   "bytes": 131774,
+   "scenes": {
+    "wide": {
+     "file": "cobble-last-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 139628,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#5e3c27",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 8.19,
+     "copy_contrast_min": 3.98,
+     "copy_std": 26.4
+    },
+    "tall": {
+     "file": "cobble-last-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 139356,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#865941",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 5.0,
+     "copy_contrast_min": 2.88,
+     "copy_std": 21.8
+    }
+   },
+   "wide": "cobble-last-02-wide.webp",
+   "tall": "cobble-last-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "cobble-last-03": {
+   "business": "cobble-last",
+   "file": "cobble-last-03.webp",
+   "size": [
+    1024,
+    656
+   ],
+   "bbox": [
+    12,
+    31,
+    1014,
+    625
+   ],
+   "anchor": [
+    0.5403,
+    0.5459
+   ],
+   "ground": [
+    0.6334,
+    0.9527
+   ],
+   "colors": [
+    "#ca8432",
+    "#95581a",
+    "#a68455"
+   ],
+   "bytes": 141708,
+   "scenes": {
+    "wide": {
+     "file": "cobble-last-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 142658,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#6c4531",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 6.96,
+     "copy_contrast_min": 3.75,
+     "copy_std": 23.1
+    },
+    "tall": {
+     "file": "cobble-last-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 141046,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#6f4c38",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 6.37,
+     "copy_contrast_min": 4.19,
+     "copy_std": 16.5
+    }
+   },
+   "wide": "cobble-last-03-wide.webp",
+   "tall": "cobble-last-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "cobble-last-04": {
+   "business": "cobble-last",
+   "file": "cobble-last-04.webp",
+   "size": [
+    645,
+    1024
+   ],
+   "bbox": [
+    29,
+    24,
+    616,
+    994
+   ],
+   "anchor": [
+    0.6229,
+    0.5255
+   ],
+   "ground": [
+    0.356,
+    0.9707
+   ],
+   "colors": [
+    "#b98208",
+    "#d7c6ae",
+    "#d4a13b"
+   ],
+   "bytes": 83872,
+   "scenes": {
+    "wide": {
+     "file": "cobble-last-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 108138,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#674631",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 7.07,
+     "copy_contrast_min": 3.27,
+     "copy_std": 25.4
+    },
+    "tall": {
+     "file": "cobble-last-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135110,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#825d46",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 4.88,
+     "copy_contrast_min": 2.81,
+     "copy_std": 22.2
+    }
+   },
+   "wide": "cobble-last-04-wide.webp",
+   "tall": "cobble-last-04-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "cobble-last-05": {
+   "business": "cobble-last",
+   "file": "cobble-last-05.webp",
+   "size": [
+    1024,
+    614
+   ],
+   "bbox": [
+    29,
+    29,
+    995,
+    585
+   ],
+   "anchor": [
+    0.546,
+    0.5463
+   ],
+   "ground": [
+    0.3071,
+    0.9528
+   ],
+   "colors": [
+    "#e0c6a1",
+    "#bc966f",
+    "#814d1e"
+   ],
+   "bytes": 132888,
+   "scenes": {
+    "wide": {
+     "file": "cobble-last-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 138824,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#5f3b23",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 8.27,
+     "copy_contrast_min": 4.48,
+     "copy_std": 21.9
+    },
+    "tall": {
+     "file": "cobble-last-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 138580,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#69452c",
+     "copy_color": "#f7e9dc",
+     "copy_is_brand": true,
+     "copy_contrast": 7.11,
+     "copy_contrast_min": 4.83,
+     "copy_std": 14.3
+    }
+   },
+   "wide": "cobble-last-05-wide.webp",
+   "tall": "cobble-last-05-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "kiln-thread-01": {
+   "business": "kiln-thread",
+   "file": "kiln-thread-01.webp",
+   "size": [
+    1024,
+    983
+   ],
+   "bbox": [
+    21,
+    30,
+    1017,
+    953
+   ],
+   "anchor": [
+    0.5203,
+    0.4007
+   ],
+   "ground": [
+    0.1905,
+    0.9695
+   ],
+   "colors": [
+    "#d79c05",
+    "#f5c638",
+    "#cd9d39"
+   ],
+   "bytes": 120874,
+   "scenes": {
+    "wide": {
+     "file": "kiln-thread-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 123824,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2f5893",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 7.18,
+     "copy_contrast_min": 4.98,
+     "copy_std": 14.0
+    },
+    "tall": {
+     "file": "kiln-thread-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 127476,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#38588a",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 7.2,
+     "copy_contrast_min": 5.19,
+     "copy_std": 11.3
+    }
+   },
+   "wide": "kiln-thread-01-wide.webp",
+   "tall": "kiln-thread-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "kiln-thread-02": {
+   "business": "kiln-thread",
+   "file": "kiln-thread-02.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    15,
+    11,
+    1014,
+    1011
+   ],
+   "anchor": [
+    0.4421,
+    0.5198
+   ],
+   "ground": [
+    0.2136,
+    0.9873
+   ],
+   "colors": [
+    "#e8d9c5",
+    "#d4bea2",
+    "#eba215"
+   ],
+   "bytes": 129270,
+   "scenes": {
+    "wide": {
+     "file": "kiln-thread-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 144242,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#24437c",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 9.67,
+     "copy_contrast_min": 6.84,
+     "copy_std": 13.0
+    },
+    "tall": {
+     "file": "kiln-thread-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 134784,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#204a8d",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 8.64,
+     "copy_contrast_min": 6.34,
+     "copy_std": 11.8
+    }
+   },
+   "wide": "kiln-thread-02-wide.webp",
+   "tall": "kiln-thread-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "kiln-thread-03": {
+   "business": "kiln-thread",
+   "file": "kiln-thread-03.webp",
+   "size": [
+    992,
+    898
+   ],
+   "bbox": [
+    29,
+    28,
+    974,
+    870
+   ],
+   "anchor": [
+    0.4342,
+    0.4857
+   ],
+   "ground": [
+    0.3879,
+    0.9688
+   ],
+   "colors": [
+    "#b3a48e",
+    "#e4d9cb",
+    "#b37c0d"
+   ],
+   "bytes": 120604,
+   "scenes": {
+    "wide": {
+     "file": "kiln-thread-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 91760,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#285493",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 7.54,
+     "copy_contrast_min": 6.12,
+     "copy_std": 8.5
+    },
+    "tall": {
+     "file": "kiln-thread-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 116712,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#294a8c",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 8.57,
+     "copy_contrast_min": 7.14,
+     "copy_std": 9.1
+    }
+   },
+   "wide": "kiln-thread-03-wide.webp",
+   "tall": "kiln-thread-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "kiln-thread-04": {
+   "business": "kiln-thread",
+   "file": "kiln-thread-04.webp",
+   "size": [
+    683,
+    1024
+   ],
+   "bbox": [
+    29,
+    10,
+    654,
+    1014
+   ],
+   "anchor": [
+    0.5071,
+    0.5903
+   ],
+   "ground": [
+    0.7033,
+    0.9902
+   ],
+   "colors": [
+    "#d6c9b9",
+    "#b2a28f",
+    "#ce9b24"
+   ],
+   "bytes": 138630,
+   "scenes": {
+    "wide": {
+     "file": "kiln-thread-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 104446,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#1a4381",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 9.66,
+     "copy_contrast_min": 7.58,
+     "copy_std": 12.7
+    },
+    "tall": {
+     "file": "kiln-thread-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 139938,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#294d93",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 8.17,
+     "copy_contrast_min": 5.17,
+     "copy_std": 18.6
+    }
+   },
+   "wide": "kiln-thread-04-wide.webp",
+   "tall": "kiln-thread-04-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "kiln-thread-05": {
+   "business": "kiln-thread",
+   "file": "kiln-thread-05.webp",
+   "size": [
+    573,
+    1024
+   ],
+   "bbox": [
+    29,
+    26,
+    544,
+    999
+   ],
+   "anchor": [
+    0.5,
+    0.5838
+   ],
+   "ground": [
+    0.5063,
+    0.9756
+   ],
+   "colors": [
+    "#dea237",
+    "#a4680e",
+    "#d9cbb9"
+   ],
+   "bytes": 111950,
+   "scenes": {
+    "wide": {
+     "file": "kiln-thread-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 96932,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2a4d7f",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 8.48,
+     "copy_contrast_min": 5.45,
+     "copy_std": 18.3
+    },
+    "tall": {
+     "file": "kiln-thread-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 104896,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#143369",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 12.33,
+     "copy_contrast_min": 9.84,
+     "copy_std": 11.9
+    }
+   },
+   "wide": "kiln-thread-05-wide.webp",
+   "tall": "kiln-thread-05-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "loop-01": {
+   "business": "loop",
+   "file": "loop-01.webp",
+   "size": [
+    1024,
+    775
+   ],
+   "bbox": [
+    30,
+    17,
+    995,
+    757
+   ],
+   "anchor": [
+    0.4287,
+    0.5163
+   ],
+   "ground": [
+    0.1197,
+    0.9768
+   ],
+   "colors": [
+    "#d7d7d5",
+    "#82a81c",
+    "#aaad9a"
+   ],
+   "bytes": 132560,
+   "scenes": {
+    "wide": {
+     "file": "loop-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 133936,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#6b61b3",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 5.28,
+     "copy_contrast_min": 3.4,
+     "copy_std": 19.3
+    },
+    "tall": {
+     "file": "loop-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 133892,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#7d74c0",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 4.09,
+     "copy_contrast_min": 3.27,
+     "copy_std": 9.4
+    }
+   },
+   "wide": "loop-01-wide.webp",
+   "tall": "loop-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "loop-02": {
+   "business": "loop",
+   "file": "loop-02.webp",
+   "size": [
+    1024,
+    717
+   ],
+   "bbox": [
+    29,
+    12,
+    995,
+    707
+   ],
+   "anchor": [
+    0.5106,
+    0.5369
+   ],
+   "ground": [
+    0.1907,
+    0.9861
+   ],
+   "colors": [
+    "#adaea9",
+    "#e2e2e2",
+    "#282a23"
+   ],
+   "bytes": 137248,
+   "scenes": {
+    "wide": {
+     "file": "loop-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 81930,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#5e51ae",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 6.43,
+     "copy_contrast_min": 4.26,
+     "copy_std": 17.9
+    },
+    "tall": {
+     "file": "loop-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135602,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#776ac1",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 4.54,
+     "copy_contrast_min": 3.75,
+     "copy_std": 7.9
+    }
+   },
+   "wide": "loop-02-wide.webp",
+   "tall": "loop-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "loop-03": {
+   "business": "loop",
+   "file": "loop-03.webp",
+   "size": [
+    977,
+    1024
+   ],
+   "bbox": [
+    30,
+    27,
+    947,
+    1001
+   ],
+   "anchor": [
+    0.5457,
+    0.4001
+   ],
+   "ground": [
+    0.5167,
+    0.9775
+   ],
+   "colors": [
+    "#a3ca4b",
+    "#7fa62c",
+    "#c1e373"
+   ],
+   "bytes": 137890,
+   "scenes": {
+    "wide": {
+     "file": "loop-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 131024,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#675cb5",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 5.56,
+     "copy_contrast_min": 3.16,
+     "copy_std": 20.3
+    },
+    "tall": {
+     "file": "loop-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 132756,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#6b5db4",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 5.44,
+     "copy_contrast_min": 4.71,
+     "copy_std": 5.8
+    }
+   },
+   "wide": "loop-03-wide.webp",
+   "tall": "loop-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "loop-04": {
+   "business": "loop",
+   "file": "loop-04.webp",
+   "size": [
+    1010,
+    848
+   ],
+   "bbox": [
+    43,
+    29,
+    967,
+    819
+   ],
+   "anchor": [
+    0.5287,
+    0.5175
+   ],
+   "ground": [
+    0.8446,
+    0.9658
+   ],
+   "colors": [
+    "#23251e",
+    "#8a8b8a",
+    "#e1e1e0"
+   ],
+   "bytes": 146508,
+   "scenes": {
+    "wide": {
+     "file": "loop-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 106538,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#685dbf",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 5.36,
+     "copy_contrast_min": 3.37,
+     "copy_std": 19.1
+    },
+    "tall": {
+     "file": "loop-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 132168,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#7d75c6",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 4.03,
+     "copy_contrast_min": 3.63,
+     "copy_std": 5.3
+    }
+   },
+   "wide": "loop-04-wide.webp",
+   "tall": "loop-04-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "pantry-01": {
+   "business": "pantry",
+   "file": "pantry-01.webp",
+   "size": [
+    1024,
+    699
+   ],
+   "bbox": [
+    29,
+    24,
+    995,
+    689
+   ],
+   "anchor": [
+    0.5125,
+    0.4984
+   ],
+   "ground": [
+    0.7759,
+    0.9857
+   ],
+   "colors": [
+    "#ad8159",
+    "#eeca98",
+    "#9a611f"
+   ],
+   "bytes": 133270,
+   "scenes": {
+    "wide": {
+     "file": "pantry-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 128806,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#324a3c",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 8.63,
+     "copy_contrast_min": 4.77,
+     "copy_std": 23.9
+    },
+    "tall": {
+     "file": "pantry-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 133622,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#375343",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 7.58,
+     "copy_contrast_min": 4.67,
+     "copy_std": 24.2
+    }
+   },
+   "wide": "pantry-01-wide.webp",
+   "tall": "pantry-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "pantry-02": {
+   "business": "pantry",
+   "file": "pantry-02.webp",
+   "size": [
+    659,
+    1024
+   ],
+   "bbox": [
+    31,
+    14,
+    646,
+    1014
+   ],
+   "anchor": [
+    0.4828,
+    0.5248
+   ],
+   "ground": [
+    0.6633,
+    0.9902
+   ],
+   "colors": [
+    "#be966c",
+    "#dbb78f",
+    "#90714b"
+   ],
+   "bytes": 138442,
+   "scenes": {
+    "wide": {
+     "file": "pantry-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 127214,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#395847",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 7.07,
+     "copy_contrast_min": 4.74,
+     "copy_std": 14.7
+    },
+    "tall": {
+     "file": "pantry-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 137560,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#496154",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 6.05,
+     "copy_contrast_min": 4.42,
+     "copy_std": 19.0
+    }
+   },
+   "wide": "pantry-02-wide.webp",
+   "tall": "pantry-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "pantry-03": {
+   "business": "pantry",
+   "file": "pantry-03.webp",
+   "size": [
+    960,
+    945
+   ],
+   "bbox": [
+    25,
+    28,
+    948,
+    917
+   ],
+   "anchor": [
+    0.4998,
+    0.5204
+   ],
+   "ground": [
+    0.4959,
+    0.9704
+   ],
+   "colors": [
+    "#d2b598",
+    "#b78861",
+    "#7f4615"
+   ],
+   "bytes": 132966,
+   "scenes": {
+    "wide": {
+     "file": "pantry-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 130254,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#2d5141",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 7.99,
+     "copy_contrast_min": 4.82,
+     "copy_std": 20.8
+    },
+    "tall": {
+     "file": "pantry-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135390,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#3a5645",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 7.27,
+     "copy_contrast_min": 5.37,
+     "copy_std": 16.9
+    }
+   },
+   "wide": "pantry-03-wide.webp",
+   "tall": "pantry-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "pantry-04": {
+   "business": "pantry",
+   "file": "pantry-04.webp",
+   "size": [
+    960,
+    960
+   ],
+   "bbox": [
+    20,
+    19,
+    940,
+    942
+   ],
+   "anchor": [
+    0.4973,
+    0.496
+   ],
+   "ground": [
+    0.4374,
+    0.9812
+   ],
+   "colors": [
+    "#d18e12",
+    "#f3c97c",
+    "#d29b68"
+   ],
+   "bytes": 134390,
+   "scenes": {
+    "wide": {
+     "file": "pantry-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 132968,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#366047",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 6.45,
+     "copy_contrast_min": 4.11,
+     "copy_std": 16.1
+    },
+    "tall": {
+     "file": "pantry-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135784,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#4a6d55",
+     "copy_color": "#eef5e8",
+     "copy_is_brand": true,
+     "copy_contrast": 5.22,
+     "copy_contrast_min": 4.16,
+     "copy_std": 14.6
+    }
+   },
+   "wide": "pantry-04-wide.webp",
+   "tall": "pantry-04-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "halden-kino-01": {
+   "business": "halden-kino",
+   "file": "halden-kino-01.webp",
+   "size": [
+    1024,
+    606
+   ],
+   "bbox": [
+    29,
+    29,
+    995,
+    577
+   ],
+   "anchor": [
+    0.5033,
+    0.5184
+   ],
+   "ground": [
+    0.8465,
+    0.9521
+   ],
+   "colors": [
+    "#f482a3",
+    "#d55d7c",
+    "#a0344a"
+   ],
+   "bytes": 76750,
+   "scenes": {
+    "wide": {
+     "file": "halden-kino-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 107334,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#09112b",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 18.65,
+     "copy_contrast_min": 14.08,
+     "copy_std": 13.9
+    },
+    "tall": {
+     "file": "halden-kino-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 110804,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#040a21",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 19.58,
+     "copy_contrast_min": 18.86,
+     "copy_std": 2.5
+    }
+   },
+   "wide": "halden-kino-01-wide.webp",
+   "tall": "halden-kino-01-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "halden-kino-02": {
+   "business": "halden-kino",
+   "file": "halden-kino-02.webp",
+   "size": [
+    832,
+    1024
+   ],
+   "bbox": [
+    31,
+    12,
+    801,
+    1011
+   ],
+   "anchor": [
+    0.5593,
+    0.4841
+   ],
+   "ground": [
+    0.8039,
+    0.9873
+   ],
+   "colors": [
+    "#d47b8d",
+    "#c26475",
+    "#e19aa5"
+   ],
+   "bytes": 126286,
+   "scenes": {
+    "wide": {
+     "file": "halden-kino-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 99418,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#0c1531",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 17.96,
+     "copy_contrast_min": 10.3,
+     "copy_std": 18.0
+    },
+    "tall": {
+     "file": "halden-kino-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 143176,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#121632",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 17.65,
+     "copy_contrast_min": 14.36,
+     "copy_std": 8.6
+    }
+   },
+   "wide": "halden-kino-02-wide.webp",
+   "tall": "halden-kino-02-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "halden-kino-03": {
+   "business": "halden-kino",
+   "file": "halden-kino-03.webp",
+   "size": [
+    992,
+    1024
+   ],
+   "bbox": [
+    29,
+    19,
+    963,
+    998
+   ],
+   "anchor": [
+    0.4728,
+    0.5344
+   ],
+   "ground": [
+    0.5482,
+    0.9746
+   ],
+   "colors": [
+    "#ede2d5",
+    "#cbbaab",
+    "#c9616f"
+   ],
+   "bytes": 134564,
+   "scenes": {
+    "wide": {
+     "file": "halden-kino-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 83072,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#091125",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 18.8,
+     "copy_contrast_min": 13.63,
+     "copy_std": 13.1
+    },
+    "tall": {
+     "file": "halden-kino-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 111730,
+     "tone": "dark",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#090c22",
+     "copy_color": "#ffffff",
+     "copy_is_brand": true,
+     "copy_contrast": 19.35,
+     "copy_contrast_min": 18.21,
+     "copy_std": 3.9
+    }
+   },
+   "wide": "halden-kino-03-wide.webp",
+   "tall": "halden-kino-03-tall.webp",
+   "product": null,
+   "tone": "dark"
+  },
+  "fieldhouse-01": {
+   "business": "fieldhouse",
+   "file": "fieldhouse-01.webp",
+   "size": [
+    801,
+    1024
+   ],
+   "bbox": [
+    30,
+    17,
+    772,
+    1004
+   ],
+   "anchor": [
+    0.4889,
+    0.5183
+   ],
+   "ground": [
+    0.4872,
+    0.9805
+   ],
+   "colors": [
+    "#242425",
+    "#3b3b3c",
+    "#5c5d5e"
+   ],
+   "bytes": 131988,
+   "scenes": {
+    "wide": {
+     "file": "fieldhouse-01-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 89380,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#ea7d63",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 6.53,
+     "copy_contrast_min": 4.46,
+     "copy_std": 20.4
+    },
+    "tall": {
+     "file": "fieldhouse-01-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 135110,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#de7661",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 5.87,
+     "copy_contrast_min": 5.08,
+     "copy_std": 7.3
+    }
+   },
+   "wide": "fieldhouse-01-wide.webp",
+   "tall": "fieldhouse-01-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "fieldhouse-02": {
+   "business": "fieldhouse",
+   "file": "fieldhouse-02.webp",
+   "size": [
+    1024,
+    709
+   ],
+   "bbox": [
+    30,
+    30,
+    994,
+    679
+   ],
+   "anchor": [
+    0.514,
+    0.5407
+   ],
+   "ground": [
+    0.4277,
+    0.9577
+   ],
+   "colors": [
+    "#2e2e2d",
+    "#edd699",
+    "#12100b"
+   ],
+   "bytes": 124302,
+   "scenes": {
+    "wide": {
+     "file": "fieldhouse-02-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 100990,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#e47d60",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 6.32,
+     "copy_contrast_min": 3.73,
+     "copy_std": 20.4
+    },
+    "tall": {
+     "file": "fieldhouse-02-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 130904,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#e57e68",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 6.41,
+     "copy_contrast_min": 5.97,
+     "copy_std": 4.6
+    }
+   },
+   "wide": "fieldhouse-02-wide.webp",
+   "tall": "fieldhouse-02-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "fieldhouse-03": {
+   "business": "fieldhouse",
+   "file": "fieldhouse-03.webp",
+   "size": [
+    1024,
+    683
+   ],
+   "bbox": [
+    19,
+    10,
+    1005,
+    673
+   ],
+   "anchor": [
+    0.4471,
+    0.503
+   ],
+   "ground": [
+    0.2441,
+    0.9854
+   ],
+   "colors": [
+    "#f8e3a4",
+    "#282724",
+    "#4d4b48"
+   ],
+   "bytes": 111680,
+   "scenes": {
+    "wide": {
+     "file": "fieldhouse-03-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 102650,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#e37662",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 5.99,
+     "copy_contrast_min": 4.53,
+     "copy_std": 14.4
+    },
+    "tall": {
+     "file": "fieldhouse-03-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 123220,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#df745c",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 5.8,
+     "copy_contrast_min": 5.11,
+     "copy_std": 7.0
+    }
+   },
+   "wide": "fieldhouse-03-wide.webp",
+   "tall": "fieldhouse-03-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "fieldhouse-04": {
+   "business": "fieldhouse",
+   "file": "fieldhouse-04.webp",
+   "size": [
+    960,
+    960
+   ],
+   "bbox": [
+    17,
+    23,
+    945,
+    940
+   ],
+   "anchor": [
+    0.4771,
+    0.5761
+   ],
+   "ground": [
+    0.5055,
+    0.9792
+   ],
+   "colors": [
+    "#c6a477",
+    "#e1c295",
+    "#f1d8b0"
+   ],
+   "bytes": 133418,
+   "scenes": {
+    "wide": {
+     "file": "fieldhouse-04-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 102946,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#e77d5d",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 6.4,
+     "copy_contrast_min": 4.41,
+     "copy_std": 19.1
+    },
+    "tall": {
+     "file": "fieldhouse-04-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 121936,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#dd7661",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 5.83,
+     "copy_contrast_min": 4.89,
+     "copy_std": 9.2
+    }
+   },
+   "wide": "fieldhouse-04-wide.webp",
+   "tall": "fieldhouse-04-tall.webp",
+   "product": null,
+   "tone": "light"
+  },
+  "fieldhouse-05": {
+   "business": "fieldhouse",
+   "file": "fieldhouse-05.webp",
+   "size": [
+    676,
+    1024
+   ],
+   "bbox": [
+    30,
+    10,
+    646,
+    994
+   ],
+   "anchor": [
+    0.4521,
+    0.5201
+   ],
+   "ground": [
+    0.5418,
+    0.9707
+   ],
+   "colors": [
+    "#f2e2bf",
+    "#dac292",
+    "#31302f"
+   ],
+   "bytes": 96346,
+   "scenes": {
+    "wide": {
+     "file": "fieldhouse-05-wide.webp",
+     "size": [
+      1920,
+      768
+     ],
+     "bytes": 55324,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.195,
+      0.45,
+      0.805
+     ],
+     "area_color": "#f38065",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 6.93,
+     "copy_contrast_min": 4.6,
+     "copy_std": 19.5
+    },
+    "tall": {
+     "file": "fieldhouse-05-tall.webp",
+     "size": [
+      1024,
+      1536
+     ],
+     "bytes": 62786,
+     "tone": "light",
+     "copy_box": [
+      0.0,
+      0.6,
+      1.0,
+      1.0
+     ],
+     "area_color": "#e2745d",
+     "copy_color": "#2a0f08",
+     "copy_is_brand": true,
+     "copy_contrast": 5.89,
+     "copy_contrast_min": 5.15,
+     "copy_std": 8.8
+    }
+   },
+   "wide": "fieldhouse-05-wide.webp",
+   "tall": "fieldhouse-05-tall.webp",
+   "product": null,
+   "tone": "light"
+  }
+ },
+ "businesses": {
+  "halden-roast": {
+   "name": "Halden Roast",
+   "backdrop": "back-halden-roast.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#f4e7d3",
+    "#2b1d17",
+    "#e2774a"
+   ],
+   "mean": "#f4e7d3",
+   "colors": [
+    "#f0e3ce",
+    "#fffbe9"
+   ],
+   "bytes": 46598
+  },
+  "crumb": {
+   "name": "Crumb Bakery",
+   "backdrop": "back-crumb.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#f6d9a8",
+    "#4a2a12",
+    "#c8553d"
+   ],
+   "mean": "#f5d9a8",
+   "colors": [
+    "#f8dba8"
+   ],
+   "bytes": 136528
+  },
+  "noodle-yard": {
+   "name": "Noodle Yard",
+   "backdrop": "back-noodle-yard.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#e94b3c",
+    "#fff4e6",
+    "#ffd166"
+   ],
+   "mean": "#e94b3b",
+   "colors": [
+    "#eb453a",
+    "#c6372f",
+    "#ff7551"
+   ],
+   "bytes": 12554
+  },
+  "juniper": {
+   "name": "Juniper",
+   "backdrop": "back-juniper.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#1f3a34",
+    "#e9f5ec",
+    "#9be3c1"
+   ],
+   "mean": "#1f3a33",
+   "colors": [
+    "#1c3832",
+    "#395244",
+    "#5c725c"
+   ],
+   "bytes": 24574
+  },
+  "stride": {
+   "name": "Stride",
+   "backdrop": "back-stride.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#151515",
+    "#ffffff",
+    "#c6ff3d"
+   ],
+   "mean": "#151514",
+   "colors": [
+    "#0e0e0e",
+    "#2c2b2a",
+    "#464441"
+   ],
+   "bytes": 119164
+  },
+  "cobble-last": {
+   "name": "Cobble & Last",
+   "backdrop": "back-cobble-last.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#6b3f2a",
+    "#f7e9dc",
+    "#e8b04b"
+   ],
+   "mean": "#6a3f29",
+   "colors": [
+    "#58311f",
+    "#7e4f36",
+    "#996c52"
+   ],
+   "bytes": 128512
+  },
+  "kiln-thread": {
+   "name": "Kiln & Thread",
+   "backdrop": "back-kiln-thread.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#2f48d6",
+    "#ffffff",
+    "#ffd23f"
+   ],
+   "mean": "#2e48d6",
+   "colors": [
+    "#283dcb",
+    "#6177f7",
+    "#405feb"
+   ],
+   "bytes": 19282
+  },
+  "loop": {
+   "name": "Loop",
+   "backdrop": "back-loop.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#6b5ce6",
+    "#ffffff",
+    "#c9f26b"
+   ],
+   "mean": "#6b5ce6",
+   "colors": [
+    "#695ae4",
+    "#7e6df8",
+    "#5447cf"
+   ],
+   "bytes": 13238
+  },
+  "pantry": {
+   "name": "Pantry",
+   "backdrop": "back-pantry.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#2f6b4c",
+    "#eef5e8",
+    "#f6c56a"
+   ],
+   "mean": "#2e6a4c",
+   "colors": [
+    "#316f4f",
+    "#1b5035",
+    "#458464"
+   ],
+   "bytes": 137512
+  },
+  "halden-kino": {
+   "name": "Halden Kino",
+   "backdrop": "back-halden-kino.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#17123a",
+    "#ffffff",
+    "#ff6fa3"
+   ],
+   "mean": "#161239",
+   "colors": [
+    "#0d0c30",
+    "#362354",
+    "#5e3768"
+   ],
+   "bytes": 27262
+  },
+  "fieldhouse": {
+   "name": "Fieldhouse",
+   "backdrop": "back-fieldhouse.webp",
+   "size": [
+    1280,
+    853
+   ],
+   "palette": [
+    "#ff7a59",
+    "#2a0f08",
+    "#fff1a8"
+   ],
+   "mean": "#fd7a59",
+   "colors": [
+    "#fe6c4d",
+    "#ff8d68"
+   ],
+   "bytes": 22054
+  }
+ }
+}

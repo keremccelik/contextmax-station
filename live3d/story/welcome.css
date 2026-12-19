@@ -1,0 +1,15 @@
+/* Halden Cross, live: the welcome card's rows. Each has a still life on the left, laid straight on the card:
+   the pictures have a pure white ground, and multiply lets the card's own colour stand in for it. */
+#story .st-card .st-facts { gap: 6px; }
+#story .st-card .st-facts li { grid-template-columns: 116px minmax(0, 1fr); gap: 14px; align-items: center; }
+#story .st-shot { display: block; width: 116px; height: 116px; mix-blend-mode: multiply; }
+#story .st-card .st-facts p { padding-top: 0; font-size: 15px; line-height: 1.45; }
+#story .st-sofar { margin-top: 12px; padding-top: 14px; border-top: 1px solid rgba(42, 33, 36, .1); font-size: 14px; line-height: 1.5; color: var(--sub); text-wrap: pretty; }
+#story .st-sofar b { color: var(--ink); }
+@media (max-width: 560px) {
+  #story .st-card .st-facts { gap: 8px; }
+  #story .st-card .st-facts li { grid-template-columns: 88px minmax(0, 1fr); gap: 12px; }
+  #story .st-shot { width: 88px; height: 88px; }
+  #story .st-card .st-facts p { font-size: 14.5px; }
+  #story .st-sofar { margin-top: 10px; padding-top: 12px; font-size: 13.5px; }
+}

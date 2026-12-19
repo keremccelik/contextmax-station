@@ -1,0 +1,435 @@
+/* Halden Cross, live: everything drawn in HTML over the scene. Every rule is scoped under #live, so nothing reaches
+   the story window.
+
+   One surface, no cards. Four things stand in the four empty corners around the city and a rail runs along the bottom:
+   the moment (top left), the thread of Savant's notes (top right), the scores (bottom left), the timeline (bottom).
+   Each stands on a veil that has no edge: it thins out into the scene. The veils are plain translucent fills, not
+   backdrop blurs: the scene redraws every frame on a 2× canvas, and a blur over it would be redrawn with it.
+
+   Day and night: the scene goes from pale clay to dark blue, so the ink follows it. panel.js sets --np (0% by day,
+   100% by night) and every colour below is a mix of its day and night value.
+
+   Type: Georama (SIL OFL 1.1, ui/fonts/), one family. Four roles and nothing else:
+     display  the clock and the scores: big, tabular, rolling
+     body     15/23 at 450, what Savant says
+     label    14/20 at 600, what is named or pressed
+     meta     12.5/18, times, captions, fine print
+
+   Motion: none here. panel.js steps every movement from app.now(), so tests can drive it; a press shows through
+   [aria-*] and :active the moment it happens. */
+
+@font-face {
+  font-family: "Georama";
+  src: url("./fonts/georama-latin.woff") format("woff");
+  font-weight: 300 800;
+  font-stretch: 75% 125%;
+  font-display: swap;
+}
+
+#live {
+  --np: 0%;
+  --face: "Georama", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ink: color-mix(in oklab, #1d1519, #ffffff var(--np));
+  --muted: color-mix(in srgb, var(--ink) 66%, transparent);
+  --faint: color-mix(in srgb, var(--ink) 47%, transparent);
+  --hair: color-mix(in srgb, var(--ink) 13%, transparent);
+  --veil: color-mix(in oklab, rgb(246 239 240 / 74%), rgb(20 24 54 / 74%) var(--np));
+  --glass: color-mix(in oklab, rgb(255 255 255 / 52%), rgb(255 255 255 / 10%) var(--np));
+  --glass-strong: color-mix(in oklab, rgb(255 255 255 / 82%), rgb(255 255 255 / 17%) var(--np));
+  --on: color-mix(in oklab, #cc2c58, #ff8aa9 var(--np));
+  --off: color-mix(in oklab, #5b5863, #b3b9d1 var(--np));
+  --ok: color-mix(in oklab, #1f8a5b, #6ee0a6 var(--np));
+  --warn: color-mix(in oklab, #a4500b, #ffbe73 var(--np));
+  --bad: color-mix(in oklab, #b3261e, #ff8f80 var(--np));
+  --wet: color-mix(in oklab, #2b5fae, #92baff var(--np));
+  --sun: color-mix(in oklab, #f0a12e, #ffd27a var(--np));
+  --band-day: color-mix(in oklab, rgb(255 255 255 / 42%), rgb(255 255 255 / 13%) var(--np));
+  --band-night: color-mix(in oklab, rgb(38 42 92 / 17%), rgb(6 8 28 / 34%) var(--np));
+  --paper: color-mix(in oklab, #ffffff, #171a3a var(--np));
+  --edge: 28px;
+  --rail-h: 178px;
+}
+
+#ui {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+  color: var(--ink);
+  font: 400 15px/23px var(--face);
+  font-stretch: 100%;
+  font-variant-numeric: tabular-nums;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#ui:not([data-ready]) { visibility: hidden; }                    /* nothing to show until panel.js has the data */
+#ui *, #ui *::before, #ui *::after { box-sizing: border-box; }
+:where(#ui) :is(p, ul, h1) { margin: 0; padding: 0; list-style: none; }
+:where(#ui) button { margin: 0; border: 0; background: none; padding: 0; color: inherit; font: inherit; font-stretch: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+#ui button, #ui a, #ui .scrub { pointer-events: auto; }
+#ui :is(button, a, .scrub):focus { outline: none; }
+#ui :is(button, a, .scrub):focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+#ui button:active { translate: 0 1px; }                         /* a press is felt at once */
+:where(#ui) svg.ic { display: block; flex: none; width: 1.25em; height: 1.25em; overflow: visible; }
+#ui .sr { position: absolute; overflow: hidden; width: 1px; height: 1px; clip-path: inset(50%); white-space: nowrap; }
+
+/* The veil: a tint toward the ink's opposite, masked out to nothing at every edge. */
+#ui .frost { position: absolute; z-index: -1; pointer-events: none; background: var(--veil); }
+
+/* A number that rolls (panel.js): one wheel per digit, everything else stands still. */
+#ui .roll { display: inline-flex; align-items: flex-start; line-height: 1.12; white-space: pre; }
+#ui .roll > i { display: block; flex: none; height: 1.12em; font-style: normal; }
+#ui .roll > .z { width: 0; visibility: hidden; }
+#ui .roll > .w { overflow: hidden; }
+#ui .roll > .w > b { display: block; font-weight: inherit; will-change: transform; }
+#ui .roll > .w > b > u { display: block; height: 1.12em; text-decoration: none; }
+
+/* ------------------------------------------------------------------ the moment: where and when (top left) */
+#moment { position: absolute; left: var(--edge); top: 24px; display: grid; gap: 6px; justify-items: start; }
+#moment .frost {
+  inset: -24px -170px -110px calc(-1 * var(--edge));
+  -webkit-mask-image: radial-gradient(ellipse 100% 100% at 0 0, #000 30%, rgb(0 0 0 / 84%) 42%, rgb(0 0 0 / 50%) 55%, rgb(0 0 0 / 16%) 68%, transparent 80%);
+  mask-image: radial-gradient(ellipse 100% 100% at 0 0, #000 30%, rgb(0 0 0 / 84%) 42%, rgb(0 0 0 / 50%) 55%, rgb(0 0 0 / 16%) 68%, transparent 80%);
+}
+#moment .place { display: flex; align-items: baseline; gap: 10px; font-size: 14px; line-height: 20px; }
+#moment .place b { font-weight: 650; font-stretch: 106%; letter-spacing: -0.005em; }
+#moment .place span { color: var(--muted); font-size: 12.5px; line-height: 18px; }
+#moment .clock { display: flex; align-items: baseline; gap: 12px; }
+#moment .clock .roll { font-size: 58px; font-weight: 600; font-stretch: 96%; letter-spacing: -0.035em; }
+#moment .clock #day { color: var(--muted); font-size: 16px; font-weight: 500; line-height: 20px; }
+/* The sky: drawn by panel.js, one 32-unit grid. */
+#moment .sky { align-self: center; flex: none; width: 38px; height: 38px; margin: 2px -2px 0 -2px; overflow: visible; }
+#moment .sky .sk-sun { color: var(--sun); }
+#moment .sky .sk-rain, #moment .sky .sk-drizzle { color: color-mix(in oklab, var(--ink) 55%, var(--wet)); }
+#moment .facts { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 2px; font-size: 14px; font-weight: 550; line-height: 20px; }
+#moment .facts li { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+#moment .facts li[hidden] { display: none; }
+#moment .facts small { color: var(--muted); font-size: inherit; font-weight: 450; }
+#moment #line[data-s="minor"] { color: var(--warn); }
+#moment #line[data-s="severe"] { color: var(--bad); }
+#moment #event { color: var(--on); }
+/* How it works: the way into the story's window. A real button, in the ink. */
+#ui .how { display: flex; align-items: center; gap: 8px; height: 38px; margin-top: 10px; border-radius: 999px; background: var(--ink); padding: 0 17px 0 13px; color: var(--paper); font-size: 14px; font-weight: 650; line-height: 20px; white-space: nowrap; box-shadow: 0 6px 18px -8px rgb(0 0 0 / 45%); }
+#ui .how svg.ic { width: 18px; height: 18px; }
+
+/* ------------------------------------------------------------------ the thread: Savant's notes (top right)
+   The world switch heads it; under it the notes, newest first, straight on the veil, the station's own line in a
+   pane on the end side. Older notes dissolve toward the city: the lower left goes first. */
+#thread { position: absolute; top: 22px; right: var(--edge); bottom: calc(var(--rail-h) + 8px); width: 400px; display: flex; flex-direction: column; }
+#thread > .frost {
+  inset: -22px calc(-1 * var(--edge)) -34px -220px;                 /* down into the rail's own fade: the two add up to one surface */
+  --m-left: linear-gradient(to right, transparent, rgb(0 0 0 / 16%) 40px, rgb(0 0 0 / 50%) 90px, rgb(0 0 0 / 84%) 140px, #000 190px);
+  --m-foot: linear-gradient(to top, transparent, rgb(0 0 0 / 16%) 11px, rgb(0 0 0 / 50%) 22px, rgb(0 0 0 / 84%) 33px, #000 44px);
+  --m-slope: linear-gradient(35deg, transparent 30%, rgb(0 0 0 / 16%) 34.5%, rgb(0 0 0 / 50%) 38.5%, rgb(0 0 0 / 84%) 42.5%, #000 47%);
+  -webkit-mask-image: var(--m-left), var(--m-foot), var(--m-slope);
+  mask-image: var(--m-left), var(--m-foot), var(--m-slope);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+/* The switch: Rotation, the track, Savant. The track takes the colour of the world shown the moment it is pressed;
+   the knob slides (panel.js). Either name can be pressed too. */
+/* SubQ's own wordmark face, used only in its lockup (SIL OFL 1.1; ../../vendor/fonts/roboto-serif/). */
+@font-face { font-family: "Roboto Serif"; src: url("../../vendor/fonts/roboto-serif/RobotoSerif-latin-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+/* SubQ's lockup, as SubQ sets it (subq.ai): its symbol, unchanged, then the names in Roboto Serif, "SubQ" bold and the
+   product names light. The symbol is never recoloured; it only fades when its side is not the one shown. */
+#ui .lockup { display: inline-flex; align-items: center; gap: 0.42em; font-family: "Roboto Serif", Georgia, serif; font-variation-settings: "opsz" 72; font-stretch: normal; font-weight: 350; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
+#ui .lockup b { font-weight: 600; }
+#ui .lockup .sym { display: block; flex: none; width: 0.92em; height: 0.92em; }
+#ui .worlds { align-self: flex-end; display: flex; align-items: center; gap: 11px; height: 46px; border-radius: 999px; background: var(--glass); padding: 0 16px; box-shadow: inset 0 0 0 1px var(--hair); font-size: 14px; font-weight: 600; line-height: 20px; white-space: nowrap; }
+#ui .worlds .side { display: flex; align-items: center; gap: 7px; color: var(--muted); }
+#ui .worlds .lockup { font-size: 15px; }
+#ui .worlds .lockup .sym { opacity: 0.45; }
+#ui .worlds[aria-checked="true"] .lockup .sym { opacity: 1; }
+/* The next decision: a countdown while it is on its way, a turning mark while Savant is still at work on it. */
+#ui .next { position: absolute; top: 0; right: calc(100% + 12px); display: flex; align-items: center; gap: 7px; height: 46px; margin: 0; border-radius: 999px; background: var(--glass); padding: 0 15px 0 12px; box-shadow: inset 0 0 0 1px var(--hair); color: var(--muted); font-size: 13px; font-weight: 550; line-height: 18px; white-space: nowrap; }
+#ui .next[hidden] { display: none; }
+#ui .golive .nextsm { display: none; font-variant-numeric: tabular-nums; }
+#ui .next svg.ic { width: 16px; height: 16px; color: var(--ink); }
+#ui .next b { min-width: 2.9em; color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+#ui .next.thinking svg.ic { animation: next-turn 1.1s linear infinite; }
+#ui .next.thinking b { display: none; }
+@keyframes next-turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { #ui .next.thinking svg.ic { animation: none; } }
+/* The small raised surfaces are frosted glass: what lies behind them is blurred, never a flat white plate. */
+#ui .worlds, #ui .next, #ui .note .heard, #ui .snip, #scores .score[aria-pressed="true"], #ui .golive, #ui .speeds { -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); }
+#ui .worlds[aria-checked="true"] .side[data-w="on"], #ui .worlds[aria-checked="false"] .side[data-w="off"] { color: var(--ink); }
+#ui .worlds .track { position: relative; flex: none; width: 42px; height: 26px; border-radius: 999px; background: color-mix(in srgb, var(--off) 55%, transparent); box-shadow: inset 0 0 0 1px var(--hair); }
+#ui .worlds[aria-checked="true"] .track { background: var(--on); }
+#ui .worlds .knob { position: absolute; left: 4px; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / 28%); will-change: transform; }
+
+#ui .feed {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  margin-top: 14px;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  pointer-events: auto;
+  --m-head: linear-gradient(to bottom, transparent, #000 14px);
+  --m-foot: linear-gradient(to top, transparent, rgb(0 0 0 / 16%) 5%, rgb(0 0 0 / 50%) 11%, rgb(0 0 0 / 84%) 17%, #000 23%);
+  --m-slope: linear-gradient(35deg, transparent 3%, rgb(0 0 0 / 16%) 6.5%, rgb(0 0 0 / 50%) 11%, rgb(0 0 0 / 84%) 15.5%, #000 19.5%);
+  -webkit-mask-image: var(--m-head), var(--m-foot), var(--m-slope);
+  mask-image: var(--m-head), var(--m-foot), var(--m-slope);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+#ui .feed::-webkit-scrollbar { display: none; }
+#ui .notes { display: grid; gap: 24px; padding: 14px 0 120px; will-change: transform; }
+#ui .note { display: grid; gap: 9px; }
+/* The station's line: the hour and what it brought, in a lighter pane on the end side. */
+#ui .note .heard { justify-self: end; display: flex; align-items: center; gap: 7px; max-width: 100%; border-radius: 17px; background: var(--glass); padding: 5px 12px 5px 10px; box-shadow: inset 0 0 0 1px var(--hair); color: var(--ink); font-size: 12.5px; font-weight: 550; line-height: 18px; white-space: nowrap; }
+#ui .note .heard small { color: var(--muted); font-size: inherit; font-weight: 450; }
+#ui .note .heard .w-minor { color: var(--warn); }
+#ui .note .heard .w-severe { color: var(--bad); }
+#ui .note .by { display: flex; align-items: baseline; gap: 8px; color: var(--muted); font-size: 12.5px; line-height: 18px; }
+#ui .note .by b { color: var(--ink); font-size: 14px; font-weight: 650; line-height: 20px; }
+#ui .note .say { font-size: 15px; font-weight: 460; line-height: 23px; text-wrap: pretty; }
+/* A screen it changed: the ad small, whose it is and what it says, the screen, why; Snap's scores under it. */
+#ui .note .snips { display: grid; gap: 7px; margin-top: 3px; }
+#ui .snip { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 1px 10px; align-items: center; border-radius: 12px; background: var(--glass); padding: 6px 10px 6px 6px; box-shadow: inset 0 0 0 1px var(--hair); }
+#ui .snip .thumb { grid-row: 1 / span 2; display: grid; place-items: center; width: 44px; height: 28px; overflow: hidden; border-radius: 6px; background: oklch(0.7 0.12 var(--hue)); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 8%); }
+#ui .snip .thumb i { font-style: normal; }
+#ui .snip .thumb.art { background: #000; }
+#ui .snip .thumb img { display: block; width: 44px; height: 28px; object-fit: cover; }
+#ui .snip .what { overflow: hidden; font-size: 13.5px; line-height: 19px; white-space: nowrap; text-overflow: ellipsis; }
+#ui .snip .what b { font-weight: 650; }
+#ui .snip .what small { margin-left: 6px; color: var(--muted); font-size: 12px; font-weight: 500; }
+#ui .snip .scr { color: var(--faint); font-size: 11px; font-weight: 600; font-stretch: 88%; line-height: 16px; letter-spacing: 0.01em; }
+#ui .snip .why { grid-column: 2 / -1; overflow: hidden; color: var(--muted); font-size: 12px; line-height: 17px; white-space: nowrap; text-overflow: ellipsis; }
+#ui .snip .why:empty { display: none; }
+#ui .snip.stopped .what { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+#ui .snip.stopped .why { color: var(--warn); }
+#ui .snip.stopped .thumb { filter: grayscale(1); opacity: 0.55; }
+#ui .snap { grid-column: 2 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px; margin-top: 2px; color: var(--muted); font-size: 11.5px; font-weight: 550; line-height: 16px; }
+#ui .snap b { color: var(--ink); font-weight: 650; }
+#ui .snap .ring { display: flex; align-items: center; gap: 4px; }
+#ui .snap svg { width: 13px; height: 13px; fill: none; stroke-width: 2.2; }
+#ui .snap .tr { stroke: var(--hair); }
+#ui .snap .val { stroke-linecap: round; }
+#ui .snap .ok .val { stroke: var(--ok); }
+#ui .snap .low .val { stroke: var(--warn); }
+#ui .note .more { color: var(--muted); font-size: 12.5px; line-height: 18px; }
+/* Older notes: said, and done with. Three lines of each. */
+#ui .note.old .say { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; color: var(--muted); font-weight: 440; }
+#ui .note.old .by b { font-weight: 600; }
+#ui .notes .earlier { justify-self: start; height: 32px; border-radius: 999px; background: var(--glass); padding: 0 14px; box-shadow: inset 0 0 0 1px var(--hair); font-size: 13px; font-weight: 600; line-height: 18px; }
+#ui .notes .end { color: var(--faint); font-size: 12.5px; line-height: 18px; }
+/* The world nobody reads. */
+#ui .note.quiet .say { color: var(--muted); }
+#ui .note .say.none { color: var(--muted); font-style: italic; }
+#ui .note .by .meta { display: inline-flex; align-items: center; gap: 4px; }
+#ui .note .by .meta svg.ic { width: 13px; height: 13px; opacity: 0.8; }
+#ui .note.quiet .now { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+#ui .note.quiet .now span { display: flex; align-items: center; gap: 6px; border-radius: 999px; background: var(--glass); padding: 2px 10px; box-shadow: inset 0 0 0 1px var(--hair); font-size: 12.5px; font-weight: 550; line-height: 18px; }
+#ui .note.quiet .now small { color: var(--muted); font-size: inherit; font-weight: 450; }
+
+/* ------------------------------------------------------------------ the scores (bottom left) */
+#scores { position: absolute; left: var(--edge); bottom: calc(var(--rail-h) + 2px); display: grid; grid-template-columns: auto auto auto; gap: 0 6px; align-items: end; justify-content: start; }
+#scores .frost {
+  inset: -60px -150px -34px calc(-1 * var(--edge));
+  -webkit-mask-image: radial-gradient(ellipse 100% 100% at 0 100%, #000 36%, rgb(0 0 0 / 84%) 47%, rgb(0 0 0 / 50%) 58%, rgb(0 0 0 / 16%) 69%, transparent 80%);
+  mask-image: radial-gradient(ellipse 100% 100% at 0 100%, #000 36%, rgb(0 0 0 / 84%) 47%, rgb(0 0 0 / 50%) 58%, rgb(0 0 0 / 16%) 69%, transparent 80%);
+}
+#scores .eyebrow { grid-column: 1 / -1; margin-bottom: 2px; color: var(--muted); font-size: 12.5px; font-weight: 500; line-height: 18px; }
+#scores .score { display: grid; gap: 1px; justify-items: start; min-width: 132px; margin-left: -12px; border-radius: 18px; padding: 7px 16px 8px 12px; text-align: left; }
+#scores .score + .score { margin-left: 0; }
+#scores .score[aria-pressed="true"] { background: var(--glass); box-shadow: inset 0 0 0 1px var(--hair); }
+#scores .score .num { font-size: 36px; font-weight: 600; font-stretch: 96%; letter-spacing: -0.03em; }
+#scores .score[data-w="on"] .num { color: var(--on); }
+#scores .score .who { display: flex; align-items: center; gap: 5px; margin-top: 2px; font-size: 14px; font-weight: 600; line-height: 20px; white-space: nowrap; }
+#scores .score .sub { display: flex; align-items: baseline; gap: 4px; color: var(--muted); font-size: 12.5px; line-height: 18px; white-space: nowrap; }
+#scores .lead { display: grid; gap: 1px; margin-left: 8px; padding-bottom: 7px; font-size: 14px; font-weight: 550; line-height: 20px; white-space: nowrap; }
+#scores .lead .pct { font-size: 24px; font-weight: 650; font-stretch: 96%; letter-spacing: -0.02em; color: var(--on); }
+#scores .lead[data-sign="neg"] .pct { color: var(--off); }
+#scores .lead small { color: var(--muted); font-size: 12.5px; font-weight: 450; }
+
+/* ------------------------------------------------------------------ the rail: the timeline (bottom)
+   A live broadcast: the band and the two lines exist up to the live edge. Two lines, Savant and rotation: what each
+   world took per ten minutes, smoothed. Behind them the days in vertical blocks, light for day and dark for night;
+   above them what changed (weather, the line, events). */
+#rail { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 22px; align-items: start; align-content: start; height: var(--rail-h); padding: 26px var(--edge) 0; }
+#rail .frost {
+  inset: -18px 0 0;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, rgb(0 0 0 / 16%) 11px, rgb(0 0 0 / 50%) 22px, rgb(0 0 0 / 84%) 33px, #000 44px);
+  mask-image: linear-gradient(to bottom, transparent, rgb(0 0 0 / 16%) 11px, rgb(0 0 0 / 50%) 22px, rgb(0 0 0 / 84%) 33px, #000 44px);
+}
+#ui .transport { display: flex; align-items: center; gap: 8px; width: 348px; height: 70px; margin-top: 32px; }   /* one width, live or behind: the chart is not re-laid out */
+#play { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 17px; }
+#play svg.ic { width: 20px; height: 20px; }
+#ui .speeds { display: flex; gap: 2px; border-radius: 999px; background: var(--glass); padding: 3px; box-shadow: inset 0 0 0 1px var(--hair); }
+#ui .speeds button { min-width: 38px; height: 32px; border-radius: 999px; padding: 0 9px; color: var(--muted); font-size: 13px; font-weight: 600; line-height: 18px; }
+#ui .speeds button[aria-checked="true"] { background: var(--ink); color: var(--paper); }
+/* Live: lit while the screen shows the live edge; grey, with how far behind, while it does not. Press to go back. */
+#ui .golive { display: flex; align-items: center; gap: 7px; height: 38px; border-radius: 999px; background: var(--glass); padding: 0 13px 0 12px; box-shadow: inset 0 0 0 1px var(--hair); color: var(--muted); font-size: 13px; font-weight: 650; line-height: 18px; white-space: nowrap; }
+#ui .golive > span { font-weight: 550; }
+#ui .golive[aria-pressed="true"] { color: var(--ink); cursor: default; }
+#ui .golive[aria-pressed="true"] > span { font-weight: 750; }
+#ui .golive small { color: var(--muted); font-size: 12px; font-weight: 550; }
+#ui .golive small:empty { display: none; }
+#ui .golive .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--faint); }
+#ui .golive[aria-pressed="true"] .dot { background: var(--on); box-shadow: 0 0 0 4px color-mix(in srgb, var(--on) 22%, transparent); }
+#ui .speeds[hidden], #ui .replay[hidden] { display: none; }
+#ui .replay { height: 38px; border-radius: 999px; padding: 0 13px; color: var(--muted); font-size: 13px; font-weight: 600; line-height: 18px; white-space: nowrap; }
+
+#ui .chart { position: relative; height: 124px; }
+#ui .chart svg.plot { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: visible; }
+#ui .chart .scrub { cursor: ew-resize; touch-action: none; }
+#ui .chart stop.sd { stop-color: var(--band-day); }
+#ui .chart stop.sn { stop-color: var(--band-night); }
+#ui .chart .band-empty { fill: none; stroke: var(--hair); stroke-width: 1; stroke-dasharray: 2 4; }
+#ui .chart .sep { stroke: var(--hair); stroke-width: 1; }
+#ui .chart .base { stroke: var(--hair); stroke-width: 1; }
+#ui .chart .l-on, #ui .chart .l-off { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+#ui .chart .l-on { stroke: var(--on); stroke-width: 2; }
+#ui .chart .l-off { stroke: var(--off); stroke-width: 1.5; }
+#ui .chart .g-on { fill: var(--on); opacity: 0.26; }
+#ui .chart .g-off { fill: var(--off); opacity: 0.24; }
+#ui .chart .buf { opacity: 0.32; }
+#ui .chart .pending { opacity: 0.45; }                       /* a running run's hours not played yet: quieter than a left-out stretch */
+#ui .chart .hatch { stroke: var(--faint); stroke-width: 1; }
+#ui .chart .out-tx, #ui .chart .hour { fill: var(--faint); font-size: 10.5px; font-weight: 500; }
+#ui .chart .glyph { color: var(--faint); }
+#ui .chart .mk { color: var(--muted); }
+#ui .chart .mk-wet { color: var(--wet); }
+#ui .chart .mk-minor { color: var(--warn); }
+#ui .chart .mk-severe { color: var(--bad); }
+#ui .chart .mk-event { color: var(--on); }
+#ui .chart .span { stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; }
+#ui .chart .span.thin { stroke-width: 1.5; opacity: 0.45; }
+#ui .chart .livemk { stroke: var(--ink); stroke-width: 1.25; stroke-dasharray: 3 3; }
+#ui .chart .head line { stroke: var(--ink); stroke-width: 1.5; }
+#ui .chart .days { position: absolute; left: 0; right: 0; bottom: 0; height: 20px; }
+#ui .chart .days button { position: absolute; bottom: 0; display: flex; align-items: baseline; gap: 6px; height: 20px; border-radius: 6px; padding: 0 6px; font-size: 12.5px; font-weight: 600; line-height: 20px; white-space: nowrap; }
+#ui .chart .days button small { color: var(--on); font-size: 11.5px; font-weight: 600; }
+#ui .chart .days button[data-future="true"] { color: var(--faint); }
+#ui .chart .days button[data-future="true"] small { visibility: hidden; }
+#ui .chart .days button[aria-current="true"] { background: var(--glass); box-shadow: inset 0 0 0 1px var(--hair); }
+#ui .chart .tag { position: absolute; top: -25px; left: 0; display: flex; gap: 7px; border-radius: 999px; background: var(--ink); padding: 2px 10px; color: var(--paper); font-size: 11.5px; font-weight: 600; line-height: 18px; white-space: nowrap; will-change: transform; }
+#ui .chart .tag small { font-size: inherit; font-weight: 500; opacity: 0.72; }
+
+/* The run's own result, from its analysis; and the plain statement that none of it is real. */
+#rail .whole { position: absolute; left: var(--edge); bottom: 5px; color: var(--muted); font-size: 12.5px; line-height: 18px; white-space: nowrap; }
+#rail .fiction { position: absolute; right: var(--edge); bottom: 5px; color: var(--faint); font-size: 11.5px; line-height: 18px; white-space: nowrap; }
+#rail .fiction .short { display: none; }
+#rail .fiction .links { margin-left: 12px; }
+#rail .fiction .links a { margin-left: 10px; color: var(--muted); font-weight: 600; text-decoration: none; }
+#rail .fiction .links a[hidden] { display: none; }
+@media (hover: hover) {
+  #ui .chart .days button:hover, #ui .speeds button:not([aria-checked="true"]):hover, #ui .golive:hover, #ui .replay:hover, #ui .worlds:hover .side:hover, #rail .fiction .links a:hover { color: var(--ink); }
+  #scores .score:hover, #ui .notes .earlier:hover { background: var(--glass-strong); }
+}
+
+/* ------------------------------------------------------------------ short windows: a laptop at 720 */
+@media (max-height: 800px) and (min-width: 761px) {
+  #live { --rail-h: 164px; }
+  #moment { top: 18px; gap: 4px; }
+  #moment .clock .roll { font-size: 48px; }
+  #moment .sky { width: 32px; height: 32px; }
+  #ui .how { height: 34px; margin-top: 6px; font-size: 13.5px; }
+  #thread { top: 18px; width: 380px; }
+  #ui .worlds { height: 42px; }
+  #ui .feed { margin-top: 10px; }
+  #ui .note .say { font-size: 14.5px; line-height: 22px; }
+  #scores .score .num { font-size: 31px; }
+  #rail { padding-top: 22px; }
+  #ui .chart { height: 116px; }
+  #ui .transport { height: 62px; }
+}
+
+/* ------------------------------------------------------------------ narrow windows: a tablet on its side */
+@media (max-width: 1100px) and (min-width: 761px) {
+  #thread { width: 340px; }
+  #ui .worlds { gap: 8px; padding: 0 13px; font-size: 13.5px; }
+  #ui .speeds button { min-width: 34px; }
+  #ui .golive { padding: 0 11px 0 10px; }
+  #rail .fiction .long { display: none; }
+  #rail .fiction .short { display: inline; }
+}
+/* The long disclaimer and the running total share one line: below this width the short one keeps them apart. */
+@media (max-width: 1300px) and (min-width: 1101px) {
+  #rail .fiction .long { display: none; }
+  #rail .fiction .short { display: inline; }
+}
+@media (max-width: 760px) { #rail .fiction .links { display: none; } }   /* the story's last page carries them */
+
+/* ------------------------------------------------------------------ a phone: one column
+   Top: the moment and the world switch, How it works under the switch. Then the city. Under it the newest note, the
+   scores in a row, the rail, and the statement that none of it is real. */
+@media (max-width: 760px) {
+  #live { --edge: 16px; --rail-h: calc(200px + env(safe-area-inset-bottom, 0px)); }
+  #moment { top: 12px; gap: 2px; }
+  #moment .frost { inset: -12px -60px -50px calc(-1 * var(--edge)); }
+  #moment .place span { display: none; }
+  #moment .clock { gap: 8px; }
+  #moment .clock .roll { font-size: 40px; }
+  #moment .clock #day { font-size: 14px; }
+  #moment .sky { width: 27px; height: 27px; }
+  #moment .facts { gap: 2px 12px; font-size: 13px; line-height: 18px; }
+  #ui .how { position: fixed; top: 60px; right: var(--edge); height: 32px; margin: 0; padding: 0 13px 0 10px; font-size: 12.5px; }
+  #ui .how svg.ic { width: 16px; height: 16px; }
+
+  #thread { position: static; display: contents; }
+  #thread > .frost { display: none; }
+  #ui .worlds { position: absolute; top: 12px; right: var(--edge); height: 38px; gap: 7px; padding: 0 11px; font-size: 12.5px; }
+  #ui .worlds .side { gap: 5px; }
+  #ui .worlds .lockup { font-size: 13px; }
+  #ui .worlds .lockup .models, #ui .next { display: none; }
+  #ui .golive .nextsm:not(:empty) { display: inline; }
+  #ui .worlds .track { width: 36px; height: 22px; }
+  #ui .worlds .knob { left: 3px; top: 3px; width: 16px; height: 16px; }
+  #ui .feed { position: absolute; left: var(--edge); right: var(--edge); bottom: calc(var(--rail-h) + 96px); height: 122px; margin: 0; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 10px, #000 80%, transparent); mask-image: linear-gradient(to bottom, transparent, #000 10px, #000 80%, transparent); }
+  #ui .notes { gap: 18px; padding: 8px 0 0; }
+  #ui .note { gap: 6px; }
+  #ui .note .heard, #ui .note .by, #ui .note .more, #ui .note.old, #ui .notes .earlier, #ui .notes .end { display: none; }
+  #ui .note .say { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; font-size: 14px; line-height: 20px; }
+  #ui .snip { padding: 4px 8px 4px 4px; }
+  #ui .snip:nth-child(n+2), #ui .snip .why, #ui .snip .snap { display: none; }
+  #ui .snip .thumb { grid-row: auto; }
+
+  #scores { right: var(--edge); bottom: calc(var(--rail-h) + 26px); grid-template-columns: auto auto 1fr; gap: 0 4px; }
+  #scores .frost { inset: -160px calc(-1 * var(--edge)) -24px; -webkit-mask-image: linear-gradient(to bottom, transparent, rgb(0 0 0 / 50%) 24px, #000 52px); mask-image: linear-gradient(to bottom, transparent, rgb(0 0 0 / 50%) 24px, #000 52px); }
+  #scores .eyebrow, #rail .whole, #scores .score .sub { display: none; }
+  #scores .score { min-width: 0; margin-left: -8px; padding: 4px 12px 5px 8px; border-radius: 14px; }
+  #scores .score .num { font-size: 24px; }
+  #scores .score .who { margin: 0; font-size: 12.5px; line-height: 18px; gap: 5px; }
+  #scores .score .who { gap: 4px; }
+  #scores .lead { justify-self: end; justify-items: end; margin: 0; padding-bottom: 5px; }
+  #scores .lead .pct { font-size: 22px; }
+
+  #rail { grid-template-columns: minmax(0, 1fr); padding: 22px var(--edge) 0; }
+  #rail .frost { inset: -8px 0 0; }
+  #ui .chart { height: 96px; }
+  #ui .transport { grid-row: 2; width: auto; height: 44px; margin-top: 6px; gap: 8px; }
+  #play { width: 40px; height: 40px; }
+  #ui .speeds button { min-width: 34px; padding: 0 7px; }
+  #ui .golive { height: 34px; }
+  #ui .chart .days button { padding: 0 4px; }
+  #ui .chart .days button small { display: none; }
+  #rail .fiction { left: var(--edge); right: auto; bottom: calc(6px + env(safe-area-inset-bottom, 0px)); font-size: 11px; }
+  #rail .fiction .long { display: none; }
+  #rail .fiction .short { display: inline; }
+}
+@media (max-width: 760px) and (max-height: 700px) {
+  #ui .feed { height: 100px; }
+  #ui .snip { display: none; }
+}
+
+/* Beside "How it works": the way back to the welcome card, a round frosted button. */
+#ui .ways { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+#ui .ways .how { margin-top: 0; }
+#ui .about { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--glass); box-shadow: inset 0 0 0 1px var(--hair); color: var(--ink); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); }
+#ui .about svg.ic { width: 20px; height: 20px; }
+#ui .about:hover { background: var(--glass-strong); }
+@media (max-height: 800px) and (min-width: 761px) { #ui .ways { margin-top: 6px; } #ui .about { width: 34px; height: 34px; } }
+@media (max-width: 760px) {
+  #ui .ways { position: fixed; top: 60px; right: var(--edge); margin: 0; gap: 6px; }
+  #ui .ways .how { position: static; }
+  #ui .about { width: 32px; height: 32px; }
+  #ui .about svg.ic { width: 17px; height: 17px; }
+}

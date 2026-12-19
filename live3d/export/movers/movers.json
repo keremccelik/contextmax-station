@@ -1,0 +1,222 @@
+{
+ "train.glb": {
+  "pivot": "root node 'train' at the consist centre, on the rail-bed origin (coach floor reference Y = 0); +X is the lead end. Place at tracks.<k>.stop_centre shifted along X, rotation_y = tracks.<k>.rotation_y (A: 0, B: PI). The same file serves both tracks.",
+  "doors": "18 leaves on the platform side (local -Z in glTF). Each leaf's userData has closed_local_x and open_local_x: position.x = closed + (open - closed) * f, f from the timetable door ramp.",
+  "clip": "coaches outside paths.model_cut (X < -50 or X > 30 on screen) are not drawn in the stills; the tunnel mouths at X = -24 hide the rest",
+  "nodes": [
+   "coach-lead",
+   "coach-mid",
+   "coach-tail",
+   "door-lead-+0.0-front",
+   "door-lead-+0.0-rear",
+   "door-lead-+2.9-front",
+   "door-lead-+2.9-rear",
+   "door-lead--2.9-front",
+   "door-lead--2.9-rear",
+   "door-mid-+0.0-front",
+   "door-mid-+0.0-rear",
+   "door-mid-+2.9-front",
+   "door-mid-+2.9-rear",
+   "door-mid--2.9-front",
+   "door-mid--2.9-rear",
+   "door-tail-+0.0-front",
+   "door-tail-+0.0-rear",
+   "door-tail-+2.9-front",
+   "door-tail-+2.9-rear",
+   "door-tail--2.9-front",
+   "door-tail--2.9-rear",
+   "train"
+  ],
+  "triangles": 8564,
+  "bytes": 62260
+ },
+ "car-blush.glb": {
+  "pivot": "ground contact under the body centre; nose towards +X; place on a lane point at the lane's Y with rotation_y = heading (atan2 of the lane direction, with glTF Z negated: atan2(-dZ, dX))",
+  "lamps": "emit-headlamp / emit-taillamp materials: set emissiveIntensity per look (on in rain, dusk, night)",
+  "nodes": [
+   "car-blush"
+  ],
+  "triangles": 1332,
+  "bytes": 9620
+ },
+ "taxi-plum.glb": {
+  "pivot": "ground contact under the body centre; nose towards +X; place on a lane point at the lane's Y with rotation_y = heading (atan2 of the lane direction, with glTF Z negated: atan2(-dZ, dX))",
+  "lamps": "emit-headlamp / emit-taillamp materials: set emissiveIntensity per look (on in rain, dusk, night)",
+  "nodes": [
+   "taxi-plum"
+  ],
+  "triangles": 1440,
+  "bytes": 10900
+ },
+ "van-clay.glb": {
+  "pivot": "ground contact under the body centre; nose towards +X; place on a lane point at the lane's Y with rotation_y = heading (atan2 of the lane direction, with glTF Z negated: atan2(-dZ, dX))",
+  "lamps": "emit-headlamp / emit-taillamp materials: set emissiveIntensity per look (on in rain, dusk, night)",
+  "nodes": [
+   "van-clay"
+  ],
+  "triangles": 1076,
+  "bytes": 8744
+ },
+ "bus.glb": {
+  "pivot": "ground contact under the body centre; nose towards +X; place on a lane point at the lane's Y with rotation_y = heading (atan2 of the lane direction, with glTF Z negated: atan2(-dZ, dX))",
+  "lamps": "emit-headlamp / emit-taillamp materials: set emissiveIntensity per look (on in rain, dusk, night)",
+  "doors": "4 leaves on the kerb side (local -Z). position.x = closed + (open - closed) * f",
+  "nodes": [
+   "bus",
+   "bus-door-+2.55-front",
+   "bus-door-+2.55-rear",
+   "bus-door--0.35-front",
+   "bus-door--0.35-rear"
+  ],
+  "triangles": 1756,
+  "bytes": 17940
+ },
+ "car-lilac.glb": {
+  "pivot": "ground contact under the body centre; nose towards +X; place on a lane point at the lane's Y with rotation_y = heading (atan2 of the lane direction, with glTF Z negated: atan2(-dZ, dX))",
+  "lamps": "emit-headlamp / emit-taillamp materials: set emissiveIntensity per look (on in rain, dusk, night)",
+  "nodes": [
+   "car-lilac"
+  ],
+  "triangles": 1332,
+  "bytes": 9620
+ },
+ "car-sage.glb": {
+  "pivot": "ground contact under the body centre; nose towards +X; place on a lane point at the lane's Y with rotation_y = heading (atan2 of the lane direction, with glTF Z negated: atan2(-dZ, dX))",
+  "lamps": "emit-headlamp / emit-taillamp materials: set emissiveIntensity per look (on in rain, dusk, night)",
+  "nodes": [
+   "car-sage"
+  ],
+  "triangles": 1332,
+  "bytes": 9616
+ },
+ "car-bloom.glb": {
+  "pivot": "ground contact under the body centre; nose towards +X; place on a lane point at the lane's Y with rotation_y = heading (atan2 of the lane direction, with glTF Z negated: atan2(-dZ, dX))",
+  "lamps": "emit-headlamp / emit-taillamp materials: set emissiveIntensity per look (on in rain, dusk, night)",
+  "nodes": [
+   "car-bloom"
+  ],
+  "triangles": 1332,
+  "bytes": 9620
+ },
+ "lifts.glb": {
+  "pivot": "world placement, same frame as halden-static.glb; cabs parked at the hall",
+  "cab": "lift-cab-<i> is an empty carrying the cab parts; move only its position.y between userData z_hall and z_square (Blender z = glTF Y). The cab light material is emit-lift-cab-light.",
+  "doors": "landing doors: userData closed_x / open_x are glTF X; hall doors open when the cab is at the hall, square doors at the square",
+  "cables": "lift-cable-<i>-<k> hang from their origin at userData top_z: scale.y = top_z - (cab Y + cab height)",
+  "nodes": [
+   "el_cf_0",
+   "el_cf_1",
+   "el_cfl_0",
+   "el_cfl_1",
+   "el_cg_0_-1",
+   "el_cg_0_1",
+   "el_cg_1_-1",
+   "el_cg_1_1",
+   "el_chr_0_-1",
+   "el_chr_0_1",
+   "el_chr_1_-1",
+   "el_chr_1_1",
+   "el_cl_0",
+   "el_cl_1",
+   "el_cp_0_-1_-1",
+   "el_cp_0_-1_1",
+   "el_cp_0_1_-1",
+   "el_cp_0_1_1",
+   "el_cp_1_-1_-1",
+   "el_cp_1_-1_1",
+   "el_cp_1_1_-1",
+   "el_cp_1_1_1",
+   "el_ct_0",
+   "el_ct_1",
+   "lift-cab-0",
+   "lift-cab-1",
+   "lift-cable-0-0",
+   "lift-cable-0-1",
+   "lift-cable-0-2",
+   "lift-cable-1-0",
+   "lift-cable-1-1",
+   "lift-cable-1-2",
+   "lift-door-0-hall-L",
+   "lift-door-0-hall-R",
+   "lift-door-0-square-L",
+   "lift-door-0-square-R",
+   "lift-door-1-hall-L",
+   "lift-door-1-hall-R",
+   "lift-door-1-square-L",
+   "lift-door-1-square-R"
+  ],
+  "triangles": 600,
+  "bytes": 33064
+ },
+ "figures.glb": {
+  "pivot": "feet on the ground at the origin, facing +X; node scale is 1.2 (toy scale, as in the stills)",
+  "pose": "position = journey point; rotation_y = heading; while walking add bob 0.028*|sin(2*PI*t)| to Y and roll 0.05*sin(2*PI*t) about the forward axis",
+  "variants": "figure-<coat>-<kind>; kind plain | pack (backpack) | case (wheeled case)",
+  "nodes": [
+   "figure-bloom-case",
+   "figure-bloom-pack",
+   "figure-bloom-plain",
+   "figure-blush-case",
+   "figure-blush-pack",
+   "figure-blush-plain",
+   "figure-clay-case",
+   "figure-clay-pack",
+   "figure-clay-plain",
+   "figure-lilac-case",
+   "figure-lilac-pack",
+   "figure-lilac-plain",
+   "figure-plum-case",
+   "figure-plum-pack",
+   "figure-plum-plain",
+   "figure-sage-case",
+   "figure-sage-pack",
+   "figure-sage-plain",
+   "figure-stone-case",
+   "figure-stone-pack",
+   "figure-stone-plain"
+  ],
+  "triangles": 8036,
+  "bytes": 66464
+ },
+ "umbrellas.glb": {
+  "pivot": "origin at the owner's feet; canopy top at 1.62",
+  "pose": "position = owner + 0.16 up; rotation: tilt 0.10 rad about the owner's forward axis, then rotation_y = heading + 0.6; opening amount a in [0, 1]: scale (a, 0.35 + 0.65a, a) in glTF (Y is the height)",
+  "nodes": [
+   "umbrella-blue",
+   "umbrella-clay",
+   "umbrella-mustard",
+   "umbrella-plum"
+  ],
+  "triangles": 240,
+  "bytes": 7504
+ },
+ "escalator-steps.glb": {
+  "pivot": "tread centre; the tread lies along +X",
+  "pose": "see paths.json escalators.<tag>: u_k = (k*pitch + dir*speed*t) mod (n*pitch); position = (X(u), profile Y(u + pitch/2) + 0.01, Z); draw only while visible_from_u < u < visible_to_u",
+  "nodes": [
+   "escalator-step-main_0",
+   "escalator-step-main_1",
+   "escalator-step-main_2",
+   "escalator-step-plat_0",
+   "escalator-step-plat_1"
+  ],
+  "triangles": 300,
+  "bytes": 9760
+ },
+ "gates.glb": {
+  "pivot": "world placement, flaps shut",
+  "pose": "opening k in [0, 1] as someone passes: scale.x = 1 - 0.86k, position.x = x0 - 0.24k",
+  "nodes": [
+   "gate-flap-0",
+   "gate-flap-1",
+   "gate-flap-2",
+   "gate-flap-3",
+   "gate-flap-4",
+   "gate-flap-5",
+   "gate-flap-6",
+   "gate-flap-7"
+  ],
+  "triangles": 96,
+  "bytes": 7416
+ }
+}

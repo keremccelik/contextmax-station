@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Halden Cross, live</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171a3a'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff8aa9'/%3E%3C/svg%3E">
+<meta name="description" content="A simulated station played twice with the same people: once with ads in rotation, once with a model (SubQ Savant) that gets the whole diary and decides every screen.">
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js","three/addons/":"../vendor/three/addons/"}}</script>
+<link rel="preload" href="./ui/fonts/georama-latin.woff" as="font" type="font/woff" crossorigin>
+<style>
+  /* The page is one screen: #live, the scene and everything drawn over it. The page does not scroll. #story is the
+     How it works window: hidden until app.openStory() shows it, fixed over the whole screen, on a frost of the scene
+     (which stops drawing while it is open, so the frost costs one blur). This page owns #story's box and frost; the
+     story owns what is inside it (story/story.css, its window .st-sheet) and its role and labels. The interface's own
+     styles are in ui/ui.css, all scoped under #live. */
+  html, body { height: 100%; margin: 0; overflow: hidden; background: #efe6e3; color: #2a2124; font: 13px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif; }
+  #live { position: relative; height: 100vh; height: 100dvh; overflow: hidden; }
+  #stage { position: absolute; inset: 0; cursor: grab; background: #ebe6ec; }
+  #stage:active { cursor: grabbing; }
+  #stage canvas { display: block; }
+  #daycard { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; visibility: hidden; opacity: 0; pointer-events: none;
+    background: color-mix(in oklab, rgb(239 230 227 / 94%), rgb(13 16 42 / 94%) var(--np, 0%)); color: color-mix(in oklab, #1d1519, #ffffff var(--np, 0%)); }
+  #daycard p { display: grid; gap: 6px; justify-items: center; margin: 0; font-family: "Georama", ui-sans-serif, system-ui, sans-serif; }
+  #daycard b { font-size: clamp(40px, 7vw, 84px); font-weight: 600; letter-spacing: -0.03em; line-height: 1; }
+  #daycard span { font-size: 15px; font-weight: 500; opacity: 0.66; }
+  body > #story {
+    --hc-np: 0%;
+    position: fixed; inset: 0; z-index: 10;
+    display: grid; place-items: center;
+    overflow: hidden; overscroll-behavior: contain;
+    background: color-mix(in oklab, rgb(241 233 233 / 52%), rgb(13 16 42 / 60%) var(--hc-np));
+    -webkit-backdrop-filter: blur(16px) saturate(1.15); backdrop-filter: blur(16px) saturate(1.15);
+  }
+  body > #story[hidden] { display: none; }
+</style>
+<link rel="stylesheet" href="./ui/ui.css">
+</head>
+<body>
+<main id="live" data-world="on">
+<div id="stage"></div>
+
+<!-- The interface (panel.js fills it, ui/ui.css draws it). No cards: each part stands on a veil with no edge. -->
+<div id="ui">
+
+  <header id="moment">
+    <i class="frost"></i>
+    <p class="place"><b>Halden Cross</b><span>a simulated station, on air</span></p>
+    <p class="clock"><span class="roll" id="clock" aria-hidden="true"></span><svg class="sky" id="sky" viewBox="0 0 32 32" role="img" aria-label="Weather"></svg><span id="day"></span></p>
+    <ul class="facts">
+      <li id="weather"><span id="weatherTx"></span><span class="roll" id="temp" aria-hidden="true"></span><small id="rainTx" hidden></small></li>
+      <li id="line"><svg class="ic" aria-hidden="true"><use href="./ui/icons.svg#train"/></svg><span id="lineTx"></span></li>
+      <li id="event" hidden><svg class="ic" aria-hidden="true"><use href="./ui/icons.svg#event"/></svg><span id="eventTx"></span></li>
+    </ul>
+    <div class="ways">
+      <button type="button" class="how" id="howBtn" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="./ui/icons.svg#book"/></svg><span>How it works</span></button>
+      <button type="button" class="about" id="aboutBtn" aria-haspopup="dialog" aria-label="What is this page?" title="What is this page?"><svg class="ic" aria-hidden="true"><use href="./ui/icons.svg#help"/></svg></button>
+    </div>
+  </header>
+
+  <aside id="thread" aria-label="Savant's notes">
+    <i class="frost"></i>
+    <!-- When the next decision reaches the screens (the broadcast airs one every few minutes), or that it is still on its way. -->
+    <p class="next" id="next" hidden><svg class="ic" aria-hidden="true"><use id="nextIc" href="./ui/icons.svg#next"/></svg><span id="nextTx"></span><b id="nextIn"></b></p>
+    <!-- The switch between the two worlds: the screens in rotation, or routed by SubQ's models. The models' side carries
+         SubQ's own lockup: its symbol (../vendor/subq), unchanged, and the names in Roboto Serif. -->
+    <button type="button" class="worlds" id="worlds" role="switch" aria-checked="true" aria-label="SubQ Savant and Snap route the screens">
+      <span class="side" data-w="off">Rotation</span>
+      <span class="track" aria-hidden="true"><i class="knob" id="knob"></i></span>
+      <span class="side" data-w="on"><span class="lockup"><img class="sym" src="../vendor/subq/symbol-color.svg" alt="" width="14" height="14"><b>SubQ</b><span class="models">Savant + Snap</span></span></span>
+    </button>
+    <div class="feed" id="feed"><div class="notes" id="notes"></div></div>
+  </aside>
+
+  <section id="scores" aria-label="The two worlds so far">
+    <i class="frost"></i>
+    <p class="eyebrow">Revenue so far</p>
+    <button type="button" class="score" data-w="on" aria-pressed="true">
+      <span class="num roll" id="revOn"></span>
+      <span class="who">With routing</span>
+      <span class="sub"><span class="roll" id="cntOn"></span><span id="unitOn">conversions</span></span>
+    </button>
+    <button type="button" class="score" data-w="off" aria-pressed="false">
+      <span class="num roll" id="revOff"></span>
+      <span class="who">Without routing</span>
+      <span class="sub"><span class="roll" id="cntOff"></span><span id="unitOff">conversions</span></span>
+    </button>
+    <p class="lead" id="lead"><span class="pct roll" id="leadPct"></span><span><span class="roll" id="leadAbs"></span> <small id="leadTx">with routing</small></span></p>
+  </section>
+
+  <footer id="rail">
+    <i class="frost"></i>
+    <div class="transport">
+      <button type="button" id="play" aria-label="Pause"><svg class="ic" aria-hidden="true"><use id="playIc" href="./ui/icons.svg#pause"/></svg></button>
+      <button type="button" class="golive" id="goLive" aria-pressed="true"><i class="dot" aria-hidden="true"></i><span>Live</span><small id="lag"></small><small class="nextsm" id="nextSm"></small></button>
+      <!-- While live, one step airs every few minutes and there is no speed to choose. Behind the live edge the replay has three. -->
+      <button type="button" class="replay" id="replay">Replay from the start</button>
+      <div class="speeds" id="speeds" role="radiogroup" aria-label="Replay speed" hidden>
+        <button type="button" role="radio" data-s="6000" aria-checked="false">1×</button>
+        <button type="button" role="radio" data-s="2000" aria-checked="true">3×</button>
+        <button type="button" role="radio" data-s="700" aria-checked="false">8×</button>
+      </div>
+    </div>
+    <div class="chart" id="chart"></div>
+    <p class="whole" id="whole"></p>
+    <p class="fiction"><span class="long">Illustrative simulation. The station, its shops and its people are invented; the notes, ad copy and pictures are AI-generated.</span><span class="short">Illustrative simulation: invented place, AI-generated notes and pictures.</span><span class="links"><a href="https://subq.ai/contextmax" target="_blank" rel="noopener">ContextMax entry</a><a id="linkX" href="https://x.com/" target="_blank" rel="noopener" hidden>X</a><a id="linkRepo" href="" target="_blank" rel="noopener" hidden>Source</a></span></p>
+  </footer>
+
+</div>
+
+<!-- The card between two days: the station closes for the night, the next day opens (panel.js fades it). -->
+<div id="daycard" aria-hidden="true"><p><b id="dayName"></b><span id="daySub"></span></p></div>
+</main>
+
+<section id="story" hidden></section>
+<link rel="stylesheet" href="./story/story.css">
+<link rel="stylesheet" href="./story/welcome.css">
+
+<script type="module" src="./live3d.js"></script>
+</body>
+</html>
